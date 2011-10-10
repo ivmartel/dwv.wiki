@@ -1,0 +1,31 @@
+I recommend using Eclipse to develop dwv. Eclipse has plugins for javascript development (in the WebTools) that ease the code writing. There is also a plugin for Git integration (EGit). Eclipse project settings are available from the source root folder.
+
+# Eclipse set up
+
+* First download Eclipse Classic from [[http://www.eclipse.org/downloads/]],
+* Install the `JavaScript Development Tools` from `The Eclipse Web Tools Platform (WTP)` extensions by typing [[http://download.eclipse.org/webtools/repository/helios/]] in the `Help > Install New Software...` (optionaly add the `Web Page Editor (Optional)` for editing html),
+* Install the [[EGit|http://www.eclipse.org/egit]] extensions by typing [[http://download.eclipse.org/egit/updates]] in the `Help > Install New Software...` (selecting only `Eclipse EGit` is sufficient),
+
+# Download the code
+
+* First set up your SSH settings by adding your signature file in the preferences (search for SSH2),
+* Modify the Git `Default Repository folder` in the preferences (search for Git) to point to the folder where you want to do the checkout,
+* Under the git view, click on the `Clone a Git Repository and add the clone to this view`,
+* Paste the url given on the github front page, select the `ssh` protocol and click `Next`,
+* Choose a branch and click `Next`,
+* Verify the settings and click `Finish`.
+
+You should now see the dwv tree in the list of repositories. Under the root source folder, you will find a `eclipse.epf` file that you can import. These settings allows to edit files all in the same way (spaces instead of tabs for example).
+
+
+# Set up the javascript project
+
+* You can now right click on the `Working directory` and choose `Import Projects`,
+* Choose the `Import Existing Projects` and click `Next`,
+* Select dwv and click `Finish`.
+
+If you go to the Javascript view, you should now see the dwv project.
+
+# Running things
+
+Just double click on the `index.html` file or right click and then choose `Open With` then `Web Editor`.
