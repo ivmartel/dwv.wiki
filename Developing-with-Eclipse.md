@@ -29,3 +29,6 @@ If you go to the Javascript view, you should now see the dwv project.
 # Running things
 
 Just double click on the `index.html` file or right click and then choose `Open With` then `Web Editor`.
+
+# Validation
+http://update.rockstarapps.com provides a `Rockstar JsLint` that can be run on the project via a right click on the project and then selecting `Rockstarapps>Validate with JSLint...`.
