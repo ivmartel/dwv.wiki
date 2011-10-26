@@ -10,10 +10,9 @@ Welcome to the dwv wiki!
 
 ## ToDo
 * add zoom/pan
-* add undo/redo
-* better handling of layers to no erase drawings when doing window/level
 * load multiple slices
 * MPR
+* show list of drawings
 * allow to move/modify drawings
 * search dicom tags
 * add tool to measure angles
