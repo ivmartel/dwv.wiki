@@ -11,7 +11,7 @@ Welcome to the dwv wiki!
 ## ToDo
 * add zoom/pan
 * load multiple slices
-* MPR
+* MPR (http://en.wikipedia.org/wiki/X-ray_computed_tomography#Multiplanar_reconstruction)
 * show list of drawings
 * allow to move/modify drawings
 * search dicom tags
