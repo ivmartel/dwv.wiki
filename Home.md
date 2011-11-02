@@ -17,3 +17,4 @@ Welcome to the dwv wiki!
 * search dicom tags
 * add tool to measure angles
 * projections with wegGL
+* menus as in http://mugtug.com/sketchpad/
