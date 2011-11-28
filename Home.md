@@ -7,6 +7,7 @@ Welcome to the dwv wiki!
  * Design patterns: http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/
  * Bindings: http://www.alistapart.com/articles/getoutbindingsituations
  * Passing arguments: http://snook.ca/archives/javascript/javascript_pass
+ * Menus: http://mugtug.com/sketchpad/
 
 ## ToDo
 * add zoom/pan
