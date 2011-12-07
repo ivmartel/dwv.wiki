@@ -2,19 +2,6 @@ Welcome to the dwv wiki!
 
 * [[Developing with Eclipse]]: the steps needed to set up Eclipse to develop dwv,
 
-* Javascript:
- * Coding:
-  * Generic: https://developer.mozilla.org/en/JavaScript/Guide
-  * Design patterns: http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/
-  * Bindings: http://www.alistapart.com/articles/getoutbindingsituations
-  * Passing arguments: http://snook.ca/archives/javascript/javascript_pass
-  * Canvas: https://developer.mozilla.org/En/HTML:Canvas
- * Graphic libraries:
-  * Processing.js: http://ejohn.org/blog/processingjs/
-  * Raphael: http://raphaeljs.com/
- * Examples:
-  * Menus: http://mugtug.com/sketchpad/
-
 ## ToDo
 * add zoom/pan
 * load multiple slices
@@ -25,3 +12,14 @@ Welcome to the dwv wiki!
 * add tool to measure angles
 * projections with wegGL
 * menus as in http://mugtug.com/sketchpad/
+
+## Javascript:
+* Coding:
+  * Generic: https://developer.mozilla.org/en/JavaScript/Guide
+  * Design patterns: http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/
+  * Bindings: http://www.alistapart.com/articles/getoutbindingsituations
+  * Passing arguments: http://snook.ca/archives/javascript/javascript_pass
+  * Canvas: https://developer.mozilla.org/En/HTML:Canvas
+* Graphic libraries:
+  * Processing.js: http://ejohn.org/blog/processingjs/
+  * Raphael: http://raphaeljs.com/
