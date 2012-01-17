@@ -1,4 +1,7 @@
-Welcome to the dwv wiki!
+[[images/dwv.png]]
+Snapshot of dwv in Firefox 9.0.1 under Linux Fedora 16.
+
+## HowTo
 
 * [[Developing with Eclipse]]: the steps needed to set up Eclipse to develop dwv,
 
