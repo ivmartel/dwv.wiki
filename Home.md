@@ -8,6 +8,7 @@ Snapshot of dwv in Firefox 9.0.1 under Linux Fedora 16.
 ## Roadmap
 See the issues for short term roadmap.
 Long term ideas:
+
 * projections with wegGL (as kyle)?
 
 ## Javascript:
