@@ -20,5 +20,10 @@ Long term ideas:
   * Passing arguments: http://snook.ca/archives/javascript/javascript_pass
   * Canvas: https://developer.mozilla.org/En/HTML:Canvas
 * Graphic libraries:
+  * jQuery: http://jquery.com/
   * Processing.js: http://ejohn.org/blog/processingjs/
   * Raphael: http://raphaeljs.com/
+* Examples:
+  * Opera lesson: http://dev.opera.com/articles/view/html5-canvas-painting/
+  * Sketchpad: http://mugtug.com/sketchpad/
+  * DICOM read: http://forums.dcm4che.org/jiveforums/thread.jspa?threadID=2509
