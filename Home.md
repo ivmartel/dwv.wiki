@@ -5,16 +5,10 @@ Snapshot of dwv in Firefox 9.0.1 under Linux Fedora 16.
 
 * [[Developing with Eclipse]]: the steps needed to set up Eclipse to develop dwv,
 
-## ToDo
-* add zoom/pan
-* load multiple slices
-* MPR (http://en.wikipedia.org/wiki/X-ray_computed_tomography#Multiplanar_reconstruction)
-* show list of drawings
-* allow to move/modify drawings
-* search dicom tags
-* add tool to measure angles
-* projections with wegGL
-* menus as in http://mugtug.com/sketchpad/
+## Roadmap
+See the issues for short term roadmap.
+Long term ideas:
+* projections with wegGL (as kyle)?
 
 ## Javascript:
 * Coding:
