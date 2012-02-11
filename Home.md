@@ -3,6 +3,7 @@ Snapshot of dwv in Firefox 9.0.1 under Linux Fedora 16.
 
 ## Pages
 * [[Requirements]]: requirements of the application
+* [[Benchmark]]: similar initiatives
 
 * [[Developing with Eclipse]]: the steps needed to set up Eclipse to develop dwv,
 * [[Debugging]]: solutions for debugging
