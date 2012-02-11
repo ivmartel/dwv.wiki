@@ -1,0 +1,27 @@
+# HTML5
+
+ * http://kile.stravaganza.org/blog/post/html5-dicom-viewer-mip-mpr
+ * http://ajaxian.kr/2010/05/22/dicom-client-on-google-chrome-browser-using-html5/
+ * http://www.infomedica.hr/html5/
+ * http://forums.dcm4che.org/jiveforums/thread.jspa?threadID=2509 
+
+Search: http://www.google.com/search?hl=en&q=dicom+web+viewer+html5
+
+# Java
+
+ * http://www.dcm4che.org/confluence/display/proj/The+Project 
+
+# Android
+
+ * http://code.google.com/p/droid-dicom-viewer/
+ * https://sites.google.com/site/adiview/home 
+
+# ?
+
+ * http://www.e-stellar.com/
+ * http://stratos-viewer.sourceforge.net/ 
+
+# Study:
+
+ * http://wiki.alfresco.com/wiki/DICOM_:_import_and_query_of_medical_images
+ * http://www.e-dicom.com/viewers.php 
