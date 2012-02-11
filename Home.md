@@ -20,6 +20,7 @@ Long term ideas:
   * Design patterns: http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/
   * Bindings: http://www.alistapart.com/articles/getoutbindingsituations
   * Passing arguments: http://snook.ca/archives/javascript/javascript_pass
+  * Minimise: http://closure-compiler.appspot.com/home
   * Canvas: https://developer.mozilla.org/En/HTML:Canvas
 * Graphic libraries:
   * jQuery: http://jquery.com/
@@ -28,6 +29,9 @@ Long term ideas:
 * Drawing tools
   * Zwibbler: http://stevehanov.ca/blog/index.php?id=93
   * Sketchpad: http://mugtug.com/sketchpad/
+  * http://madkingsmusings.blogspot.com/2010/08/javascript-drawing-program.html
 * Other Examples:
   * Opera lesson: http://dev.opera.com/articles/view/html5-canvas-painting/
   * DICOM read: http://forums.dcm4che.org/jiveforums/thread.jspa?threadID=2509
+* License
+  * The Javascript Trap: http://www.gnu.org/philosophy/javascript-trap.html
