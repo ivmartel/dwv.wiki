@@ -3,12 +3,14 @@
 ## HTML5
 
 Images
+
  * http://kile.stravaganza.org/blog/post/html5-dicom-viewer-mip-mpr
  * http://ajaxian.kr/2010/05/22/dicom-client-on-google-chrome-browser-using-html5/
  * http://www.infomedica.hr/html5/
  * http://forums.dcm4che.org/jiveforums/thread.jspa?threadID=2509 
 
 Meshes
+
  * http://paraview.org/Wiki/ParaViewWeb
  * http://visiblepatient.eu/
  * http://www.zygotebody.com/ (http://www.zygote.com/)
