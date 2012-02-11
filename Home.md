@@ -25,7 +25,9 @@ Long term ideas:
   * jQuery: http://jquery.com/
   * Processing.js: http://ejohn.org/blog/processingjs/
   * Raphael: http://raphaeljs.com/
-* Examples:
-  * Opera lesson: http://dev.opera.com/articles/view/html5-canvas-painting/
+* Drawing tools
+  * Zwibbler: http://stevehanov.ca/blog/index.php?id=93
   * Sketchpad: http://mugtug.com/sketchpad/
+* Other Examples:
+  * Opera lesson: http://dev.opera.com/articles/view/html5-canvas-painting/
   * DICOM read: http://forums.dcm4che.org/jiveforums/thread.jspa?threadID=2509
