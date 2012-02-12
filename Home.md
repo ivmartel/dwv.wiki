@@ -22,6 +22,7 @@ Long term ideas:
   * Passing arguments: http://snook.ca/archives/javascript/javascript_pass
   * Minimise: http://closure-compiler.appspot.com/home
   * Canvas: https://developer.mozilla.org/En/HTML:Canvas
+  * MVC? http://javascriptmvc.com/
 * Graphic libraries:
   * jQuery: http://jquery.com/
   * Processing.js: http://ejohn.org/blog/processingjs/
