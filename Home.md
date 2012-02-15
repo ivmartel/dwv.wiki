@@ -16,7 +16,7 @@ Long term ideas:
 
 ## Javascript:
 * Coding:
-  * Generic: https://developer.mozilla.org/en/JavaScript/Guide
+  * Generic: http://youtu.be/v2ifWcnQs6M (Douglas Crockford video), https://developer.mozilla.org/en/JavaScript/Guide
   * Design patterns: http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/
   * Bindings: http://www.alistapart.com/articles/getoutbindingsituations
   * Passing arguments: http://snook.ca/archives/javascript/javascript_pass
