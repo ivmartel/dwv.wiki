@@ -1,5 +1,3 @@
-# Javascript
-
 ## Coding
  * Generic: http://youtu.be/v2ifWcnQs6M (Douglas Crockford video), https://developer.mozilla.org/en/JavaScript/Guide
  * Design patterns: http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/
@@ -23,5 +21,11 @@
  * Opera lesson: http://dev.opera.com/articles/view/html5-canvas-painting/
  * DICOM read: http://forums.dcm4che.org/jiveforums/thread.jspa?threadID=2509
 
-# License
+## License
  * The Javascript Trap: http://www.gnu.org/philosophy/javascript-trap.html
+
+## Debugging
+I did not find a good solution for debugging using eclipse. At the moment, it is easier to debug in browsers:
+
+ * Chrome includes a debugger by default under {wrench} > Tools > Javascript Console. Allows to view created html, put breakpoints...
+ * [Firebug](http://getfirebug.com/) for Firefox. Similar to the chrome javascript console. 
