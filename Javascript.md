@@ -5,6 +5,7 @@
  * Passing arguments: http://snook.ca/archives/javascript/javascript_pass
  * Minimise: http://closure-compiler.appspot.com/home
  * Canvas: https://developer.mozilla.org/En/HTML:Canvas
+ * Standards: http://javascript.crockford.com/code.html
  * MVC? http://javascriptmvc.com/
 
 ## Graphic libraries
