@@ -7,32 +7,10 @@ Snapshot of dwv in Firefox 9.0.1 under Linux Fedora 16.
 
 * [[Developing with Eclipse]]: the steps needed to set up Eclipse to develop dwv,
 * [[Debugging]]: solutions for debugging
+* [[Javascript]]: javascript links
 
 ## Roadmap
 See the issues for short term roadmap.
 Long term ideas:
 
 * projections with wegGL (as kyle)?
-
-## Javascript:
-* Coding:
-  * Generic: http://youtu.be/v2ifWcnQs6M (Douglas Crockford video), https://developer.mozilla.org/en/JavaScript/Guide
-  * Design patterns: http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/
-  * Bindings: http://www.alistapart.com/articles/getoutbindingsituations
-  * Passing arguments: http://snook.ca/archives/javascript/javascript_pass
-  * Minimise: http://closure-compiler.appspot.com/home
-  * Canvas: https://developer.mozilla.org/En/HTML:Canvas
-  * MVC? http://javascriptmvc.com/
-* Graphic libraries:
-  * jQuery: http://jquery.com/
-  * Processing.js: http://ejohn.org/blog/processingjs/
-  * Raphael: http://raphaeljs.com/
-* Drawing tools
-  * Zwibbler: http://stevehanov.ca/blog/index.php?id=93
-  * Sketchpad: http://mugtug.com/sketchpad/
-  * http://madkingsmusings.blogspot.com/2010/08/javascript-drawing-program.html
-* Other Examples:
-  * Opera lesson: http://dev.opera.com/articles/view/html5-canvas-painting/
-  * DICOM read: http://forums.dcm4che.org/jiveforums/thread.jspa?threadID=2509
-* License
-  * The Javascript Trap: http://www.gnu.org/philosophy/javascript-trap.html
