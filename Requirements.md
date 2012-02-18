@@ -12,4 +12,4 @@ The dwv is a DICOM Web Viewer. Here are its requirements.
 
 **2.10 Zoom/Pan**: it must be possible to zoom/pan the displayed data. The default interaction is using the mouse drag for panning and the mouse wheel for zooming. The zoom value must be displayed to the user. The user must be able to reset the zoom/pan value to their original values.
 
-**2.20 Drawing**: it must be possible to draw shapes on the displayed data. Possible shapes are: rectangle, circle, free hand region of interest, line. The user must be able to change the colour of the drawing.
+**2.20 Drawing**: it must be possible to draw shapes on the displayed data. Possible shapes are: rectangle, circle, free hand region of interest and line. The user must be able to change the colour of the drawing.
