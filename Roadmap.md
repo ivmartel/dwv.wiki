@@ -1,4 +1,6 @@
 See the issues for short term roadmap.
-Long term ideas:
+Other ideas:
 
+* MPR (http://en.wikipedia.org/wiki/X-ray_computed_tomography#Multiplanar_reconstruction)
+* Better quantification with object properties window
 * projections with wegGL (as kyle)?
