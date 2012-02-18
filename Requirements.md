@@ -15,3 +15,6 @@ The dwv is a DICOM Web Viewer. Here are its requirements.
 **2.20 Drawing**: it must be possible to draw shapes on the displayed data. Possible shapes are: rectangle, circle, free hand region of interest and line. The user must be able to change the colour of the drawing.
 
 **2.30 Undo Draw**: it must be possible to undo/redo all drawing using CRTL-Z and CRTL-Y.
+
+# 3. Technical
+**3.00**: The application is a web application, a standard browser (Mozilla Firefox, Google Chrome) without any extensions must be sufficient to run the application. 
