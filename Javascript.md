@@ -4,14 +4,16 @@
  * Bindings: http://www.alistapart.com/articles/getoutbindingsituations
  * Passing arguments: http://snook.ca/archives/javascript/javascript_pass
  * Minimise: http://closure-compiler.appspot.com/home
- * Canvas: https://developer.mozilla.org/En/HTML:Canvas
- * Standards: http://javascript.crockford.com/code.html
+ * Coding Standards: http://javascript.crockford.com/code.html
+ * JSlint: http://www.jslint.com
  * MVC? http://javascriptmvc.com/
 
 ## Graphic libraries
  * jQuery: http://jquery.com/
  * Processing.js: http://ejohn.org/blog/processingjs/
  * Raphael: http://raphaeljs.com/
+
+(Canvas: https://developer.mozilla.org/En/HTML:Canvas)
 
 ## Drawing tools
  * Zwibbler: http://stevehanov.ca/blog/index.php?id=93
