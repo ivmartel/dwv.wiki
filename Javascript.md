@@ -1,5 +1,9 @@
 ## Coding
- * Generic: http://youtu.be/v2ifWcnQs6M (Douglas Crockford video, 08/2011), https://developer.mozilla.org/en/JavaScript/Guide
+ * Douglas Crockford videos (08/2011)
+  * Generic: http://youtu.be/v2ifWcnQs6M, 
+  * DOM: http://youtu.be/Y2Y0U-2qJMs,
+  * Advanced: http://youtu.be/DwYPG6vreJg
+ * Mozilla Guide: https://developer.mozilla.org/en/JavaScript/Guide
  * Design patterns: http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/
  * Bindings: http://www.alistapart.com/articles/getoutbindingsituations
  * Passing arguments: http://snook.ca/archives/javascript/javascript_pass
