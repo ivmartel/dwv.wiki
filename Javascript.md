@@ -1,5 +1,5 @@
 ## Coding
- * Douglas Crockford videos (08/2011)
+ * Douglas Crockford videos (2006)
   * Generic: http://youtu.be/v2ifWcnQs6M, 
   * DOM: http://youtu.be/Y2Y0U-2qJMs,
   * Advanced: http://youtu.be/DwYPG6vreJg
