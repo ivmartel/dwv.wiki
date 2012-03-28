@@ -2,10 +2,11 @@
 
 _Snapshot of dwv in Firefox 9.0.1 under Linux Fedora 16._
 
-DWV is released under GNU GPL license (see the license.txt at the root of the source code). It follows the rules of [Semantic Versioning](http://semver.org/).
+DWV is released under GNU GPL license (see the license.txt at the root of the source code). 
 
 ## Documentation
 * [[Requirements]]: requirements of the application
+* [[Standards]]: standards to follow
 * [[Benchmark]]: similar initiatives
 * [[Roadmap]]: ideas for the future
 
