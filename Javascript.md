@@ -8,8 +8,6 @@
  * Bindings: http://www.alistapart.com/articles/getoutbindingsituations
  * Passing arguments: http://snook.ca/archives/javascript/javascript_pass
  * Minimise: http://closure-compiler.appspot.com/home
- * Coding Standards: http://javascript.crockford.com/code.html
- * JSlint: http://www.jslint.com
  * MVC? http://javascriptmvc.com/
 
 ## Graphic libraries
