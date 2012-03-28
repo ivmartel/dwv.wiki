@@ -1,4 +1,4 @@
-The dwv is a DICOM Web Viewer. Here are its requirements.
+The dwv is a DICOM Web Viewer. Here are its software requirements specification.
 
 # 1. I/O
 **1.00** DICOM data is: a DICOM file or a DICOM folder or a DICOMDIR.
