@@ -1,5 +1,8 @@
 These are the standards that should be used when coding for this project.
 
- * Coding:  http://javascript.crockford.com/code.html via the use of the [JSlint](http://www.jslint.com) Eclipse plugin and maintaining zero error/warning (see [[Developing with Eclipse]])
- * Testing: use of [QUnit](http://docs.jquery.com/QUnit)
+ * Coding:  
+  * http://javascript.crockford.com/code.html via the use of the [JSlint](http://www.jslint.com) Eclipse plugin and maintaining zero error/warning (see [[Developing with Eclipse]]),
+  * No variables or functions should be defined in the global namespace, all should be in the `dwv` var,
+  * Favour function expression (`a=function()`) rather than function declaration (`function a()`). It allows to put them in the global `dwv` object,
+ * Testing: use of [QUnit](http://docs.jquery.com/QUnit),
  * Versioning: [Semantic Versioning](http://semver.org/).
