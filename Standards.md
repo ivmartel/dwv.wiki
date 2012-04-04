@@ -5,4 +5,7 @@ These are the standards that should be used when coding for this project.
   * No variables or functions should be defined in the global namespace, all should be in the `dwv` var,
   * Favour function expression (`a=function()`) rather than function declaration (`function a()`), see [link](http://javascriptweblog.wordpress.com/2010/07/06/function-declarations-vs-function-expressions/). It allows to put them in the global `dwv` object,
  * Testing: use of [QUnit](http://docs.jquery.com/QUnit),
+ * Documenting: use of [jsdoc-toolkit](http://code.google.com/p/jsdoc-toolkit/)
+  * see the tags [reference](http://code.google.com/p/jsdoc-toolkit/wiki/TagReference)
+  * see the `jsdoc.conf` file for information on how to run it
  * Versioning: [Semantic Versioning](http://semver.org/).
