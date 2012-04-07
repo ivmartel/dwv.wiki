@@ -17,6 +17,7 @@ Meshes
  * http://paraview.org/Wiki/ParaViewWeb
  * http://visiblepatient.eu/
  * http://www.zygotebody.com/ (http://www.zygote.com/)
+ * http://code.google.com/p/open-3d-viewer/
  * http://www.goxtk.com/
 
 Search: http://www.google.com/search?hl=en&q=dicom+web+viewer+html5
