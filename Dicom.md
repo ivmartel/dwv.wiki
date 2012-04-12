@@ -1,6 +1,7 @@
 Basics:
  
  * [[http://dicomiseasy.blogspot.com.es/]]
+ * [[http://www.medinfo.cdac.in/repo/docs/tut/DCM%20v2.1/HomePage.html#dataelement]]
  * [[http://www.dclunie.com/medical-image-faq/html/]]
 
 Tag lookup:
