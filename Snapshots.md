@@ -1,7 +1,7 @@
 <a href="https://github.com/ivmartel/dwv/wiki/images/dwv-alpha1.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-alpha1.png" height="50%" width="50%"/></a>
 
-_Snapshot of dwv in Chrome 18 under Microsoft Windows7._
+_Snapshot of dwv (alpha1) in Chrome 18 under Microsoft Windows7._
 
 <a href="https://github.com/ivmartel/dwv/wiki/images/dwv-alpha0.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-alpha0.png" height="50%" width="50%"/></a>
 
-_Snapshot of dwv in Firefox 9.0.1 under Linux Fedora 16._
+_Snapshot of dwv (alpha0) in Firefox 9.0.1 under Linux Fedora 16._
