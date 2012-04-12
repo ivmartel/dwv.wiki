@@ -7,6 +7,7 @@ DWV is released under GNU GPL license (see the license.txt at the root of the so
 ## Documentation
 * [[Software Requirements Specification]]: requirements of the application
 * [[Standards]]: standards to follow
+* [[Third Parties]]: third parties used in the application
 * [[Benchmark]]: similar initiatives
 * [[Roadmap]]: ideas for the future
 
