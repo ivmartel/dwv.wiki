@@ -5,12 +5,12 @@ See a full [list](http://docs.intersystems.com/ens20102/csp/docbook/DocBook.UI.P
 
  * 1.2.840.10008.1.2: Implicit VR - Little Endian -> OK
  * 1.2.840.10008.1.2.1: Explicit VR - Little Endian -> OK
- * 1.2.840.10008.1.2.1.99: Deflated Explicit VR - Little Endian -> <font color="red">NO</font>
+ * 1.2.840.10008.1.2.1.99: Deflated Explicit VR - Little Endian -> <font color="red">NO</font> (low priority)
  * 1.2.840.10008.1.2.2: Explicit VR - Big Endian -> OK
- * 1.2.840.10008.1.2.4.100: MPEG2 Image Compression -> <font color="red">NO</font>
+ * 1.2.840.10008.1.2.4.100: MPEG2 Image Compression -> <font color="red">NO</font> (low priority)
  * 1.2.840.10008.1.2.4.5\*, 6\*, 7\* and 8\*: JPEG -> <font color="red">NO</font>. Tried using [jpg.js](https://github.com/notmasteryet/jpgjs) but it does not recognise JFIF marker FFC1 and FFC3 (see [jpeg](http://www.impulseadventure.com/photo/jpeg-decoder.html) details) which seem to be used in the test data (compsamples_jpeg*) from the [nema](ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG04/)...
  * 1.2.840.10008.1.2.4.9*: JPEG 2000 -> <font color="red">NO</font>. Tried using [j2k.js](https://github.com/kripken/j2k.js) but I'm having troubles plotting the result data (2 channels?).
- * 1.2.840.10008.1.2.5 RLE -> <font color="red">NO</font>
+ * 1.2.840.10008.1.2.5 RLE -> <font color="red">NO</font> (low priority)
 
 ## Data elements
 See structure [explanations](http://www.medinfo.cdac.in/repo/docs/tut/DCM%20v2.1/HomePage.html#dataelement). Need to check the support of all possible Value Representations (VR)...
