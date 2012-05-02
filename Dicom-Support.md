@@ -15,6 +15,14 @@ See a full [list](http://docs.intersystems.com/ens20102/csp/docbook/DocBook.UI.P
 ## Data elements
 See structure [explanations](http://www.medinfo.cdac.in/repo/docs/tut/DCM%20v2.1/HomePage.html#dataelement). Need to check the support of all possible Value Representations (VR)...
 
+## Test data
+
+ * NEMA [WG04](ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG04): ftp access to different kind of DICOM data with jpeg, jpegls, jpeg2000...
+ * [osirix](http://pubimage.hcuge.ch:8080/): a lot of example data sets (all encoded in JPEG2000 transfer syntax),
+ * [gdcmData](http://sourceforge.net/apps/mediawiki/gdcm/index.php?title=General_questions#What_is_gdcmData_.3F): repository for their regression dashboard,
+ * [nanodicom](https://github.com/nanodocumet/Nanodicom): see the 'samples' folder of this php DICOM toolkit,
+ * [fruits](http://insideinsides.blogspot.com): Magnetic Resonance Imaging of Foods, retrieved some data some time ago, not sure it is still available
+
 ## Links
  
  * DICOM is easy: [[http://dicomiseasy.blogspot.com.es/]]
