@@ -26,6 +26,10 @@ Search: [[http://www.google.com/search?hl=en&q=dicom+web+viewer+html5]]
 
  * [[http://www.dcm4che.org/confluence/display/proj/The+Project]]
 
+# Flash
+
+ * [[http://www.dicomlibrary.com/]]
+
 # Android
 
  * [[http://code.google.com/p/droid-dicom-viewer/]]
