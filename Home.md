@@ -1,6 +1,6 @@
-<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-alpha1.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-alpha1.png" height="50%" width="50%"/></a>
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.1.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.1.png" height="50%" width="50%"/></a>
 
-_Snapshot of dwv in Chrome 18 under Microsoft Windows7._
+_Snapshot of dwv v0.1 in Chrome 19 under Microsoft Windows7._
 
 DWV is released under GNU GPL license (see the license.txt at the root of the source code). 
 
