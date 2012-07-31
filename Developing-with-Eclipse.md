@@ -1,4 +1,4 @@
-I recommend using Eclipse to develop dwv. Eclipse has plugins for javascript development (in the WebTools) that ease the code writing. There is also a plugin for Git integration (EGit). Eclipse project settings are available from the source root folder.
+I recommend using Eclipse to develop dwv. Eclipse has plugins for javascript development (in the WebTools) that ease the code writing. There is also a plugin for Git integration (EGit). Eclipse project settings are available from the source root folder. These tips were made for Eclipse Indigo (3.7).
 
 # Eclipse set up
 
