@@ -12,6 +12,7 @@ DWV is released under GNU GPL license (see the license.txt at the root of the so
 * [[Snapshots]]: snapshots of the application
 * [[Roadmap]]: ideas for the future
 * [[Dicom Support]]: DICOM checklist
+* [[Mobile]]: DWV on mobile?
 
 ## Notes
 * [[Developing with Eclipse]]: the steps needed to set up Eclipse to develop dwv,
