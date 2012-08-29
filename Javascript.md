@@ -21,6 +21,7 @@
  * Zwibbler: http://stevehanov.ca/blog/index.php?id=93
  * Sketchpad: http://mugtug.com/sketchpad/
  * http://madkingsmusings.blogspot.com/2010/08/javascript-drawing-program.html
+ * http://www.williammalone.com/articles/create-html5-canvas-javascript-drawing-app/
 
 ## Other Examples
  * Opera lesson: http://dev.opera.com/articles/view/html5-canvas-painting/
