@@ -34,5 +34,5 @@ Just double click on the `index.html` file or right click and then choose `Open 
 # Settings
 To avoid getting errors from the external projects:
 
- * In the project properties, under `JavaScript > Include Path` tab `Source`, add `ext/*` as an excluded path
+ * In the project properties, under `JavaScript > Include Path` tab `Source`, add `ext/` as an excluded path
  * Add `/ext/` to the excluded paths of the `jslint4java` preferences
