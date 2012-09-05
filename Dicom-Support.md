@@ -14,7 +14,7 @@ See a full [list](http://docs.intersystems.com/ens20102/csp/docbook/DocBook.UI.P
 
 ## Data elements
 See structure [explanations](http://www.medinfo.cdac.in/repo/docs/tut/DCM%20v2.1/HomePage.html#dataelement). Need to check the support of all possible Value Representations (VR)...
-See also this presentation of [gdcm](http://2011.rmll.info/IMG/pdf/gdcm.pdf).
+
 ## Test data
 
  * NEMA [WG04](ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG04): ftp access to different kind of DICOM data with jpeg, jpegls, jpeg2000...
@@ -34,4 +34,4 @@ See also this presentation of [gdcm](http://2011.rmll.info/IMG/pdf/gdcm.pdf).
  * DICOM is easy: [[http://dicomiseasy.blogspot.com.es/]]
  * David Clunie: [[http://www.dclunie.com/medical-image-faq/html/]]
  * Lookup: [[http://dicomlookup.com]] and [[http://www.dicomtags.com]]
- * GDCM: [[http://www.creatis.insa-lyon.fr/software/public/Gdcm/ConformanceSummary.html]]
+ * GDCM: [[http://www.creatis.insa-lyon.fr/software/public/Gdcm/ConformanceSummary.html]] and [presentation](http://2011.rmll.info/IMG/pdf/gdcm.pdf)
