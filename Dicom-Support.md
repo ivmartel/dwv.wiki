@@ -14,7 +14,7 @@ See a full [list](http://docs.intersystems.com/ens20102/csp/docbook/DocBook.UI.P
 
 ## Data elements
 See structure [explanations](http://www.medinfo.cdac.in/repo/docs/tut/DCM%20v2.1/HomePage.html#dataelement). Need to check the support of all possible Value Representations (VR)...
-
+See also this presentation of [gdcm](http://2011.rmll.info/IMG/pdf/gdcm.pdf).
 ## Test data
 
  * NEMA [WG04](ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG04): ftp access to different kind of DICOM data with jpeg, jpegls, jpeg2000...
@@ -22,6 +22,12 @@ See structure [explanations](http://www.medinfo.cdac.in/repo/docs/tut/DCM%20v2.1
  * [gdcmData](http://sourceforge.net/apps/mediawiki/gdcm/index.php?title=General_questions#What_is_gdcmData_.3F): repository for their regression dashboard,
  * [nanodicom](https://github.com/nanodocumet/Nanodicom): see the 'samples' folder of this php DICOM toolkit,
  * [fruits](http://insideinsides.blogspot.com): Magnetic Resonance Imaging of Foods, retrieved some data some time ago, not sure it is still available
+
+## Test PACS
+
+ * List: http://www.dcm4che.org/confluence/pages/viewpage.action?pageId=393
+ * https://cardiacatlas.org:8443/dcm4chee-web/ (see http://www.cardiacatlas.org/web/guest/data-access for access)
+ * Gimias: http://gimias.org/home/news/170-it-services-of-gimias-development-team
 
 ## Links
  
