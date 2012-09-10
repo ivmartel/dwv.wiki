@@ -14,6 +14,7 @@
  * jQuery: http://jquery.com/
  * Processing.js: http://ejohn.org/blog/processingjs/
  * Raphael: http://raphaeljs.com/
+ * Elastislide (menu): http://tympanus.net/Development/Elastislide/
 
 (Canvas: https://developer.mozilla.org/En/HTML:Canvas)
 
