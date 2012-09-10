@@ -12,7 +12,7 @@
 
 ## Graphic libraries
  * jQuery: http://jquery.com/
- * Carousel: [Elastislide](http://tympanus.net/Development/Elastislide/), [caroufredsel](http://caroufredsel.frebsite.nl/)
+ * Carousel: [caroufredsel](http://caroufredsel.frebsite.nl/) and [coolcarousels](http://coolcarousels.frebsite.nl/), [Elastislide](http://tympanus.net/Development/Elastislide/)
  * Processing.js: http://ejohn.org/blog/processingjs/
  * Raphael: http://raphaeljs.com/
 
