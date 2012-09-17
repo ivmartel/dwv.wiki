@@ -4,11 +4,11 @@
 
 Images
 
- * [[http://kile.stravaganza.org/blog/post/html5-dicom-viewer-mip-mpr]]
- * [[http://ajaxian.kr/2010/05/22/dicom-client-on-google-chrome-browser-using-html5/]]
- * [[http://www.infomedica.hr/html5/]]
- * [[http://forums.dcm4che.org/jiveforums/thread.jspa?threadID=2509]]
  * [[https://github.com/infogosoft/jsdicom]]
+ * [[http://kile.stravaganza.org/blog]] (last post 08/2011)
+ * [[http://www.infomedica.hr/html5/]] (last post 04/2011)
+ * [[http://forums.dcm4che.org/jiveforums/thread.jspa?threadID=2509]] (thread of 05/2010)
+ * [[http://ajaxian.kr/2010/05/22/dicom-client-on-google-chrome-browser-using-html5/]] (post of 05/2010)
 
 See also: [[http://healthcareit.stackexchange.com/questions/529/developing-an-open-source-html5-dicom-viewer]]
 
