@@ -29,6 +29,9 @@ See structure [explanations](http://www.medinfo.cdac.in/repo/docs/tut/DCM%20v2.1
  * https://cardiacatlas.org:8443/dcm4chee-web/ (see http://www.cardiacatlas.org/web/guest/data-access for access)
  * Gimias: http://gimias.org/home/news/170-it-services-of-gimias-development-team
 
+## WADO
+Load files from a WADO url...
+
 ## Links
  
  * DICOM is easy: [[http://dicomiseasy.blogspot.com.es/]]
