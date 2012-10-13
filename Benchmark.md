@@ -9,6 +9,7 @@ Images
  * [[http://www.infomedica.hr/html5/]] (last post 04/2011)
  * [[http://forums.dcm4che.org/jiveforums/thread.jspa?threadID=2509]] (thread of 05/2010)
  * [[http://ajaxian.kr/2010/05/22/dicom-client-on-google-chrome-browser-using-html5/]] (post of 05/2010)
+ * [[http://dicomsee.appspot.com/]]
 
 See also: [[http://healthcareit.stackexchange.com/questions/529/developing-an-open-source-html5-dicom-viewer]]
 
