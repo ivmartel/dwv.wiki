@@ -10,7 +10,7 @@ Images
  * [[http://forums.dcm4che.org/jiveforums/thread.jspa?threadID=2509]] (thread of 05/2010)
  * [[http://ajaxian.kr/2010/05/22/dicom-client-on-google-chrome-browser-using-html5/]] (post of 05/2010)
  * [[http://dicomsee.appspot.com/]]
- * [Leadtools](http://www.leadtools.com/sdk/medical/dicom.htm): imaging sdk, see the [demo](http://demo.leadtools.com/MedicalViewer/)
+ * [Leadtools](http://www.leadtools.com/sdk/medical/dicom.htm): imaging sdk, see the [demo](http://demo.leadtools.com/MedicalViewer/) and code on [codeproject](http://www.codeproject.com/Articles/397527/HTML5-Zero-Footprint-Viewer-for-DICOM-and-PACS)
 
 See also: [[http://healthcareit.stackexchange.com/questions/529/developing-an-open-source-html5-dicom-viewer]]
 
