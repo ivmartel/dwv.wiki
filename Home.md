@@ -2,7 +2,7 @@
 
 _Snapshot of dwv v0.1 in Chrome 19 under Microsoft Windows7._
 
-DWV is released under GNU GPL license (see the license.txt at the root of the source code). 
+DWV is released under GNU GPL license (see the license.txt at the root of the source code). I choose GPL because it is for me the more sustainable open source license. If, one day, people are interested in this code, I prefer that they come to me and we discuss possible exchange (and possible other license) rather than they take the code and make a 1px font reference to it in their About box of their closed source tool...
 
 ## Documentation
 * [[Software Requirements Specification]]: requirements of the application
