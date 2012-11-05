@@ -32,6 +32,9 @@
 ## License
  * The Javascript Trap: http://www.gnu.org/philosophy/javascript-trap.html
 
+## Design
+ * GUI architecture: http://www.martinfowler.com/eaaDev/uiArchs.html
+
 ## Debugging
 I did not find a good solution for debugging using eclipse. At the moment, it is easier to debug in browsers:
 
