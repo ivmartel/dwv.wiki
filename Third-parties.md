@@ -8,5 +8,5 @@ These are the third parties used in the application:
 
 These are third parties used in the project:
 
- * qunit: [[http://docs.jquery.com/QUnit]], version [1.5.0](http://jquery.org/updates/2012/04/07/status-update-24/) of 04/04/2012
+ * qunit: [[http://qunitjs.com/]], version [1.10.0](https://github.com/jquery/qunit/blob/v1.10.0/History.md) of 04/04/2012
  * jsdoc-toolkit: [[http://code.google.com/p/jsdoc-toolkit/]], version 2.4.0 of 06/2010
