@@ -1,3 +1,11 @@
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv_mobile-v0.2.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_mobile-v0.2.png" height="50%" width="50%"/></a>
+
+_Snapshot of dwv 'mobile' (v0.2) in Chrome 22 under Microsoft Windows7._
+
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.2.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.2.png" height="50%" width="50%"/></a>
+
+_Snapshot of dwv 'static' (v0.2) in Chrome 22 under Microsoft Windows7._
+
 <a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.1.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.1.png" height="50%" width="50%"/></a>
 
 _Snapshot of dwv (v0.1) in Chrome 19 under Microsoft Windows7._
