@@ -1,6 +1,7 @@
-<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.1.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.1.png" height="50%" width="50%"/></a>
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.2.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.2.png" height="50%" width="50%"/></a>
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv_mobile-v0.2.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_mobile-v0.2.png" height="50%" width="27%"/></a>
 
-_Snapshot of dwv v0.1 in Chrome 19 under Microsoft Windows7._
+_Snapshot of dwv 'static' and 'mobile' v0.2 in Chrome 22 under Microsoft Windows7._
 
 DWV is **a simple javascript/HTML5 (only) Dicom Web Viewer**. It is released under GNU GPL license (see the license.txt at the root of the source code). I choose GPL because it is for me the more sustainable open source license. If, one day, people are interested in this code, I prefer that they come to me and we discuss possible exchange (and possible other license) rather than they take the code and make a 1px font reference to it in their About box of their closed source tool...
 
