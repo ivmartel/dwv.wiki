@@ -1,3 +1,7 @@
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.1.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.1.png" height="50%" width="50%"/></a>
+
+_Snapshot of dwv (v0.1) in Chrome 19 under Microsoft Windows7._
+
 <a href="https://github.com/ivmartel/dwv/wiki/images/dwv-alpha1.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-alpha1.png" height="50%" width="50%"/></a>
 
 _Snapshot of dwv (alpha1) in Chrome 18 under Microsoft Windows7._

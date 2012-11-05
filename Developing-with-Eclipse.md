@@ -1,4 +1,4 @@
-I recommend using Eclipse to develop dwv. Eclipse has plugins for javascript development (in the WebTools) that ease the code writing. There is also a plugin for Git integration (EGit). Eclipse project settings are available from the source root folder.
+I recommend using Eclipse to develop dwv. Eclipse has plugins for javascript development (in the WebTools) that ease the code writing. There is also a plugin for Git integration (EGit). Eclipse project settings are available from the source root folder. These tips were made for Eclipse Indigo (3.7).
 
 # Eclipse set up
 
@@ -12,7 +12,7 @@ I recommend using Eclipse to develop dwv. Eclipse has plugins for javascript dev
 * First set up your SSH settings by adding your signature file in the preferences (search for SSH2),
 * Modify the Git `Default Repository folder` in the preferences (search for Git) to point to the folder where you want to do the checkout,
 * Under the git view, click on the `Clone a Git Repository and add the clone to this view`,
-* Paste the url given on the github front page, select the `ssh` protocol and click `Next`,
+* Paste the url given on the github front page for the ssh protocol, select the `ssh` protocol and click `Next`,
 * Choose a branch and click `Next`,
 * Verify the settings and click `Finish`.
 
@@ -34,5 +34,5 @@ Just double click on the `index.html` file or right click and then choose `Open 
 # Settings
 To avoid getting errors from the external projects:
 
- * In the project properties, under `JavaScript > Include Path` tab `Source`, add `ext/*` as an excluded path
+ * In the project properties, under `JavaScript > Include Path` tab `Source`, add `ext/` as an excluded path
  * Add `/ext/` to the excluded paths of the `jslint4java` preferences

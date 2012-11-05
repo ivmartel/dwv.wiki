@@ -23,9 +23,18 @@ See structure [explanations](http://www.medinfo.cdac.in/repo/docs/tut/DCM%20v2.1
  * [nanodicom](https://github.com/nanodocumet/Nanodicom): see the 'samples' folder of this php DICOM toolkit,
  * [fruits](http://insideinsides.blogspot.com): Magnetic Resonance Imaging of Foods, retrieved some data some time ago, not sure it is still available
 
+## Test PACS
+
+ * List: http://www.dcm4che.org/confluence/pages/viewpage.action?pageId=393
+ * https://cardiacatlas.org:8443/dcm4chee-web/ (see http://www.cardiacatlas.org/web/guest/data-access for access)
+ * Gimias: http://gimias.org/home/news/170-it-services-of-gimias-development-team
+
+## WADO
+Load files from a WADO url...
+
 ## Links
  
  * DICOM is easy: [[http://dicomiseasy.blogspot.com.es/]]
  * David Clunie: [[http://www.dclunie.com/medical-image-faq/html/]]
  * Lookup: [[http://dicomlookup.com]] and [[http://www.dicomtags.com]]
- * GDCM: [[http://www.creatis.insa-lyon.fr/software/public/Gdcm/ConformanceSummary.html]]
+ * GDCM: [[http://www.creatis.insa-lyon.fr/software/public/Gdcm/ConformanceSummary.html]] and [presentation](http://2011.rmll.info/IMG/pdf/gdcm.pdf)

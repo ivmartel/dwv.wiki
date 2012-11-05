@@ -12,15 +12,18 @@
 
 ## Graphic libraries
  * jQuery: http://jquery.com/
+ * Carousel: [caroufredsel](http://caroufredsel.frebsite.nl/) and [coolcarousels](http://coolcarousels.frebsite.nl/), [Elastislide](http://tympanus.net/Development/Elastislide/)
  * Processing.js: http://ejohn.org/blog/processingjs/
  * Raphael: http://raphaeljs.com/
 
 (Canvas: https://developer.mozilla.org/En/HTML:Canvas)
 
 ## Drawing tools
+ * Aviary: http://www.aviary.com
  * Zwibbler: http://stevehanov.ca/blog/index.php?id=93
  * Sketchpad: http://mugtug.com/sketchpad/
  * http://madkingsmusings.blogspot.com/2010/08/javascript-drawing-program.html
+ * http://www.williammalone.com/articles/create-html5-canvas-javascript-drawing-app/
 
 ## Other Examples
  * Opera lesson: http://dev.opera.com/articles/view/html5-canvas-painting/
@@ -28,6 +31,9 @@
 
 ## License
  * The Javascript Trap: http://www.gnu.org/philosophy/javascript-trap.html
+
+## Design
+ * GUI architecture: http://www.martinfowler.com/eaaDev/uiArchs.html
 
 ## Debugging
 I did not find a good solution for debugging using eclipse. At the moment, it is easier to debug in browsers:
