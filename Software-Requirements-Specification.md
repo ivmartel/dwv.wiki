@@ -29,3 +29,6 @@ The dwv is a DICOM Web Viewer. Here are its Software Requirements Specification 
 
 # 4. Technical
 **4.00**: The application is a web application, a standard browser (Mozilla Firefox, Google Chrome) without any extensions must be sufficient to run the application. 
+
+# Third parties
+The third parties used by the application are: [jquery](/ivmartel/dwv/blob/master/ext/jquery/readme.md) (core, ui, mobile and qunit), [flot](/ivmartel/dwv/blob/master/ext/flot/readme.md) and [openjpeg](/ivmartel/dwv/blob/master/ext/openjpeg/readme.md).
