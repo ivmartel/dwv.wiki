@@ -7,13 +7,11 @@ DWV is **a simple javascript/HTML5 (only) Dicom Web Viewer**. It is released und
 
 ## Documentation
 * [[Software Requirements Specification]]: requirements of the application
-* [[Standards]]: standards to follow
+* [[Standards]]: standards I try to follow
 * [[Benchmark]]: similar initiatives
 * [[Snapshots]]: snapshots of the application
 * [[Roadmap]]: ideas for the future
 * [[Dicom Support]]: DICOM checklist
-
-## Notes
 * [[Developing with Eclipse]]: the steps needed to set up Eclipse to develop dwv,
 * [[Javascript]]: javascript links
 * [[Trackback]]: they talk about dwv!
