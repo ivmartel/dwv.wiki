@@ -40,10 +40,6 @@ Search: [[http://www.google.com/search?hl=en&q=dicom+web+viewer+html5]]
  * [[http://code.google.com/p/droid-dicom-viewer/]]
  * [[https://sites.google.com/site/adiview/home]]
 
-# ?
-
- * [[http://www.e-stellar.com/]]
-
 # Study:
 
  * [[http://wiki.alfresco.com/wiki/DICOM_:_import_and_query_of_medical_images]]
