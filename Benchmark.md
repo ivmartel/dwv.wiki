@@ -32,6 +32,7 @@ Search: [[http://www.google.com/search?hl=en&q=dicom+web+viewer+html5]]
 
  * [[http://www.dicomlibrary.com/]]
  * (eunity)[http://www.clientoutlook.com/blog/eunity]
+ * (stratos-viewer)[http://stratos-viewer.sourceforge.net/] (Last Update: 2009-07-17)
 
 # Android
 
@@ -41,7 +42,6 @@ Search: [[http://www.google.com/search?hl=en&q=dicom+web+viewer+html5]]
 # ?
 
  * [[http://www.e-stellar.com/]]
- * [[http://stratos-viewer.sourceforge.net/]]
 
 # Study:
 
