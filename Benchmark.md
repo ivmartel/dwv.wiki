@@ -31,7 +31,7 @@ Search: [[http://www.google.com/search?hl=en&q=dicom+web+viewer+html5]]
 # Flash
 
  * [eUnity](http://www.clientoutlook.com/blog/eunity) from Client Outlook (Canada), news on their [twitter](https://twitter.com/clientoutlook)
- * [MedDream](http://www.softneta.com/meddream.html) from Sofneta (Lithuania), news on their [twitter](https://twitter.com/Softneta) (last in November 2011), used by the [dicomlibrary](http://www.dicomlibrary.com/) project
+ * [MedDream](http://www.softneta.com/meddream.html) from Sofneta (Lithuania), news on their [twitter](https://twitter.com/Softneta) (last in October 2011), used by the [dicomlibrary](http://www.dicomlibrary.com/) project
  * [stratos-viewer](http://sourceforge.net/projects/stratos-viewer/) (last update July 2009)
 
 # Android
