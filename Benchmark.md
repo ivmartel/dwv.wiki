@@ -27,7 +27,7 @@ Search: [[http://www.google.com/search?hl=en&q=dicom+web+viewer+html5]]
 # Java
 
  * [[http://www.dcm4che.org/confluence/display/proj/The+Project]]
- * [droid-dicom-viewer](http://code.google.com/p/droid-dicom-viewer/) or [Google Play](https://play.google.com/store/apps/details?id=be.ac.ulb.lisa.idot.android.dicomviewer), from Pierre Malarme (copyright 2011)
+ * [droid-dicom-viewer](http://code.google.com/p/droid-dicom-viewer/) or on [Google Play](https://play.google.com/store/apps/details?id=be.ac.ulb.lisa.idot.android.dicomviewer), from Pierre Malarme (copyright 2011)
  * [[https://sites.google.com/site/adiview/home]]
 
 # Flash
