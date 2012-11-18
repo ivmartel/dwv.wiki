@@ -27,8 +27,6 @@ Search: [[http://www.google.com/search?hl=en&q=dicom+web+viewer+html5]]
 # Java
 
  * [[http://www.dcm4che.org/confluence/display/proj/The+Project]]
- * [droid-dicom-viewer](http://code.google.com/p/droid-dicom-viewer/) or on [Google Play](https://play.google.com/store/apps/details?id=be.ac.ulb.lisa.idot.android.dicomviewer), from Pierre Malarme (copyright 2011)
- * [[https://sites.google.com/site/adiview/home]]
 
 # Flash
 
@@ -37,7 +35,16 @@ Search: [[http://www.google.com/search?hl=en&q=dicom+web+viewer+html5]]
  * Stellar from [Novealis](http://www.novealis.com) (Lyon, France) (last update 2011)
  * [stratos-viewer](http://sourceforge.net/projects/stratos-viewer/) (last update July 2009)
 
-# Study:
+# Mobile
+
+Android: [results](https://play.google.com/store/search?q=dicom&c=apps) for searching "DICOM" on Google play.
+ * [droid-dicom-viewer](http://code.google.com/p/droid-dicom-viewer/) or on [Google Play](https://play.google.com/store/apps/details?id=be.ac.ulb.lisa.idot.android.dicomviewer), from Pierre Malarme (copyright 2011)
+ * [ADIView](https://sites.google.com/site/adiview) (last update 2009)
+
+iP***: not much help from the app store in the medical section...
+ * [OsiriX HD](https://itunes.apple.com/us/app/osirix-hd/id419227089) by [Pixmeo](http://pixmeo.pixmeo.com/) (Swiss). [Aycan](http://www.aycan.com) (Germany) sells a modified OsiriX PRO.
+
+# Study
 
  * [[http://wiki.alfresco.com/wiki/DICOM_:_import_and_query_of_medical_images]]
  * [[http://www.e-dicom.com/viewers.php]]
