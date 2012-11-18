@@ -31,8 +31,8 @@ Search: [[http://www.google.com/search?hl=en&q=dicom+web+viewer+html5]]
 # Flash
 
  * [[http://www.dicomlibrary.com/]]
- * (eunity)[http://www.clientoutlook.com/blog/eunity]
- * (stratos-viewer)[http://stratos-viewer.sourceforge.net/] (Last Update: 2009-07-17)
+ * [eunity](http://www.clientoutlook.com/blog/eunity)
+ * [stratos-viewer](http://stratos-viewer.sourceforge.net/) (Last Update: 2009-07-17)
 
 # Android
 
