@@ -8,5 +8,5 @@ Other ideas:
 
 Funding:
 
-* [Challenges](http://www.health2con.com/devchallenge/) from health2con
+* [Challenges](http://www.health2con.com/devchallenge/) from health2con (as done in this [presentation](http://www.slideshare.net/cthan/ocular-imaging-challenge))
 
