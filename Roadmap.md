@@ -5,7 +5,8 @@ Other ideas:
 * MPR (http://en.wikipedia.org/wiki/X-ray_computed_tomography#Multiplanar_reconstruction)
 * Better quantification with object properties window
 * projections with wegGL (as kyle)?
-* livewire:
- * theory: http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.89.2987
- * implementation: http://code.google.com/p/livewire-javascript/
+
+Funding:
+
+* [Challenges](http://www.health2con.com/devchallenge/) from health2con
 
