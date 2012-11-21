@@ -9,5 +9,5 @@ Other ideas:
 Funding:
 
 * [Challenges](http://www.health2con.com/devchallenge/) from health2con (US) (as done in this [presentation](http://www.slideshare.net/cthan/ocular-imaging-challenge))
-* [mozillaignite](https://mozillaignite.org/)
+* [mozillaignite](https://mozillaignite.org/) (US)
 
