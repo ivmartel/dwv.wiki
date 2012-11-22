@@ -4,25 +4,25 @@
 
 Images
 
- * [[https://github.com/infogosoft/jsdicom]]
- * [[http://kile.stravaganza.org/blog]] (last post 08/2011)
- * [[http://www.infomedica.hr/html5/]] (last post 04/2011)
- * [[http://forums.dcm4che.org/jiveforums/thread.jspa?threadID=2509]] (thread of 05/2010)
- * [[http://ajaxian.kr/2010/05/22/dicom-client-on-google-chrome-browser-using-html5/]] (post of 05/2010)
- * [[http://dicomsee.appspot.com/]]
+ * [jsdicom](https://github.com/infogosoft/jsdicom) (GPL) from [Infogosoft](http://www.infogosoft.com/)
+ * Kiles' [blog](http://kile.stravaganza.org/blog) (last post 08/2011)
+ * [pacs2u](http://www.pacs2u.com/) from [Infomedica](http://www.infomedica.hr/html5/) (Croatia) (last post 10/2012)
+ * thread from [dcm4che](http://forums.dcm4che.org/jiveforums/thread.jspa?threadID=2509) (thread of 05/2010)
+ * Ajaxians' [blog](http://ajaxian.kr/2010/05/22/dicom-client-on-google-chrome-browser-using-html5/) (post of 05/2010)
+ * [dicomsee](http://dicomsee.appspot.com/)
  * [Leadtools](http://www.leadtools.com/sdk/medical/dicom.htm): imaging sdk, see the [demo](http://demo.leadtools.com/MedicalViewer/) and code on [codeproject](http://www.codeproject.com/Articles/397527/HTML5-Zero-Footprint-Viewer-for-DICOM-and-PACS)
 
-See also: [[http://healthcareit.stackexchange.com/questions/529/developing-an-open-source-html5-dicom-viewer]]
+See also this post on : [healthcareit.stackexchange](http://healthcareit.stackexchange.com/questions/529/developing-an-open-source-html5-dicom-viewer)
 
 Meshes
 
- * [[http://paraview.org/Wiki/ParaViewWeb]]
- * [[http://visiblepatient.eu/]]
- * [[http://www.zygotebody.com/]] ([[http://www.zygote.com/]])
- * [[http://code.google.com/p/open-3d-viewer/]]
- * [[http://www.goxtk.com/]]
+ * [ParaViewWeb](http://paraview.org/Wiki/ParaViewWeb)
+ * [Visiblepatient](http://visiblepatient.eu/)
+ * [Zygotebody](http://www.zygotebody.com/) from [Zygote](http://www.zygote.com/)
+ * [open-3d-viewer](http://code.google.com/p/open-3d-viewer/)
+ * [XTK](http://www.goxtk.com/) and commercial [Slicedrop](http://slicedrop.com/)
 
-Search: [[http://www.google.com/search?hl=en&q=dicom+web+viewer+html5]]
+Google search for [dicom+web+viewer+html5](http://www.google.com/search?hl=en&q=dicom+web+viewer+html5)
 
 # Java
 
