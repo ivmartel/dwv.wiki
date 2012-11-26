@@ -4,7 +4,7 @@ This is the second version of dwv. It was re-factored to allow multiple displays
 *Posted on November 6, 2012*
 
 ## DWV in use!
-Anindita9 talks about dwv on her blog: [dicom-viewer-in-html-5](http://anindita9.wordpress.com/2012/05/18/build-medical-radiology-dicom-viewer-in-html-5-jquery-for-iphone/).
+Anindita9 talks about dwv on her blog: [dicom-viewer-in-html-5](http://anindita9.wordpress.com/2012/05/18/build-medical-radiology-dicom-viewer-in-html-5-jquery-for-iphone/). Found while searching for [dwv dicom](https://www.google.com/search?q=dwv+dicom) on Google.
 
 *Posted on May 18, 2012*
 
