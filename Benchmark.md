@@ -6,7 +6,6 @@ Images
 
  * [jsdicom](https://github.com/infogosoft/jsdicom) (GPL) from [Infogosoft](http://www.infogosoft.com/)
  * Kiles' [blog](http://kile.stravaganza.org/blog) (last post 08/2011)
- * [pacs2u](http://www.pacs2u.com/) from [Infomedica](http://www.infomedica.hr/html5/) (Croatia) (last post 10/2012)
  * thread from [dcm4che](http://forums.dcm4che.org/jiveforums/thread.jspa?threadID=2509) (thread of 05/2010)
  * Ajaxians' [blog](http://ajaxian.kr/2010/05/22/dicom-client-on-google-chrome-browser-using-html5/) (post of 05/2010)
  * [dicomsee](http://dicomsee.appspot.com/)
@@ -24,27 +23,26 @@ Meshes
 
 Google search for [dicom+web+viewer+html5](http://www.google.com/search?hl=en&q=dicom+web+viewer+html5)
 
-# Java
-
- * [[http://www.dcm4che.org/confluence/display/proj/The+Project]]
-
-# Flash
-
- * [eUnity](http://www.clientoutlook.com/blog/eunity) from Client Outlook (Canada), news on their [twitter](https://twitter.com/clientoutlook)
- * [MedDream](http://www.softneta.com/meddream.html) from Sofneta (Lithuania), news on their [twitter](https://twitter.com/Softneta) (last in October 2011), used by the [dicomlibrary](http://www.dicomlibrary.com/) project
- * Stellar from [Novealis](http://www.novealis.com) (Lyon, France) (last update 2011)
+Using other technologies:
+ * [dcm4che](http://www.dcm4che.org/confluence/display/proj/The+Project) **JAVA**
  * [stratos-viewer](http://sourceforge.net/projects/stratos-viewer/) (last update July 2009)
+ * [droid-dicom-viewer](http://code.google.com/p/droid-dicom-viewer/) or on [Google Play](https://play.google.com/store/apps/details?id=be.ac.ulb.lisa.idot.android.dicomviewer), from Pierre Malarme (copyright 2011), ex [ADIView](https://sites.google.com/site/adiview) **JAVA** (Android)
 
-# Mobile
+# Commercial
 
-Android: [results](https://play.google.com/store/search?q=dicom&c=apps) for searching "DICOM" on Google play.
- * [droid-dicom-viewer](http://code.google.com/p/droid-dicom-viewer/) or on [Google Play](https://play.google.com/store/apps/details?id=be.ac.ulb.lisa.idot.android.dicomviewer), from Pierre Malarme (copyright 2011)
- * [ADIView](https://sites.google.com/site/adiview) (last update 2009)
+ * [pacs2u](http://www.pacs2u.com/) from [Infomedica](http://www.infomedica.hr/html5/) (Croatia) (last post 10/2012). tech: **HTML5**
+ * [eUnity](http://www.clientoutlook.com/blog/eunity) from Client Outlook (Canada, [twitter](https://twitter.com/clientoutlook)). tech: **FLASH**
+ * [MedDream](http://www.softneta.com/meddream.html) from [Sofneta]((http://www.softneta.com) (Lithuania, [twitter](https://twitter.com/Softneta) (last in October 2011), used by the [dicomlibrary](http://www.dicomlibrary.com/) project. tech: **FLASH**
+ * Stellar from [Novealis](http://www.novealis.com) (Lyon, France) (last update 2011). tech: 100% web (**?**)
+ * [OsiriX HD](https://itunes.apple.com/us/app/osirix-hd/id419227089) by [Pixmeo](http://pixmeo.pixmeo.com/) (Swiss). [Aycan](http://www.aycan.com) (Germany) sells a modified OsiriX PRO. tech: **Objective C**
+ * [ResolutionMD](http://www.calgaryscientific.com/resolutionmd/) from [Calgary Scientific](http://www.calgaryscientific.com/) (Calgary, [twitter](https://twitter.com/calsci)). tech: **?**
+ * [MIM Mobile](http://www.mimsoftware.com/markets/mobile/) from [MIM](http://www.mimsoftware.com) (Cleveland). tech: **JAVA**
+ * [iConnect](http://www.merge.com/Solutions/Interoperability/iConnect-Access.aspx) from [Merge](http://www.merge.com). Tech: **?**
+ * Airstrip Imaging ? from [Airstrip](http://airstriptech.com). Tech: **?**
 
-iP***: not much help from the app store in the medical section...
- * [OsiriX HD](https://itunes.apple.com/us/app/osirix-hd/id419227089) by [Pixmeo](http://pixmeo.pixmeo.com/) (Swiss). [Aycan](http://www.aycan.com) (Germany) sells a modified OsiriX PRO.
+Android: [results](https://play.google.com/store/search?q=dicom&c=apps) for searching "DICOM" on Google play. Not much help from the Apple app store in the medical section. [imedicalapps](http://www.imedicalapps.com) makes regular top apps lists.
 
-# Study
+# Others
 
  * [[http://wiki.alfresco.com/wiki/DICOM_:_import_and_query_of_medical_images]]
  * [[http://www.e-dicom.com/viewers.php]]
