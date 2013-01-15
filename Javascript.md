@@ -17,7 +17,7 @@
  * Raphael: http://raphaeljs.com/
 
 References:
- * Canvas: https://developer.mozilla.org/En/HTML:Canvas)
+ * Canvas: https://developer.mozilla.org/En/HTML:Canvas
  * WebGl: https://developer.mozilla.org/en-US/docs/WebGL
 
 ## Drawing tools
