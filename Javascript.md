@@ -9,14 +9,16 @@
  * Passing arguments: http://snook.ca/archives/javascript/javascript_pass
  * Minimise: http://closure-compiler.appspot.com/home
  * MVC? http://javascriptmvc.com/
+ * jQuery: http://jquery.com/
 
 ## Graphic libraries
- * jQuery: http://jquery.com/
  * Carousel: [caroufredsel](http://caroufredsel.frebsite.nl/) and [coolcarousels](http://coolcarousels.frebsite.nl/), [Elastislide](http://tympanus.net/Development/Elastislide/)
  * Processing.js: http://ejohn.org/blog/processingjs/
  * Raphael: http://raphaeljs.com/
 
-(Canvas: https://developer.mozilla.org/En/HTML:Canvas)
+References:
+ * Canvas: https://developer.mozilla.org/En/HTML:Canvas)
+ * WebGl: https://developer.mozilla.org/en-US/docs/WebGL
 
 ## Drawing tools
  * Aviary: http://www.aviary.com
