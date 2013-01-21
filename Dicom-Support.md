@@ -25,6 +25,10 @@ See structure [explanations](http://www.medinfo.cdac.in/repo/docs/tut/DCM%20v2.1
  * Demo data for XTK: http://x.babymri.org/?53320924&.dcm
  * See the list of [aycan](http://www.aycan.de/lp/sample-dicom-images.html)
 
+## PACS
+ * [Conquest](http://ingenium.home.xs4all.nl/dicom.html) ([install under linux](http://blog.kyodium.net/2010/10/install-conquest-on-ubuntu-1004.html) after [installing apache](http://www.howtoforge.com/installing-apache2-with-php5-and-mysql-support-on-fedora-17-lamp)).
+ * dcm4chee
+
 ## Test PACS
 
  * List: http://www.dcm4che.org/confluence/pages/viewpage.action?pageId=393
