@@ -27,11 +27,11 @@ See structure [explanations](http://www.medinfo.cdac.in/repo/docs/tut/DCM%20v2.1
 
 ## PACS
  * [Conquest](http://ingenium.home.xs4all.nl/dicom.html)
-  * Under Fedora 18: [install under ubuntu linux](http://blog.kyodium.net/2010/10/install-conquest-on-ubuntu-1004.html) after [installing apache](http://www.howtoforge.com/installing-apache2-with-php5-and-mysql-support-on-fedora-17-lamp)
-   * the g++ fedora package is called `gcc-c++`
-   * the cgi-bin folder is in `/var/www` 
-   * launching services is done using `systemctl`: for example `systemctl start httpd.service` and `systemctl start mysqld.service`
-  * Under Windows7: using wamp (install as admin), the cgi bin folder is in `wamp/bin/apache/apache##/cgi-bin`
+    * Under Fedora 18: [install under ubuntu linux](http://blog.kyodium.net/2010/10/install-conquest-on-ubuntu-1004.html) after [installing apache](http://www.howtoforge.com/installing-apache2-with-php5-and-mysql-support-on-fedora-17-lamp)
+      * the g++ fedora package is called `gcc-c++`
+      * the cgi-bin folder is in `/var/www` 
+      * launching services is done using `systemctl`: for example `systemctl start httpd.service` and `systemctl start mysqld.service`
+    * Under Windows7: using [wamp5](http://www.wampserver.com/) (install as admin, see [forum](http://forum.wampserver.com/read.php?1,88043)), the cgi bin folder is in `wamp/bin/apache/apache##/cgi-bin`
  * dcm4chee
 
 ## Test PACS
