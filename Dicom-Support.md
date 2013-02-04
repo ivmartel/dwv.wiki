@@ -26,7 +26,7 @@ See structure [explanations](http://www.medinfo.cdac.in/repo/docs/tut/DCM%20v2.1
  * See the list of [aycan](http://www.aycan.de/lp/sample-dicom-images.html)
 
 ## PACS
- * [Conquest](http://ingenium.home.xs4all.nl/dicom.html): [1.4.16](ftp://ftp-rt.nki.nl/outbox/MarcelVanHerk/dicomserver/dicomserver1416.zip) with update [k](ftp://ftp-rt.nki.nl/outbox/MarcelVanHerk/dicomserver/ConquestUpdate1416k.zip)
+ * [Conquest](http://ingenium.home.xs4all.nl/dicom.html): [1.4.16](ftp://ftp-rt.nki.nl/outbox/MarcelVanHerk/dicomserver/dicomserver1416.zip) with update [k](ftp://ftp-rt.nki.nl/outbox/MarcelVanHerk/dicomserver/ConquestUpdate1416k.zip) (otherwise no wado with application/dicom)
     * Under Fedora 18: [install under ubuntu linux](http://blog.kyodium.net/2010/10/install-conquest-on-ubuntu-1004.html) after [installing apache](http://www.howtoforge.com/installing-apache2-with-php5-and-mysql-support-on-fedora-17-lamp)
       * the g++ fedora package is called `gcc-c++`
       * the cgi-bin folder is in `/var/www` 
