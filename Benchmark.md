@@ -41,6 +41,7 @@ Using other technologies:
  * Airstrip Imaging ? from [Airstrip](http://airstriptech.com). Tech: **?**
  * [iClarity](http://icrcompany.com/PACS/iclarity.html) from [ICR](http://icrcompany.com/). Tech: **?**
  * [viewer](http://www.youtube.com/watch?v=keAaRxQ782M) from [Medikka](http://www.medikka.com/). Tech: **HTML5**
+ * [transdicom](http://www.trans-consult.org/products/transdicom-html5-webviewer/) from [trans-consult](http://www.trans-consult.org). Tech: **HTML5**
 
 Android: [results](https://play.google.com/store/search?q=dicom&c=apps) for searching "DICOM" on Google play. Not much help from the Apple app store in the medical section. [imedicalapps](http://www.imedicalapps.com) makes regular top apps lists.
 
