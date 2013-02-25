@@ -32,7 +32,8 @@ See structure [explanations](http://www.medinfo.cdac.in/repo/docs/tut/DCM%20v2.1
       * the cgi-bin folder is in `/var/www` 
       * launching services is done using `systemctl`: for example `systemctl start httpd.service` and `systemctl start mysqld.service`
     * Under Windows7: using [wamp5](http://www.wampserver.com/) (install as admin, see [forum](http://forum.wampserver.com/read.php?1,88043)), the cgi bin folder is in `wamp/bin/apache/apache##/cgi-bin`
- * dcm4chee
+ * [dcm4che](http://www.dcm4che.org/):
+  * [2.17.1 Installation](http://www.dcm4che.org/confluence/display/ee2/Installation)
 
 ## Test PACS
 
