@@ -45,6 +45,7 @@ Note: for development purposes, run Google Chrome with `--disable-web-security` 
  * List: http://www.dcm4che.org/confluence/pages/viewpage.action?pageId=393
  * https://cardiacatlas.org:8443/dcm4chee-web/ (see http://www.cardiacatlas.org/web/guest/data-access for access)
  * Gimias: http://gimias.org/home/news/170-it-services-of-gimias-development-team
+ * [dicom.vital-it.ch](http://dicom.vital-it.ch:8089/dcm4chee-web3/), user/user
 
 ## Links
  
