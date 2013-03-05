@@ -3,7 +3,9 @@
 
 _Snapshot of dwv 'static' and 'mobile' v0.2 in Chrome 22 under Microsoft Windows7._
 
-DWV is **a simple javascript/HTML5 (only) Dicom Web Viewer**. It is released under GNU GPL license (see the license.txt at the root of the source code). I choose GPL because it is for me the more sustainable open source license. If, one day, people are interested in this code, I prefer that they come to me and we discuss possible exchange (and possible other license) rather than they take the code and make a 1px font reference to it in their About box of their closed source tool...
+DWV is **a simple javascript/HTML5 (only) Dicom Web Viewer**. This means that you can use it on any platform that provides a modern browser (laptop, tablet, phone and even modern TVs), without the need to install any plug-in.
+
+It is released under GNU GPL license (see the license.txt at the root of the source code). I choose GPL because it is for me the more sustainable open source license. If, one day, people are interested in this code, I prefer that they come to me and we discuss possible exchange (and possible other license) rather than they take the code and make a 1px font reference to it in their About box of their closed source tool...
 
 Demos can be found here: http://ivmartel.github.com/dwv/
 
