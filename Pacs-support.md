@@ -1,4 +1,4 @@
-This page details some PACS in which DWV was integrated, this via the Web Access to Dicom Object (WADO) protocol (see [Dicom-support]). Note: for development purposes, run Google Chrome with `--disable-web-security` if DWV is not deployed within the PACS. 
+This page details some PACS in which DWV was integrated, this via the Web Access to Dicom Object (WADO) protocol (see [[Dicom Support]]). Note: for development purposes, run Google Chrome with `--disable-web-security` if DWV is not deployed within the PACS. 
 
 ## Conquest
 [Conquest](http://ingenium.home.xs4all.nl/dicom.html): a full featured DICOM server based on the public domain UCDMC DICOM code ([entry](http://www.idoimaging.com/program/183) on idoimaging).
@@ -24,5 +24,3 @@ Tested version: [2.17.1 Installation](http://www.dcm4che.org/confluence/display/
  * https://cardiacatlas.org:8443/dcm4chee-web/ (see http://www.cardiacatlas.org/web/guest/data-access for access)
  * Gimias: http://gimias.org/home/news/170-it-services-of-gimias-development-team
  * [dicom.vital-it.ch](http://dicom.vital-it.ch:8089/dcm4chee-web3/), user/user
-
-## Links
