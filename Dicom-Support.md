@@ -26,27 +26,6 @@ See structure [explanations](http://www.medinfo.cdac.in/repo/docs/tut/DCM%20v2.1
  * Wado demo data from Switzerland (JPEG2000): [dicom.vital-it.ch](http://dicom.vital-it.ch:8089/wado?requestType=WADO&contentType=application/dicom&studyUID=2.16.840.1.113669.632.20.1211.10000744858&seriesUID=1.3.6.1.4.1.19291.2.1.2.2413568109772100001&objectUID=1.3.6.1.4.1.19291.2.1.3.2413568110716100007)
  * See the list of [aycan](http://www.aycan.de/lp/sample-dicom-images.html)
 
-## PACS
- * [Conquest](http://ingenium.home.xs4all.nl/dicom.html): [1.4.16](ftp://ftp-rt.nki.nl/outbox/MarcelVanHerk/dicomserver/dicomserver1416.zip) with update [k](ftp://ftp-rt.nki.nl/outbox/MarcelVanHerk/dicomserver/ConquestUpdate1416k.zip) (otherwise no wado with application/dicom)
-    * Under Fedora 18: [install under ubuntu linux](http://blog.kyodium.net/2010/10/install-conquest-on-ubuntu-1004.html) after [installing apache](http://www.howtoforge.com/installing-apache2-with-php5-and-mysql-support-on-fedora-17-lamp)
-      * the g++ fedora package is called `gcc-c++`
-      * the cgi-bin folder is in `/var/www` 
-      * launching services is done using `systemctl`: for example `systemctl start httpd.service` and `systemctl start mysqld.service`
-    * Under Windows7: 
-      * using [wamp5](http://www.wampserver.com/) (install as admin, see [forum](http://forum.wampserver.com/read.php?1,88043)), the cgi bin folder is in `wamp/bin/apache/apache##/cgi-bin`
-      * Mysql provides a bundle including a server: [MySQL Community Server](http://www.mysql.com/downloads/mysql/)
- * [dcm4che](http://www.dcm4che.org/):
-  * [2.17.1 Installation](http://www.dcm4che.org/confluence/display/ee2/Installation)
-
-Note: for development purposes, run Google Chrome with `--disable-web-security` if DWV is not deployed with your PACS.
-
-## Test PACS
-
- * List: http://www.dcm4che.org/confluence/pages/viewpage.action?pageId=393
- * https://cardiacatlas.org:8443/dcm4chee-web/ (see http://www.cardiacatlas.org/web/guest/data-access for access)
- * Gimias: http://gimias.org/home/news/170-it-services-of-gimias-development-team
- * [dicom.vital-it.ch](http://dicom.vital-it.ch:8089/dcm4chee-web3/), user/user
-
 ## Links
  
  * DICOM is easy: [[http://dicomiseasy.blogspot.com.es/]]
