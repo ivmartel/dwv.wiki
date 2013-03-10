@@ -1,0 +1,24 @@
+This page details some PACS in which DWV was integrated. Note: for development purposes, run Google Chrome with `--disable-web-security` if DWV is not deployed within the PACS.
+
+## Conquest
+[Conquest](http://ingenium.home.xs4all.nl/dicom.html): [1.4.17alpha](ftp://ftp-rt.nki.nl/outbox/MarcelVanHerk/dicomserver/dicomserver1417alpha.zip)  (otherwise no wado with application/dicom)
+  * Under Fedora 18: [install under ubuntu linux](http://blog.kyodium.net/2010/10/install-conquest-on-ubuntu-1004.html) after [installing apache](http://www.howtoforge.com/installing-apache2-with-php5-and-mysql-support-on-fedora-17-lamp)
+    * the g++ fedora package is called `gcc-c++`
+    * the cgi-bin folder is in `/var/www` 
+    * launching services is done using `systemctl`: for example `systemctl start httpd.service` and `systemctl start mysqld.service`
+  * Under Windows7: 
+    * using [wamp5](http://www.wampserver.com/) (install as admin, see [forum](http://forum.wampserver.com/read.php?1,88043)), the cgi bin folder is in `wamp/bin/apache/apache##/cgi-bin`
+    * Mysql provides a bundle including a server: [MySQL Community Server](http://www.mysql.com/downloads/mysql/)
+
+## Dcm4che
+[dcm4che](http://www.dcm4che.org/):
+  * [2.17.1 Installation](http://www.dcm4che.org/confluence/display/ee2/Installation)
+
+## Test PACS
+
+ * List: http://www.dcm4che.org/confluence/pages/viewpage.action?pageId=393
+ * https://cardiacatlas.org:8443/dcm4chee-web/ (see http://www.cardiacatlas.org/web/guest/data-access for access)
+ * Gimias: http://gimias.org/home/news/170-it-services-of-gimias-development-team
+ * [dicom.vital-it.ch](http://dicom.vital-it.ch:8089/dcm4chee-web3/), user/user
+
+## Links
