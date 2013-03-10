@@ -17,9 +17,11 @@ See structure [explanations](http://www.medinfo.cdac.in/repo/docs/tut/DCM%20v2.1
 
 ## WADO
 Web Access to Dicom persistent Objects (WADO): [Part 18](http://medical.nema.org/Dicom/2011/11_18pu.pdf) of 2011. Arguments follow regular URI standard.
-  * `requestType`: WADO (**required**)
-  * `contentType`: application/dicom, image/jpeg, image/gif, image/png, image/jp2 (**required**)
-  * `studyUID`, `seriesUID`, `objectUID` (**required**)
+  * `requestType`: WADO. **Required**
+  * `contentType`: application/dicom, image/jpeg, image/gif, image/png, image/jp2. **Required**
+  * `studyUID`, `seriesUID`, `objectUID`. **Required**
+  * `anonymise`: true or false.
+  * If the type is image, then `rows`, `columns`, `windowWidth`, `windowCenter` and more can be specified.
 
 Example: wado demo data from Switzerland (JPEG2000): [dicom.vital-it.ch](http://dicom.vital-it.ch:8089/wado?requestType=WADO&contentType=application/dicom&studyUID=2.16.840.1.113669.632.20.1211.10000744858&seriesUID=1.3.6.1.4.1.19291.2.1.2.2413568109772100001&objectUID=1.3.6.1.4.1.19291.2.1.3.2413568110716100007)
 
