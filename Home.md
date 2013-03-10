@@ -16,6 +16,7 @@ Demos can be found here: http://ivmartel.github.com/dwv/
 * [[Snapshots]]: snapshots of the application
 * [[Roadmap]]: ideas for the future
 * [[Dicom Support]]: DICOM checklist
+* [[Pacs Support]]: PACS checklist
 * [[Developing with Eclipse]]: the steps needed to set up Eclipse to develop dwv
 * [[Javascript]]: javascript links
 * [[Blog]]: some sparse news
