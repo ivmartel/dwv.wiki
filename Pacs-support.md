@@ -1,7 +1,7 @@
-This page details some PACS in which DWV was integrated. Note: for development purposes, run Google Chrome with `--disable-web-security` if DWV is not deployed within the PACS.
+This page details some PACS in which DWV was integrated, this via the Web Access to Dicom Object (WADO) protocol (see [Dicom-support]). Note: for development purposes, run Google Chrome with `--disable-web-security` if DWV is not deployed within the PACS. 
 
 ## Conquest
-[Conquest](http://ingenium.home.xs4all.nl/dicom.html): a full featured DICOM server based on the public domain UCDMC DICOM code (see [page](http://www.idoimaging.com/program/183) on idoimaging).
+[Conquest](http://ingenium.home.xs4all.nl/dicom.html): a full featured DICOM server based on the public domain UCDMC DICOM code ([entry](http://www.idoimaging.com/program/183) on idoimaging).
 
 Tested version: [1.4.17alpha](ftp://ftp-rt.nki.nl/outbox/MarcelVanHerk/dicomserver/dicomserver1417alpha.zip) otherwise no wado with application/dicom and problems with lua scripts.
 
@@ -14,9 +14,9 @@ Tested version: [1.4.17alpha](ftp://ftp-rt.nki.nl/outbox/MarcelVanHerk/dicomserv
     * Mysql provides a bundle including a server: [MySQL Community Server](http://www.mysql.com/downloads/mysql/)
 
 ## Dcm4chee
-On [dcm4che](http://www.dcm4che.org/):
+On [dcm4che](http://www.dcm4che.org/): DICOM archive and image manager, forming the server side of a PACS system ([entry](http://www.idoimaging.com/program/360) on idoimaging).
 
-Tested version: [2.17.1 Installation](http://www.dcm4che.org/confluence/display/ee2/Installation)
+Tested version: [2.17.1 Installation](http://www.dcm4che.org/confluence/display/ee2/Installation).
 
 ## Test PACS
 
