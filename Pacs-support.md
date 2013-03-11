@@ -3,7 +3,7 @@ This page details some PACS in which DWV was integrated, this via the Web Access
 ## Conquest
 [Conquest](http://ingenium.home.xs4all.nl/dicom.html): a full featured DICOM server based on the public domain UCDMC DICOM code ([entry](http://www.idoimaging.com/program/183) on idoimaging).
 
-Tested version: [1.4.17alpha](ftp://ftp-rt.nki.nl/outbox/MarcelVanHerk/dicomserver/dicomserver1417alpha.zip) otherwise no wado with application/dicom and problems with lua scripts.
+Tested version: [1.4.17alpha](ftp://ftp-rt.nki.nl/outbox/MarcelVanHerk/dicomserver/dicomserver1417alpha.zip) otherwise no wado with application/dicom and problems with lua scripts. See this [thread](http://forum.image-systems.biz/viewtopic.php?f=33&t=17196) on the Conquest forum about the integration.
 
   * Under Fedora 18: [install under ubuntu linux](http://blog.kyodium.net/2010/10/install-conquest-on-ubuntu-1004.html) after [installing apache](http://www.howtoforge.com/installing-apache2-with-php5-and-mysql-support-on-fedora-17-lamp)
     * the g++ fedora package is called `gcc-c++`
