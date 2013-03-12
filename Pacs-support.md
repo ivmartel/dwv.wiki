@@ -11,7 +11,8 @@ Tested version: [1.4.17alpha](ftp://ftp-rt.nki.nl/outbox/MarcelVanHerk/dicomserv
     * launching services is done using `systemctl`: for example `systemctl start httpd.service` and `systemctl start mysqld.service`
   * Under Windows7: 
     * using [wamp5](http://www.wampserver.com/) (install as admin, see [forum](http://forum.wampserver.com/read.php?1,88043)), the cgi bin folder is in `wamp/bin/apache/apache##/cgi-bin`
-    * to launch: start the wamp service and run the `ConquestDICOMServer.exe`, you can then access the web interface at http://127.0.0.1/cgi-bin/dgate?mode=top.
+    * to launch the PACS: start the wamp service and run the `ConquestDICOMServer.exe`, you can then access the web interface at http://127.0.0.1/cgi-bin/dgate?mode=top.
+    * to setup DWV, place the `resources/dwv.lua` script in the `webserver/viewers` folder and follow the instructions written in the [dwv.lua](https://github.com/ivmartel/dwv/blob/master/resources/dwv.lua) file.
 
 ## Dcm4chee
 [dcm4che](http://www.dcm4che.org/): DICOM archive and image manager, forming the server side of a PACS system ([entry](http://www.idoimaging.com/program/360) on idoimaging).
@@ -20,7 +21,10 @@ Tested version: [2.17.1-mysql](http://sourceforge.net/projects/dcm4che/files/dcm
 
   * Under Windows7:
     * Mysql provides a bundle including a server: [MySQL Community Server](http://www.mysql.com/downloads/mysql/)
-    * to launch: start the MySQL56 service and then run the `run.bat` of the `dcm4chee-2.17.1-mysql\bin` folder, you can then access the web interface at http://127.0.0.1:8080/dcm4chee-web3/.
+    * to launch the PACS: start the MySQL56 service and then run the `run.bat` of the `bin` folder, you can then access the web interface at http://127.0.0.1:8080/dcm4chee-web3/.
+    * to setup DWV: you need to put a `dwv.jar` in the deploy folder `server\default\deploy`. To create the war file type `jar -cvf dwv.war *` in a folder containing an html file and all its dependencies. You can then access it from http://127.0.0.1:8080/dwv
+
+In progress: see the weasis installation [notes](http://www.dcm4che.org/confluence/display/WEA/Installing+Weasis+in+DCM4CHEE).
 
 ## Test PACS
 
