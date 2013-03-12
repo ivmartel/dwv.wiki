@@ -1,4 +1,4 @@
-See the issues for short term roadmap.
+See the [issues](https://github.com/ivmartel/dwv/issues) for short term road map.
 Other ideas:
 
 * Improve [[Dicom Support]]
