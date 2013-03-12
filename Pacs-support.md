@@ -11,12 +11,17 @@ Tested version: [1.4.17alpha](ftp://ftp-rt.nki.nl/outbox/MarcelVanHerk/dicomserv
     * launching services is done using `systemctl`: for example `systemctl start httpd.service` and `systemctl start mysqld.service`
   * Under Windows7: 
     * using [wamp5](http://www.wampserver.com/) (install as admin, see [forum](http://forum.wampserver.com/read.php?1,88043)), the cgi bin folder is in `wamp/bin/apache/apache##/cgi-bin`
-    * Mysql provides a bundle including a server: [MySQL Community Server](http://www.mysql.com/downloads/mysql/)
+    * to launch: start the wamp service and run the `ConquestDICOMServer.exe`, you can then access the web interface at http://127.0.0.1/cgi-bin/dgate?mode=top.
 
 ## Dcm4chee
 On [dcm4che](http://www.dcm4che.org/): DICOM archive and image manager, forming the server side of a PACS system ([entry](http://www.idoimaging.com/program/360) on idoimaging).
 
 Tested version: [2.17.1 Installation](http://www.dcm4che.org/confluence/display/ee2/Installation).
+
+  * Under Windows7:
+    * Mysql provides a bundle including a server: [MySQL Community Server](http://www.mysql.com/downloads/mysql/)
+    * to launch: start the MySQL56 service and then run the `run.bat` of the `dcm4chee-2.17.1-mysql\bin` folder, you can then access the web interface at http://localhost:8080/dcm4chee-web3/.
+
 
 ## Test PACS
 
