@@ -20,7 +20,7 @@ Tested version: [2.17.1 Installation](http://www.dcm4che.org/confluence/display/
 
   * Under Windows7:
     * Mysql provides a bundle including a server: [MySQL Community Server](http://www.mysql.com/downloads/mysql/)
-    * to launch: start the MySQL56 service and then run the `run.bat` of the `dcm4chee-2.17.1-mysql\bin` folder, you can then access the web interface at http://localhost:8080/dcm4chee-web3/.
+    * to launch: start the MySQL56 service and then run the `run.bat` of the `dcm4chee-2.17.1-mysql\bin` folder, you can then access the web interface at http://127.0.0.1:8080/dcm4chee-web3/.
 
 
 ## Test PACS
