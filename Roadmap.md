@@ -5,6 +5,7 @@ Other ideas:
 * MPR (http://en.wikipedia.org/wiki/X-ray_computed_tomography#Multiplanar_reconstruction)
 * Better quantification with object properties window
 * projections with wegGL (as kyle)?
+* Validate html
 * register as app in: [Mozilla Apps](http://www.mozilla.org/en-US/apps/), [Mozilla Demo](https://developer.mozilla.org/en-US/demos/), [Google Play](https://play.google.com/store)
 
 Funding:
