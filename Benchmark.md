@@ -13,7 +13,7 @@ Images
  * [Oviyam](http://oviyam.raster.in/), related to dcm4che see [OV](http://www.dcm4che.org/confluence/display/OV/Home). Tech: **HTML5**
  * [stratos-viewer](http://sourceforge.net/projects/stratos-viewer/) (last update July 2009)
  * [droid-dicom-viewer](http://code.google.com/p/droid-dicom-viewer/) or on [Google Play](https://play.google.com/store/apps/details?id=be.ac.ulb.lisa.idot.android.dicomviewer), from Pierre Malarme (copyright 2011), ex [ADIView](https://sites.google.com/site/adiview) Tech: **JAVA** (Android)
-
+ * [Study Centric](https://github.com/cbmi/studycentric) or [here](http://chopcbmi.org/2012/10/24/studycentric-developing-a-research-oriented-open-source-web-based-dicom-viewer/)
 See also this post on : [healthcareit.stackexchange](http://healthcareit.stackexchange.com/questions/529/developing-an-open-source-html5-dicom-viewer)
 
 Meshes
