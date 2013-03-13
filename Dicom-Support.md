@@ -29,7 +29,7 @@ Example: wado demo data from Switzerland (JPEG2000): [dicom.vital-it.ch](http://
 ## Test data
 
  * NEMA [WG04](ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG04): ftp access to different kind of DICOM data with jpeg, jpegls, jpeg2000...
- * [osirix](http://pubimage.hcuge.ch:8080/): a lot of example data sets (all encoded in JPEG2000 transfer syntax),
+ * Osirixs' [datasets](http://www.osirix-viewer.com/datasets/): a lot of example data sets (all encoded in JPEG2000 transfer syntax),
  * [gdcmData](http://sourceforge.net/apps/mediawiki/gdcm/index.php?title=General_questions#What_is_gdcmData_.3F): repository for their regression dashboard,
  * [nanodicom](https://github.com/nanodocumet/Nanodicom): see the 'samples' folder of this php DICOM toolkit,
  * [fruits](http://insideinsides.blogspot.com): Magnetic Resonance Imaging of Foods, retrieved some data some time ago, not sure it is still available
