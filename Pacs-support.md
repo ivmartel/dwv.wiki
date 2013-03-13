@@ -1,4 +1,4 @@
-This page details some PACS in which DWV was integrated, this via the Web Access to Dicom Object (WADO) protocol (see [[Dicom Support]]). Note: for development purposes, run Google Chrome with `--disable-web-security` if DWV is not deployed within the PACS. 
+This page details some PACS in which DWV was integrated, this via the Web Access to Dicom Object (WADO) protocol (see [[Dicom Support]]). By integrated, I mean that the PACS would handle the searching and once the data is found would allow the user to launch the viewer. Note: for development purposes, run Google Chrome with `--disable-web-security` if DWV is not deployed within the PACS. 
 
 ## Conquest
 [Conquest](http://ingenium.home.xs4all.nl/dicom.html): a full featured DICOM server based on the public domain UCDMC DICOM code ([entry](http://www.idoimaging.com/program/183) on idoimaging).
@@ -24,7 +24,7 @@ Tested version: [2.17.1-mysql](http://sourceforge.net/projects/dcm4che/files/dcm
     * to launch the PACS: start the MySQL56 service and then run the `run.bat` of the `bin` folder, you can then access the web interface at http://127.0.0.1:8080/dcm4chee-web3/.
     * to setup DWV: you need to put a `dwv.jar` in the deploy folder `server\default\deploy`. To create the war file type `jar -cvf dwv.war *` in a folder containing an html file and all its dependencies. You can then access it from http://127.0.0.1:8080/dwv
 
-In progress: see the weasis installation [notes](http://www.dcm4che.org/confluence/display/WEA/Installing+Weasis+in+DCM4CHEE).
+In progress: not sure if a Weasis like [installation](http://www.dcm4che.org/confluence/display/WEA/Installing+Weasis+in+DCM4CHEE) is possible...
 
 ## Test PACS
 
