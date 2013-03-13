@@ -35,6 +35,7 @@ Example: wado demo data from Switzerland (JPEG2000): [dicom.vital-it.ch](http://
  * [fruits](http://insideinsides.blogspot.com): Magnetic Resonance Imaging of Foods, retrieved some data some time ago, not sure it is still available
  * Demo data for XTK: http://x.babymri.org/?53320924&.dcm (no need to disable web security??)
  * See the list of [aycan](http://www.aycan.de/lp/sample-dicom-images.html)
+ * Washington University in St. Louis: http://erl.wustl.edu/research/dicom/imageindex.html
 
 ## Links
  
