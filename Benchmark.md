@@ -1,22 +1,21 @@
 # Benchmark
 
-## HTML5
+## Free HTML5
 
-Images
+For Images:
 
  * thread from [dcm4che](http://forums.dcm4che.org/jiveforums/thread.jspa?threadID=2509) (thread of 05/2010)
  * [jsdicom](https://github.com/infogosoft/jsdicom) (GPL) from [Infogosoft](http://www.infogosoft.com/)
  * Kiles' [blog](http://kile.stravaganza.org/blog) (last post 08/2011)
  * Ajaxians' [blog](http://ajaxian.kr/2010/05/22/dicom-client-on-google-chrome-browser-using-html5/) (post of 05/2010)
  * [dicomsee](http://dicomsee.appspot.com/)
- * [Weasis](http://www.dcm4che.org/confluence/display/WEA/Home), related to dcm4che. Tech: **JAVA**
- * [Oviyam](http://oviyam.raster.in/), related to dcm4che see [OV](http://www.dcm4che.org/confluence/display/OV/Home). Tech: **HTML5**
+ * [Oviyam](http://oviyam.raster.in/), related to dcm4che see [OV](http://www.dcm4che.org/confluence/display/OV/Home)
  * [stratos-viewer](http://sourceforge.net/projects/stratos-viewer/) (last update July 2009)
- * [droid-dicom-viewer](http://code.google.com/p/droid-dicom-viewer/) or on [Google Play](https://play.google.com/store/apps/details?id=be.ac.ulb.lisa.idot.android.dicomviewer), from Pierre Malarme (copyright 2011), ex [ADIView](https://sites.google.com/site/adiview) Tech: **JAVA** (Android)
  * [Study Centric](https://github.com/cbmi/studycentric) or [here](http://chopcbmi.org/2012/10/24/studycentric-developing-a-research-oriented-open-source-web-based-dicom-viewer/)
-See also this post on : [healthcareit.stackexchange](http://healthcareit.stackexchange.com/questions/529/developing-an-open-source-html5-dicom-viewer)
 
-Meshes
+See also this post on : [healthcareit.stackexchange](http://healthcareit.stackexchange.com/questions/529/developing-an-open-source-html5-dicom-viewer) or the Google search for [dicom+web+viewer+html5](http://www.google.com/search?hl=en&q=dicom+web+viewer+html5).
+
+For Meshes or more:
 
  * [ParaViewWeb](http://paraview.org/Wiki/ParaViewWeb)
  * [Visiblepatient](http://visiblepatient.eu/)
@@ -24,9 +23,12 @@ Meshes
  * [open-3d-viewer](http://code.google.com/p/open-3d-viewer/)
  * [XTK](http://www.goxtk.com/) and commercial [Slicedrop](http://slicedrop.com/)
 
-Google search for [dicom+web+viewer+html5](http://www.google.com/search?hl=en&q=dicom+web+viewer+html5)
+## Free others
 
-# Commercial
+ * [Weasis](http://www.dcm4che.org/confluence/display/WEA/Home), related to dcm4che. Tech: **JAVA**
+ * [droid-dicom-viewer](http://code.google.com/p/droid-dicom-viewer/) or on [Google Play](https://play.google.com/store/apps/details?id=be.ac.ulb.lisa.idot.android.dicomviewer), from Pierre Malarme (copyright 2011), ex [ADIView](https://sites.google.com/site/adiview) Tech: **JAVA** (Android)
+
+## Commercial
 
  * [Leadtools](http://www.leadtools.com/sdk/medical/dicom.htm): imaging sdk, see the [demo](http://demo.leadtools.com/MedicalViewer/) and code on [codeproject](http://www.codeproject.com/Articles/397527/HTML5-Zero-Footprint-Viewer-for-DICOM-and-PACS)
  * [pacs2u](http://www.pacs2u.com/) from [Infomedica](http://www.infomedica.hr/html5/) (Croatia) (last post 10/2012). Tech: **HTML5**
