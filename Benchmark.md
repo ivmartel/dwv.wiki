@@ -30,7 +30,7 @@ For Meshes or more:
 
 ## Commercial
 
- * [Leadtools](http://www.leadtools.com/sdk/medical/dicom.htm): imaging sdk, see the [demo](http://demo.leadtools.com/MedicalViewer/) and code on [codeproject](http://www.codeproject.com/Articles/397527/HTML5-Zero-Footprint-Viewer-for-DICOM-and-PACS)
+ * [Leadtools](http://www.leadtools.com/sdk/medical/dicom.htm): imaging sdk, see the [demo](http://demo.leadtools.com/MedicalViewer/) and code on [codeproject](http://www.codeproject.com/Articles/397527/HTML5-Zero-Footprint-Viewer-for-DICOM-and-PACS) (Charlotte, US).
  * [pacs2u](http://www.pacs2u.com/) from [Infomedica](http://www.infomedica.hr/html5/) (Croatia) (last post 10/2012). Tech: **HTML5**
  * [eUnity](http://www.clientoutlook.com/blog/eunity) from Client Outlook (Canada, [twitter](https://twitter.com/clientoutlook)). Tech: **FLASH**
  * [MedDream](http://www.softneta.com/meddream.html) from [Sofneta]((http://www.softneta.com) (Lithuania, [twitter](https://twitter.com/Softneta) (last in October 2011), used by the [dicomlibrary](http://www.dicomlibrary.com/) project. Tech: **FLASH**
@@ -38,12 +38,12 @@ For Meshes or more:
  * [OsiriX HD](https://itunes.apple.com/us/app/osirix-hd/id419227089) by [Pixmeo](http://pixmeo.pixmeo.com/) (Swiss). [Aycan](http://www.aycan.com) (Germany) sells a modified OsiriX PRO. Tech: **Objective C**
  * [ResolutionMD](http://www.calgaryscientific.com/resolutionmd/) from [Calgary Scientific](http://www.calgaryscientific.com/) (Calgary, [twitter](https://twitter.com/calsci)). Tech: **?**
  * [MIM Mobile](http://www.mimsoftware.com/markets/mobile/) from [MIM](http://www.mimsoftware.com) (Cleveland). Video: [youtube](http://www.youtube.com/watch?v=3OtMyEfyjmU). Tech: **JAVA**
- * [iConnect](http://www.merge.com/Solutions/Interoperability/iConnect-Access.aspx) from [Merge](http://www.merge.com). Tech: **?**
- * Airstrip Imaging ? from [Airstrip](http://airstriptech.com). Tech: **?**
- * [iClarity](http://icrcompany.com/PACS/iclarity.html) from [ICR](http://icrcompany.com/). Tech: **?**
- * [viewer](http://www.youtube.com/watch?v=keAaRxQ782M) from [Medikka](http://www.medikka.com/). Tech: **HTML5**
- * [transdicom](http://www.trans-consult.org/products/transdicom-html5-webviewer/) from [trans-consult](http://www.trans-consult.org). Tech: **HTML5**
- * [j4care-viewer](http://www.j4care.com/Products/J4Care%20Viewer) from [j4care](http://www.j4care.com). Tech: ?
+ * [iConnect](http://www.merge.com/Solutions/Interoperability/iConnect-Access.aspx) from [Merge](http://www.merge.com) (Chicago, US). Tech: **?**
+ * Airstrip Imaging ? from [Airstrip](http://airstriptech.com) (San Antonio, US). Tech: **?**
+ * [iClarity](http://icrcompany.com/PACS/iclarity.html) from [ICR](http://icrcompany.com/) (St. Torrance, California, US). Tech: **?**
+ * [viewer](http://www.youtube.com/watch?v=keAaRxQ782M) from [Medikka](http://www.medikka.com/) (Spain, related to kyle?). Tech: **HTML5**
+ * [transdicom](http://www.trans-consult.org/products/transdicom-html5-webviewer/) from [trans-consult](http://www.trans-consult.org) (Romania). Tech: **HTML5**
+ * [j4care-viewer](http://www.j4care.com/Products/J4Care%20Viewer) from [j4care](http://www.j4care.com) (Austria). Tech: ?
  * [VisionX](http://www.green-bamboo.com/template_2s.asp?id=26) from [Green Bamboo](http://www.green-bamboo.com). Tech: **Java**
 
 Android: [results](https://play.google.com/store/search?q=dicom&c=apps) for searching "DICOM" on Google play. Not much help from the Apple app store in the medical section. [imedicalapps](http://www.imedicalapps.com) makes regular top apps lists.
