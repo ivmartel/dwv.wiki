@@ -3,7 +3,7 @@ This page details some PACS in which DWV was integrated, this via the Web Access
 ## Conquest
 [Conquest](http://ingenium.home.xs4all.nl/dicom.html): a full featured DICOM server based on the public domain UCDMC DICOM code ([entry](http://www.idoimaging.com/program/183) on idoimaging).
 
-Tested version: [1.4.17alpha](ftp://ftp-rt.nki.nl/outbox/MarcelVanHerk/dicomserver/dicomserver1417alpha.zip) otherwise no wado with application/dicom and problems with lua scripts. See this [thread](http://forum.image-systems.biz/viewtopic.php?f=33&t=17196) on the Conquest forum about the integration.
+Tested version: [1.4.17alpha](ftp://ftp-rt.nki.nl/outbox/MarcelVanHerk/dicomserver/dicomserver1417alpha.zip) otherwise no wado with application/dicom and problems with lua scripts. See this [thread](http://forum.image-systems.biz/viewtopic.php?f=33&t=17196) on the Conquest forum and this issue [#15](https://github.com/ivmartel/dwv/issues/15).
 
   * Under Fedora 18: [install under ubuntu linux](http://blog.kyodium.net/2010/10/install-conquest-on-ubuntu-1004.html) after [installing apache](http://www.howtoforge.com/installing-apache2-with-php5-and-mysql-support-on-fedora-17-lamp)
     * the g++ fedora package is called `gcc-c++`
@@ -17,14 +17,19 @@ Tested version: [1.4.17alpha](ftp://ftp-rt.nki.nl/outbox/MarcelVanHerk/dicomserv
 ## Dcm4chee
 [dcm4che](http://www.dcm4che.org/): DICOM archive and image manager, forming the server side of a PACS system ([entry](http://www.idoimaging.com/program/360) on idoimaging).
 
-Tested version: [2.17.1-mysql](http://sourceforge.net/projects/dcm4che/files/dcm4chee/2.17.1/dcm4chee-2.17.1-mysql.zip/download) with [JBOSS 4.2.3.GA](http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.2.3.GA/jboss-4.2.3.GA.zip/download), see the installation [manual](http://www.dcm4che.org/confluence/display/ee2/Installation). See this [thread](https://groups.google.com/forum/?hl=en&fromgroups=#!topic/dcm4che/I-99m7p4N4I) on the dcm4che Google group about the integration.
+Tested version: [2.17.1-mysql](http://sourceforge.net/projects/dcm4che/files/dcm4chee/2.17.1/dcm4chee-2.17.1-mysql.zip/download) with [JBOSS 4.2.3.GA](http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.2.3.GA/jboss-4.2.3.GA.zip/download), see the installation [manual](http://www.dcm4che.org/confluence/display/ee2/Installation). See this [thread](https://groups.google.com/forum/?hl=en&fromgroups=#!topic/dcm4che/I-99m7p4N4I) on the dcm4che Google group and this issue [#1](https://github.com/ivmartel/dwv/issues/1).
 
   * Under Windows7:
     * Mysql provides a bundle including a server: [MySQL Community Server](http://www.mysql.com/downloads/mysql/)
     * to launch the PACS: start the MySQL56 service and then run the `run.bat` of the `bin` folder, you can then access the web interface at http://127.0.0.1:8080/dcm4chee-web3/.
-    * to setup DWV: you need to put a `dwv.jar` in the deploy folder `server\default\deploy`. To create the war file type `jar -cvf dwv.war *` in a folder containing an html file and all its dependencies. You can then access it from http://127.0.0.1:8080/dwv
+    * to setup DWV: you need to put a `dwv.war` in the deploy folder `server\default\deploy`. To create the war file type `jar -cvf dwv.war *` in a folder containing an html file and all its dependencies. You can then access it from http://127.0.0.1:8080/dwv
 
 In progress: not sure if a Weasis like [installation](http://www.dcm4che.org/confluence/display/WEA/Installing+Weasis+in+DCM4CHEE) is possible...
+
+## ClearCanvas
+[ClearCanvas](http://www.clearcanvas.ca): "...dedicated to making medical imaging and informatics accessible to all by offering both free open source solutions as well as easy-to-use, affordable clinical solutions approved by regulatory agencies worldwide." ([entry](http://www.idoimaging.com/program/357) on idoimaging).
+
+In progress: see issue [#22](https://github.com/ivmartel/dwv/issues/22).
 
 ## Test PACS
 
