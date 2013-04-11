@@ -9,4 +9,5 @@ These are the standards that should be used when coding for this project.
  * Documenting: use of [jsdoc-toolkit](http://code.google.com/p/jsdoc-toolkit/)
   * see the tags [reference](http://code.google.com/p/jsdoc-toolkit/wiki/TagReference)
   * see the `jsdoc.conf` file for information on how to run it
- * Versioning: [Semantic Versioning](http://semver.org/).
+ * Versioning: [Semantic Versioning](http://semver.org/)
+ * Branching: try to follow some kind of [branching model](http://nvie.com/posts/a-successful-git-branching-model/)
