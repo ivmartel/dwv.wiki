@@ -11,7 +11,7 @@ Tested version: [1.4.17alpha](ftp://ftp-rt.nki.nl/outbox/MarcelVanHerk/dicomserv
     * launching services is done using `systemctl`: for example `systemctl start httpd.service` and `systemctl start mysqld.service`
   * Under Windows7: 
     * using [wamp5](http://www.wampserver.com/) (install as admin, see [forum](http://forum.wampserver.com/read.php?1,88043)), the cgi bin folder is in `wamp/bin/apache/apache##/cgi-bin`
-    * to launch the PACS: start the wamp service and run the `ConquestDICOMServer.exe`, you can then access the web interface at http://127.0.0.1/cgi-bin/dgate?mode=top.
+    * to launch the PACS: start the wamp service and run the `ConquestDICOMServer.exe`, you can then access the web interface at http://127.0.0.1/cgi-bin/dgate.exe?mode=top.
     * to setup DWV, place the `resources/dwv.lua` script in the `webserver/viewers` folder and follow the instructions written in the [dwv.lua](https://github.com/ivmartel/dwv/blob/master/resources/dwv.lua) file.
 
 ## Dcm4chee
