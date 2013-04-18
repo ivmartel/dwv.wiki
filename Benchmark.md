@@ -53,3 +53,9 @@ Android: [results](https://play.google.com/store/search?q=dicom&c=apps) for sear
 
  * [[http://wiki.alfresco.com/wiki/DICOM_:_import_and_query_of_medical_images]]
  * [[http://www.e-dicom.com/viewers.php]]
+
+# Open source medical
+
+ * [debian-med](http://www.debian.org/devel/debian-med/): packaged software
+ * [ubuntu-med](http://ubuntuguide.org/wiki/Ubuntu-Med_FAQ): packaged software
+ * [gnumed](http://wiki.gnumed.de/bin/view/Gnumed): open patient record
