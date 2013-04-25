@@ -10,7 +10,7 @@ It is released under GNU GPL license (see the license.txt at the root of the sou
 Demos can be found here: http://ivmartel.github.com/dwv/
 
 ## Documentation
-* [[Software Requirements Specification]]: requirements of the application
+* [[User Stories]]: requirements of the application
 * [[Standards]]: standards I try to follow
 * [[Benchmark]]: similar initiatives
 * [[Snapshots]]: snapshots of the application
