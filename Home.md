@@ -14,6 +14,7 @@ Demos can be found here: http://ivmartel.github.com/dwv/
 * [[Standards]]: standards I try to follow
 * [[Benchmark]]: similar initiatives
 * [[Snapshots]]: snapshots of the application
+* [[Testing]]: test checklist
 * [[Roadmap]]: ideas for the future
 * [[Dicom Support]]: DICOM checklist
 * [[Pacs Support]]: PACS checklist
