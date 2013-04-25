@@ -28,7 +28,7 @@ Definition: I use DICOM data to mean a DICOM file.
 **3.40 Image filtering**: the user can filter the input image using thresholding, contrast enhancement and contour extraction filters.
 
 # 4. Technical
-**4.00**: The application is a web application, a browser without any extensions must be sufficient to run the application. Supported browsers are those of [jquery-ui](http://jquery.com/browser-support/) of those of [jquery-mobile](http://jquerymobile.com/gbs/).
+**4.00**: The application is a web application, a browser without any extensions must be sufficient to run the application. Supported browsers are those of [jquery](http://jquery.com/browser-support/) or those of [jquery-mobile](http://jquerymobile.com/gbs/).
 
 # Third parties
 The third parties used by the application are: [jquery](/ivmartel/dwv/blob/master/ext/jquery/readme.md) (core, ui, mobile and qunit), [flot](/ivmartel/dwv/blob/master/ext/flot/readme.md) and [openjpeg](/ivmartel/dwv/blob/master/ext/openjpeg/readme.md).
