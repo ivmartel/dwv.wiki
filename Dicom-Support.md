@@ -33,7 +33,7 @@ Example: wado demo data from Switzerland (JPEG2000): [dicom.vital-it.ch](http://
  * [gdcmData](http://sourceforge.net/apps/mediawiki/gdcm/index.php?title=General_questions#What_is_gdcmData_.3F): repository for their regression dashboard,
  * [nanodicom](https://github.com/nanodocumet/Nanodicom): see the 'samples' folder of this php DICOM toolkit,
  * [fruits](http://insideinsides.blogspot.com): Magnetic Resonance Imaging of Foods, retrieved some data some time ago, not sure it is still available
- * Demo data for XTK: http://x.babymri.org/?53320924&.dcm (no need to disable web security??)
+ * Demo data for XTK: http://x.babymri.org/?53320924&.dcm (no need to disable web security)
  * See the list of [aycan](http://www.aycan.de/lp/sample-dicom-images.html)
  * Washington University in St. Louis: http://erl.wustl.edu/research/dicom/imageindex.html
 
