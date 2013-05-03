@@ -18,11 +18,10 @@ See also this post on : [healthcareit.stackexchange](http://healthcareit.stackex
 
 For Meshes or more:
 
- * [ParaViewWeb](http://paraview.org/Wiki/ParaViewWeb)
- * [Visiblepatient](http://visiblepatient.eu/)
- * [Zygotebody](http://www.zygotebody.com/) from [Zygote](http://www.zygote.com/)
- * [open-3d-viewer](http://code.google.com/p/open-3d-viewer/)
- * [XTK](http://www.goxtk.com/) and commercial [Slicedrop](http://slicedrop.com/)
+ * [ParaViewWeb](http://paraview.org/Wiki/ParaViewWeb) from [Kitware](http://www.kitware.com/), US
+ * [Visiblepatient](http://visiblepatient.eu/) from [IRCAD](http://www.ircad.fr/), Strasbourg, France
+ * [Zygotebody](http://www.zygotebody.com/) from [Zygote](http://www.zygote.com/), uses [open-3d-viewer](http://code.google.com/p/open-3d-viewer/) (with the cow example)
+ * [XTK](http://www.goxtk.com/) and commercial [Slicedrop](http://slicedrop.com/) from Boston, US
 
 ## Free others
 
