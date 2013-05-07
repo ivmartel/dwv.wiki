@@ -1,4 +1,4 @@
-The dwv is a DICOM Web Viewer. Here are its User Stories or Requirements Specification.
+The dwv is a DICOM Web Viewer. Here is an intent at listing User Stories or Requirements Specification.
 
 # 1. I/O
 Definition: I use DICOM data to mean a DICOM file.
