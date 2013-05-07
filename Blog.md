@@ -1,5 +1,16 @@
+## v0.3
+Finally, here comes the third version of dwv. It contains its first PACS integration (see [[Pacs Support]]) and touch event support for the mobile interface. Thanks to [Marcel](https://github.com/marcelvanherk) for the Conquest PACS integration, to [Jose](https://github.com/jap1968) for his help with DICOM and all the others I bother to test dwv on different platforms.
+ * View the issues of milestone [0.3](https://github.com/ivmartel/dwv/issues?milestone=3&page=1&state=closed)
+ * Download the code from the [tags](https://github.com/ivmartel/dwv/tags) page. 
+ * Browse the code from commit [b4e6dd9d](https://github.com/ivmartel/dwv/tree/b4e6dd9d27a5f594abaa8332a0f1c5712ef83f03).
+
+*Posted on May 8, 2013*
+
 ## v0.2
-This is the second version of dwv. It was re-factored to allow multiple displays, specifically on desktop (using jquery-ui) and on mobile (using jquery-mobile). Download the code from the [tags](https://github.com/ivmartel/dwv/tags) page. Browse the code from commit [05f560b4](https://github.com/ivmartel/dwv/tree/05f560b455f4b57d640feb352ee6a2a173ce2ac3).
+This is the second version of dwv. It was re-factored to allow multiple displays, specifically on desktop (using jquery-ui) and on mobile (using jquery-mobile). 
+ * View the issues of milestone [0.2](https://github.com/ivmartel/dwv/issues?milestone=2&page=1&state=closed)
+ * Download the code from the [tags](https://github.com/ivmartel/dwv/tags) page. 
+ * Browse the code from commit [05f560b4](https://github.com/ivmartel/dwv/tree/05f560b455f4b57d640feb352ee6a2a173ce2ac3).
 
 *Posted on November 6, 2012*
 
