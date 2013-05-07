@@ -1,6 +1,6 @@
 This page details which parts of DICOM the DWV supports and also plans to support...
 
-## Transfer syntaxes
+## Transfer syntax
 See a quick [list](http://docs.intersystems.com/ens20102/csp/docbook/DocBook.UI.Page.cls?KEY=EDICOM_transfer_syntax) or the [definition](http://www.dabsoft.ch/dicom/5/10/).
 
  * 1.2.840.10008.1.2: Implicit VR - Little Endian -> <font color="green">OK</font>
@@ -13,10 +13,10 @@ See a quick [list](http://docs.intersystems.com/ens20102/csp/docbook/DocBook.UI.
  * 1.2.840.10008.1.2.5 RLE -> <font color="red">NO</font>
 
 ## Photometric Interpretation
-See a quick [list](http://www.medicalconnections.co.uk/kb/Photometric_Interpretations) or the [definition](http://www.dabsoft.ch/dicom/3/C.7.6.3.1.2/).
+See a quick [list](http://www.medicalconnections.co.uk/kb/Photometric_Interpretations) or the [definition](http://www.dabsoft.ch/dicom/3/C.7.6.3.1.2/). The [planar configuration](https://www.dabsoft.ch/dicom/3/C.7.6.3.1.3/) is used to define the memory layout of colour images.
  * MONOCHROME1 -> <font color="green">OK</font>
  * MONOCHROME2 -> <font color="green">OK</font>
- * RGB -> <font color="green">OK</font>
+ * RGB -> <font color="green">OK</font> (both planar configuration)
  * YBR -> <font color="red">NO</font>
 
 ## Data elements
