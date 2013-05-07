@@ -20,7 +20,7 @@ See a quick [list](http://www.medicalconnections.co.uk/kb/Photometric_Interpreta
  * YBR -> <font color="red">NO</font>
 
 ## Data elements
-See structure [explanations](http://www.medinfo.cdac.in/repo/docs/tut/DCM%20v2.1/HomePage.html#dataelement). Need to check the support of all possible Value Representations (VR)...
+All Value Representations (VR) should be supported. See a [quick list](http://www.dicomtags.com/vrs) or the [definition](http://www.dabsoft.ch/dicom/5/6.2/).
 
 ## WADO
 Web Access to Dicom persistent Objects (WADO): [Part 18](http://medical.nema.org/Dicom/2011/11_18pu.pdf) of 2011. Arguments follow regular URI standard.
