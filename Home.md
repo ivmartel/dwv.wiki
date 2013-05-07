@@ -1,7 +1,7 @@
-<a href="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.2.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.2.png" height="50%" width="50%"/></a>
-<a href="https://github.com/ivmartel/dwv/wiki/images/dwv_mobile-v0.2.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_mobile-v0.2.png" height="50%" width="27%"/></a>
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.2.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.3.png" height="60%" width="60%"/></a>
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv_mobile-v0.2.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_mobile-v0.3.png" height="50%" width="27%"/></a>
 
-_Snapshot of dwv 'static' and 'mobile' v0.2 in Chrome 22 under Microsoft Windows7._
+_Snapshot of dwv 'static' and 'mobile' v0.3 in Firefox 20 and Chrome 26 under Linux Fedora 18._
 
 DWV is **a simple javascript/HTML5 (only) Dicom Web Viewer**. This means that you can use it on any platform that provides a modern browser (laptop, tablet, phone and even modern TVs), without the need to install any plug-in.
 
