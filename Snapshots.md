@@ -1,4 +1,8 @@
-<a href="https://github.com/ivmartel/dwv/wiki/images/dwv_mobile-v0.3.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_mobile-v0.3.png" height="50%" width="50%"/></a>
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.3-galaxy_nexus-android404.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.3-galaxy_nexus-android404.png" height="25%"  width="25%"/></a>
+
+_Snapshot of dwv 'mobile' (v0.3) in Chrome on a Galaxy Nexus with Android 4.0.4._
+
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv_mobile-v0.3.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_mobile-v0.3.png" height="25%" width="25%"/></a>
 
 _Snapshot of dwv 'mobile' (v0.3) in Chrome 26 under Linux Fedora 18._
 
@@ -6,7 +10,7 @@ _Snapshot of dwv 'mobile' (v0.3) in Chrome 26 under Linux Fedora 18._
 
 _Snapshot of dwv 'static' (v0.3) in Fedora 20 under Linux Fedora 18._
 
-<a href="https://github.com/ivmartel/dwv/wiki/images/dwv_mobile-v0.2.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_mobile-v0.2.png" height="50%" width="50%"/></a>
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv_mobile-v0.2.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_mobile-v0.2.png" height="25%" width="25%"/></a>
 
 _Snapshot of dwv 'mobile' (v0.2) in Chrome 22 under Microsoft Windows7._
 
