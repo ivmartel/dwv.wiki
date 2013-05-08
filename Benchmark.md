@@ -48,6 +48,7 @@ For Meshes or more:
  * [VisionX](http://www.green-bamboo.com/template_2s.asp?id=26) from [Green Bamboo](http://www.green-bamboo.com). Tech: **Java**
  * KMIIS from [Kanteron](http://www.kanteron.com), Valencia. Tech: **HTML5**
  * Dicom Web Viewer from [3dicom](http://www.3dicom.es/), Valencia. Tech: **HTML5**
+ * Viewer from [DicomGrid](http://www.dicomgrid.com), Phoenix. Tech: **?**
 
 Android: [results](https://play.google.com/store/search?q=dicom&c=apps) for searching "DICOM" on Google play. Not much help from the Apple app store in the medical section. [imedicalapps](http://www.imedicalapps.com) makes regular top apps lists.
 
