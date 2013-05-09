@@ -1,4 +1,4 @@
-This page details which parts of DICOM the DWV supports and also plans to support...
+This page details which parts of DICOM the DWV supports and also plans to support... This is mainly guided by the demo data that I have, so if you have data that is not supported, please provide me some and I'll try to integrate it.
 
 ## Transfer syntax
 See a quick [list](http://docs.intersystems.com/ens20102/csp/docbook/DocBook.UI.Page.cls?KEY=EDICOM_transfer_syntax) or the [definition](http://www.dabsoft.ch/dicom/5/10/).
