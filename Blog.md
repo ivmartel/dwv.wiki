@@ -7,7 +7,8 @@ Finally, here comes the third version of dwv. It contains its first PACS integra
 These are the different configurations I've tested:
  * Windows7: Firefox 20.0.1, Google Chrome 26, Internet Explorer 10.0.9, Safari 5.1.7, Opera 12.15 (some display issues)
  * Linux Fedora 18: Firefox 20.0.1, Google Chrome 26
- * Android 4.0.4: Google Chrome
+ * Android 4.0.4: Google Chrome (slow on mono cores)
+ * IOS 6: Safari 6
 
 *Posted on May 8, 2013*
 
