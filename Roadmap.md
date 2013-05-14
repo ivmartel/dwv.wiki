@@ -16,5 +16,5 @@ Funding:
 * [Challenges](http://www.health2con.com/devchallenge/) from health2con (US) (as done in this [presentation](http://www.slideshare.net/cthan/ocular-imaging-challenge))
 * Mozilla
  * [MozillaIgnite](https://mozillaignite.org/) (US) (see [terms](https://mozillaignite.org/terms_development/))
- * Firefox OS: [phones-for-apps](https://hacks.mozilla.org/2013/05/phones-for-apps-for-firefox-os/)
+ * Firefox OS: ~~[phones-for-apps](https://hacks.mozilla.org/2013/05/phones-for-apps-for-firefox-os/)~~
 
