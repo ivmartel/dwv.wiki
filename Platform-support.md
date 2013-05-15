@@ -1,0 +1,31 @@
+This page lists the platforms that were tested. If yours is not in the list, you can send me your specs and comments and I will add them to the list.
+
+## Static
+By static I mean desktops and laptops. The interaction is done with a mouse. Everything should run smoothly on modern machines. The limitations will be caused by the browsers. DWV should support the same as jquery and jquery-ui ([list](http://jquery.com/browser-support/)) but just in case, I tried:
+
+| Browser | Version | v0.3 |
+|---------|---------|------|
+| Firefox | 20.0.1 | OK |
+| Google Chrome | 26.0 | OK |
+| IE | 10.0.9 | OK |
+| Safari | 5.1.7 | OK |
+| Opera | 12.15 | display issues |
+
+## Mobile
+By mobile I mean phones and tablets. The interaction is done with a finger.
+
+| Id | Type | Brand | Name | CPU | Cores | GHz | RAM (MB) | OS | Browser | v0.3 |
+|----|------|-------|------|-----|-------|-----|----------|----|---------|----------|
+| Tonio | phone | Samsung | [Galaxy Nexus](http://en.wikipedia.org/wiki/Galaxy_Nexus) | ARM Cortex | 2 | 1.2 | 1024 | Android 4.0.4 | Android Chrome | OK |
+| Ainex | phone | Apple | [IPhone 5](http://en.wikipedia.org/wiki/Iphone_5) | Apple ARM | 2 | 1.3 | 1000 | IOS 6 | Safari 6 | OK |
+| Enroc | phone | Sony | [Xperia Neo V](http://en.wikipedia.org/wiki/Sony_Ericsson_Xperia_neo_V) | Qualcomm S2 | 1 | 1 | 512 | Android 4.0.4 | Android Chrome | OK |
+
+| Id | Type | Brand | Name | CPU | Cores | GHz | RAM (GB) | OS | Browser | v0.3 |
+|----|------|-------|------|-----|-------|-----|----------|----|---------|----------|
+| Jaja | tablet| Samsung | [Galaxy Tab 2 10.1](http://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_2_%2810.1%29) | Texas Inst OMAP | 2 | 1 | 1000 | Android 4.0 | Android Chrome | OK with downloaded chrome, problems with Firefox |
+| Coil | tablet| Samsung |  | | | | | | | 
+
+## Links
+ * Android: [version history](http://en.wikipedia.org/wiki/Android_version_history), [list of devices](http://en.wikipedia.org/wiki/List_of_Android_devices)
+ * IOS: [general](http://en.wikipedia.org/wiki/IOS), [list of devices](http://en.wikipedia.org/wiki/List_of_iOS_devices)
+
