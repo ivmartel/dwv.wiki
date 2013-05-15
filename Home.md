@@ -10,17 +10,19 @@ It is released under GNU GPL license (see the license.txt at the root of the sou
 
 Demos can be found here: http://ivmartel.github.com/dwv/
 
-## Documentation
-* [[User Stories]]: requirements of the application
-* [[Standards]]: standards I try to follow
-* [[Benchmark]]: similar initiatives
+## User Documentation
+* [[Blog]]: some sparse news
 * [[Snapshots]]: snapshots of the application
-* [[Roadmap]]: ideas for the future
 * [[Dicom Support]]: DICOM checklist
 * [[Pacs Support]]: PACS checklist
 * [[Platform Support]]: Platform checklist
+* [[User Stories]]: requirements of the application
+
+## Development Documentation
+* [[Standards]]: standards I try to follow
+* [[Roadmap]]: ideas for the future
+* [[Benchmark]]: similar initiatives
 * [[Developing with Eclipse]]: the steps needed to set up Eclipse to develop dwv
 * [[Javascript]]: javascript links
-* [[Blog]]: some sparse news
 
 
