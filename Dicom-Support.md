@@ -23,7 +23,9 @@ See a quick [list](http://www.medicalconnections.co.uk/kb/Photometric_Interpreta
 All Value Representations (VR) should be supported. See a [quick list](http://www.dicomtags.com/vrs), the [definition](http://www.dabsoft.ch/dicom/5/6.2/) or an [example](http://www.leadtools.com/help/leadtools/v18/dicom/api/ltcommon/introdes.htm).
 
 ## WADO
-Web Access to Dicom persistent Objects (WADO): [Part 18](http://medical.nema.org/Dicom/2011/11_18pu.pdf) of 2011. Arguments follow regular URI standard.
+Web Access to Dicom persistent Objects (WADO): [Part 18](http://medical.nema.org/Dicom/2011/11_18pu.pdf) of 2011. Data URL can be provided in the DWV URL using `?input=` since <font color="green">v0.3</font>.
+
+Arguments follow regular URI standard.
   * `requestType`: WADO. **Required**
   * `contentType`: application/dicom, image/jpeg, image/gif, image/png, image/jp2. **Required**
   * `studyUID`, `seriesUID`, `objectUID`. **Required**
