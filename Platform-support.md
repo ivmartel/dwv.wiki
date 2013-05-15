@@ -6,6 +6,7 @@ By static I mean desktops and laptops. The interaction is done with a mouse. Eve
 | Browser | Version | v0.3 |
 |---------|---------|------|
 | Firefox | 20.0.1 | OK |
+| Firefox | 21.0 | OK |
 | Google Chrome | 26.0 | OK |
 | IE | 10.0.9 | OK |
 | Safari | 5.1.7 | OK |
