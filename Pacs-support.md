@@ -26,13 +26,12 @@ Tested version: [2.17.1-mysql](http://sourceforge.net/projects/dcm4che/files/dcm
 
 In progress: not sure if a Weasis like [installation](http://www.dcm4che.org/confluence/display/WEA/Installing+Weasis+in+DCM4CHEE) is possible...
 
+See the [dcm4chee users](http://www.dcm4che.org/confluence/pages/viewpage.action?pageId=393) for some example and some on-line test PACS:
+ * [Cardiacatlas](https://cardiacatlas.org:8443/dcm4chee-web/) (see [data access](http://www.cardiacatlas.org/web/guest/data-access))
+ * [dicom.vital-it.ch](http://dicom.vital-it.ch:8089/dcm4chee-web3/) (user/user)
+
 ## ClearCanvas
 [ClearCanvas](http://www.clearcanvas.ca): "...dedicated to making medical imaging and informatics accessible to all by offering both free open source solutions as well as easy-to-use, affordable clinical solutions approved by regulatory agencies worldwide." ([entry](http://www.idoimaging.com/program/357) on idoimaging). The code is available on [github](https://github.com/ClearCanvas/ClearCanvas).
 
 In progress: see issue [#22](https://github.com/ivmartel/dwv/issues/22).
 
-## Test PACS
-
- * [dcm4chee users](http://www.dcm4che.org/confluence/pages/viewpage.action?pageId=393)
- * [Cardiacatlas](https://cardiacatlas.org:8443/dcm4chee-web/) (see [data access](http://www.cardiacatlas.org/web/guest/data-access))
- * [dicom.vital-it.ch](http://dicom.vital-it.ch:8089/dcm4chee-web3/) (user/user)
