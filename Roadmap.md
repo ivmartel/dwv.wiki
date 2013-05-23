@@ -10,6 +10,7 @@ Other ideas:
  * [Mozilla Apps](http://www.mozilla.org/en-US/apps/) (see [quick start](https://marketplace.firefox.com/developers/docs/quick_start))
  * [Mozilla Demo](https://developer.mozilla.org/en-US/demos/),
  * [Google Play](https://play.google.com/store) (see [doc](https://developers.google.com/chrome/apps/docs/index))
+ * [Windows Apps](http://www.windowsphone.com/en-us/store/featured-apps)
 
 Funding:
 
