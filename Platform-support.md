@@ -8,6 +8,7 @@ By static I mean desktops and laptops. The interaction is done with a mouse. Eve
 | Firefox | 20.0.1 | OK, a bit slower than Chrome |
 | Firefox | 21.0 | OK, a bit slower than Chrome |
 | Google Chrome | 26.0 | OK |
+| Google Chrome | 27.0 | OK, but large drag selects all image |
 | IE | 10.0.9 | OK |
 | Safari | 5.1.7 | OK |
 | Opera | 12.15 | display issues |
