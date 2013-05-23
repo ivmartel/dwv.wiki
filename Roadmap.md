@@ -12,6 +12,8 @@ Other ideas:
  * [Google Play](https://play.google.com/store) (see [doc](https://developers.google.com/chrome/apps/docs/index))
  * [Windows Apps](http://www.windowsphone.com/en-us/store/featured-apps)
 
+(app info on [AppCircus](http://appcircus.com) or [AppsFuel](http://blog.appsfuel.com/))
+
 Funding:
 
 * [Challenges](http://www.health2con.com/devchallenge/) from health2con (US) (as done in this [presentation](http://www.slideshare.net/cthan/ocular-imaging-challenge))
