@@ -6,7 +6,7 @@ For Images:
  * [webDICOM](https://github.com/mi-kas/webDICOM)
  * thread from [dcm4che](http://forums.dcm4che.org/jiveforums/thread.jspa?threadID=2509) (thread of 05/2010)
  * [jsdicom](https://github.com/infogosoft/jsdicom) (GPL) from [Infogosoft](http://www.infogosoft.com/)
- * Kiles' [blog](http://kile.stravaganza.org/blog) (last post 08/2011)
+ * Kiles' [blog](http://kile.stravaganza.org/blog) (last DICOM post 08/2011)
  * Ajaxians' [blog](http://ajaxian.kr/2010/05/22/dicom-client-on-google-chrome-browser-using-html5/) (post of 05/2010)
  * [dicomsee](http://dicomsee.appspot.com/)
  * [Oviyam](http://oviyam.raster.in/), related to dcm4che see [OV](http://www.dcm4che.org/confluence/display/OV/Home)
