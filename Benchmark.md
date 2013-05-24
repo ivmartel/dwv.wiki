@@ -51,6 +51,7 @@ For Meshes or more:
  * Viewer from [DicomGrid](http://www.dicomgrid.com), Phoenix. Tech: **?**
  * Viewer from [Millensys](http://www.millensys.com), Cairo. Tech: **?**
  * PacsViewer from [bmd-software](http://www.bmd-software.com), Aveiro, Protugal. Tech: **HTML5**
+ * [ClariPACS](http://www.claripacs.com/) from [Stanford Medicine](http://med.stanford.edu/), US. Tech: **HTML5**
 
 Android: [results](https://play.google.com/store/search?q=dicom&c=apps) for searching "DICOM" on Google play. Not much help from the Apple app store in the medical section. [imedicalapps](http://www.imedicalapps.com) makes regular top apps lists.
 
