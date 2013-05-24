@@ -1,7 +1,6 @@
-# Benchmark
+## Free Software
 
-## Free HTML5
-
+### HTML5
 For Images:
 
  * [webDICOM](https://github.com/mi-kas/webDICOM)
@@ -23,16 +22,24 @@ For Meshes or more:
  * [Zygotebody](http://www.zygotebody.com/) from [Zygote](http://www.zygote.com/), uses [open-3d-viewer](http://code.google.com/p/open-3d-viewer/) (with the cow example)
  * [XTK](http://www.goxtk.com/) and commercial [Slicedrop](http://slicedrop.com/) from Boston, US
 
-## Free others
-
- * [Weasis](http://www.dcm4che.org/confluence/display/WEA/Home), related to dcm4che. Tech: **JAVA**
- * [droid-dicom-viewer](http://code.google.com/p/droid-dicom-viewer/) or on [Google Play](https://play.google.com/store/apps/details?id=be.ac.ulb.lisa.idot.android.dicomviewer), from Pierre Malarme (copyright 2011), ex [ADIView](https://sites.google.com/site/adiview) Tech: **JAVA** (Android)
- * [webMango](http://ric.uthscsa.edu/mango/index.html) from the [Research Imaging Institute](http://rii.uthscsa.edu/), San ANtonio, Texas. Tech: **JAVA**
+### Other language
+ * [Weasis](http://www.dcm4che.org/confluence/display/WEA/Home), related to dcm4che. Tech: **Java**
+ * [droid-dicom-viewer](http://code.google.com/p/droid-dicom-viewer/) or on [Google Play](https://play.google.com/store/apps/details?id=be.ac.ulb.lisa.idot.android.dicomviewer), from Pierre Malarme (copyright 2011), ex [ADIView](https://sites.google.com/site/adiview) Tech: **Java** (Android)
+ * [webMango](http://ric.uthscsa.edu/mango/index.html) from the [Research Imaging Institute](http://rii.uthscsa.edu/), San ANtonio, Texas. Tech: **Java**
 
 ## Commercial
 
- * [Leadtools](http://www.leadtools.com/sdk/medical/dicom.htm): imaging sdk, see the [demo](http://demo.leadtools.com/MedicalViewer/) and code on [codeproject](http://www.codeproject.com/Articles/397527/HTML5-Zero-Footprint-Viewer-for-DICOM-and-PACS) (Charlotte, US).
- * [pacs2u](http://www.pacs2u.com/) from [Infomedica](http://www.infomedica.hr/html5/) (Croatia) (last post 10/2012). Tech: **HTML5**
+### HTML5
+ * [pacs2u](http://www.pacs2u.com/) from [Infomedica](http://www.infomedica.hr/html5/) (Croatia) (last post 10/2012).
+ * [viewer](http://www.youtube.com/watch?v=keAaRxQ782M) from [Medikka](http://www.medikka.com/) (Spain, related to kyle?).
+ * [transdicom](http://www.trans-consult.org/products/transdicom-html5-webviewer/) from [trans-consult](http://www.trans-consult.org) (Romania).
+ * KMIIS from [Kanteron](http://www.kanteron.com) (Valencia).
+ * Dicom Web Viewer from [3dicom](http://www.3dicom.es/) (Valencia)
+ * PacsViewer from [bmd-software](http://www.bmd-software.com) (Aveiro, Protugal).
+ * [ClariPACS](http://www.claripacs.com/) from [Stanford Medicine](http://med.stanford.edu/) (US).
+
+### Other language
+ * [Leadtools](http://www.leadtools.com/sdk/medical/dicom.htm): imaging sdk, see the [demo](http://demo.leadtools.com/MedicalViewer/) and code on [codeproject](http://www.codeproject.com/Articles/397527/HTML5-Zero-Footprint-Viewer-for-DICOM-and-PACS) (Charlotte, US). Tech: **?**
  * [eUnity](http://www.clientoutlook.com/blog/eunity) from Client Outlook (Canada, [twitter](https://twitter.com/clientoutlook)). Tech: **FLASH**
  * [MedDream](http://www.softneta.com/meddream.html) from [Sofneta]((http://www.softneta.com) (Lithuania, [twitter](https://twitter.com/Softneta) (last in October 2011), used by the [dicomlibrary](http://www.dicomlibrary.com/) project. Tech: **FLASH**
  * Stellar from [Novealis](http://www.novealis.com) (Lyon, France) (last update 2011). Tech: 100% web (**?**)
@@ -42,25 +49,20 @@ For Meshes or more:
  * [iConnect](http://www.merge.com/Solutions/Interoperability/iConnect-Access.aspx) from [Merge](http://www.merge.com) (Chicago, US). Tech: **?**
  * Airstrip Imaging ? from [Airstrip](http://airstriptech.com) (San Antonio, US). Tech: **?**
  * [iClarity](http://icrcompany.com/PACS/iclarity.html) from [ICR](http://icrcompany.com/) (St. Torrance, California, US). Tech: **?**
- * [viewer](http://www.youtube.com/watch?v=keAaRxQ782M) from [Medikka](http://www.medikka.com/) (Spain, related to kyle?). Tech: **HTML5**
- * [transdicom](http://www.trans-consult.org/products/transdicom-html5-webviewer/) from [trans-consult](http://www.trans-consult.org) (Romania). Tech: **HTML5**
- * [j4care-viewer](http://www.j4care.com/Products/J4Care%20Viewer) from [j4care](http://www.j4care.com) (Austria). Tech: ?
+ * [j4care-viewer](http://www.j4care.com/Products/J4Care%20Viewer) from [j4care](http://www.j4care.com) (Austria). Tech: **?**
  * [VisionX](http://www.green-bamboo.com/template_2s.asp?id=26) from [Green Bamboo](http://www.green-bamboo.com). Tech: **Java**
- * KMIIS from [Kanteron](http://www.kanteron.com), Valencia. Tech: **HTML5**
- * Dicom Web Viewer from [3dicom](http://www.3dicom.es/), Valencia. Tech: **HTML5**
  * Viewer from [DicomGrid](http://www.dicomgrid.com), Phoenix. Tech: **?**
  * Viewer from [Millensys](http://www.millensys.com), Cairo. Tech: **?**
- * PacsViewer from [bmd-software](http://www.bmd-software.com), Aveiro, Protugal. Tech: **HTML5**
- * [ClariPACS](http://www.claripacs.com/) from [Stanford Medicine](http://med.stanford.edu/), US. Tech: **HTML5**
+
 
 Android: [results](https://play.google.com/store/search?q=dicom&c=apps) for searching "DICOM" on Google play. Not much help from the Apple app store in the medical section. [imedicalapps](http://www.imedicalapps.com) makes regular top apps lists.
 
-# Others
+## Others
 
  * [[http://wiki.alfresco.com/wiki/DICOM_:_import_and_query_of_medical_images]]
  * [[http://www.e-dicom.com/viewers.php]]
 
-# Open source medical
+## Open source medical
 
  * [debian-med](http://www.debian.org/devel/debian-med/): packaged software
  * [ubuntu-med](http://ubuntuguide.org/wiki/Ubuntu-Med_FAQ): packaged software
