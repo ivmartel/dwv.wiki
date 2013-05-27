@@ -69,4 +69,4 @@ Android: [results](https://play.google.com/store/search?q=dicom&c=apps) for sear
  * [ubuntu-med](http://ubuntuguide.org/wiki/Ubuntu-Med_FAQ): packaged software
  * [gnumed](http://wiki.gnumed.de/bin/view/Gnumed): open patient record
  * [gnu health](http://health.gnu.org/): free health and hospital information system. Uses viewers like [Ginkgo](http://ginkgo-cadx.com) or [Aeskulap](http://aeskulap.nongnu.org/) ([ref](http://opensource.com/health/13/3/interview-luis-falcon-gnu-health))
- * [medfloss](http://www.medfloss.org): list of open source medical software
+ * Lists: [medfloss](http://www.medfloss.org), [wikipedia](http://en.wikipedia.org/wiki/List_of_open-source_healthcare_software)
