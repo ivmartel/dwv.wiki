@@ -25,7 +25,8 @@ By mobile I mean phones and tablets. The interaction is done with a finger.
 | Id | Type | Brand | Name | CPU | Cores | GHz | RAM (GB) | OS | Browser | v0.3 |
 |----|------|-------|------|-----|-------|-----|----------|----|---------|----------|
 | Jaja | tablet| Samsung | [Galaxy Tab 2 10.1](http://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_2_%2810.1%29) | Texas Inst OMAP | 2 | 1 | 1000 | Android 4.0 | Android Chrome | OK with downloaded chrome, problems with Firefox |
-| Coil | tablet| Samsung |  | | | | | | | 
+| Ainex | tablet| Apple | [IPad Retina](http://en.wikipedia.org/wiki/IPad_%284th_generation%29) | Apple Swift | 2 | 1.4 | 1000 | iOS 6 | Safari | OK | 
+| Coil | tablet| Samsung | [ACER Icona A500](http://en.wikipedia.org/wiki/Acer_Iconia_Tab_A500) | NVIDIA tegra 2 | 2 | 1 | 1000 | Android 4.0.3 | Android Chrome | OK with downloaded chrome, problems with Firefox | 
 
 ## Links
  * Android: [version history](http://en.wikipedia.org/wiki/Android_version_history), [list of devices](http://en.wikipedia.org/wiki/List_of_Android_devices)
