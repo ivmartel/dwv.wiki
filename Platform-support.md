@@ -5,7 +5,7 @@ By static I mean desktops and laptops. The interaction is done with a mouse. Eve
 
 | Browser | Version | v0.3 |
 |---------|---------|------|
-| Firefox | [20.0.1](https://www.mozilla.org/en-US/mobile/20.0.1/releasenotes/) | OK, a bit slower than Chrome |
+| Firefox | [20.0.1](https://www.mozilla.org/en-US/firefox/20.0.1/releasenotes/) | OK, a bit slower than Chrome |
 | Firefox | [21.0](https://www.mozilla.org/en-US/firefox/21.0/releasenotes/) | OK, a bit slower than Chrome |
 | Google Chrome | [26.0](http://googlechromereleases.blogspot.ca/2013/03/stable-channel-update_26.html) | OK |
 | Google Chrome | [27.0](http://googlechromereleases.blogspot.com.es/2013/05/stable-channel-release.html) | OK, but large drag selects all image |
