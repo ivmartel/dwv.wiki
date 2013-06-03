@@ -1,3 +1,8 @@
+## Conquest DICOM software 1.4.17 released
+Featuring DWV as a possible image viewer! See the [announce](http://ingenium.home.xs4all.nl/dicom.html) and the [thread](http://forum.image-systems.biz/viewtopic.php?f=33&t=18892&sid=c5617ea354cb618a98f6d6561afa5c6c) on the forum.
+
+*Posted on June 3, 2013*
+
 ## v0.3
 Finally, here comes the third version of dwv. It contains its first PACS integration (see [[Pacs Support]]) and touch event support for the mobile interface. Thanks to [Marcel](https://github.com/marcelvanherk) for the Conquest PACS integration, to [Jose](https://github.com/jap1968) for his help with DICOM and all the others I bother to test dwv on different platforms.
  * View the issues of milestone [0.3](https://github.com/ivmartel/dwv/issues?milestone=3&page=1&state=closed)
