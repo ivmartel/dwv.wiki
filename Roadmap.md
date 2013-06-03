@@ -22,4 +22,4 @@ Funding:
  * [MozillaIgnite](https://mozillaignite.org/) (US) (see [terms](https://mozillaignite.org/terms_development/))
  * Firefox OS: ~~[phones-for-apps](https://hacks.mozilla.org/2013/05/phones-for-apps-for-firefox-os/)~~
  * [Heritage Challenge](https://heritagechallenge.openmhealth.org/heritage/) with [Open mHealth](http://openmhealth.org)
-* Society for Imaging Informatics in Medicine (SIIM)[http://www.siimweb.org/]
+* Society for Imaging Informatics in Medicine [SIIM](http://www.siimweb.org/)
