@@ -24,5 +24,6 @@ Funding:
  * [Heritage Challenge](https://heritagechallenge.openmhealth.org/heritage/) with [Open mHealth](http://openmhealth.org)
 * NGO
  * Society for Imaging Informatics in Medicine: [SIIM](http://www.siimweb.org/)
+ * International Medical Informatics Association: [IMIA](http://www.imia-medinfo.org)
  * European Federation for Medical Informatics: [EFMI](http://www.efmi.org/)
  * Association française d'informatique médicale: [AIM](http://france-aim.org/)
