@@ -15,21 +15,15 @@ References:
  * Canvas: https://developer.mozilla.org/En/HTML:Canvas
  * WebGl: https://developer.mozilla.org/en-US/docs/WebGL
 
-## Drawing tools
- * Aviary: http://www.aviary.com
- * Zwibbler: http://stevehanov.ca/blog/index.php?id=93
- * Sketchpad: http://mugtug.com/sketchpad/
- * http://madkingsmusings.blogspot.com/2010/08/javascript-drawing-program.html
- * http://www.williammalone.com/articles/create-html5-canvas-javascript-drawing-app/
+Examples: [Sketchpad](http://mugtug.com/sketchpad/), [Zwibbler](http://stevehanov.ca/blog/index.php?id=93), [javascript-drawing-program](http://madkingsmusings.blogspot.com/2010/08/javascript-drawing-program.html), [create-html5-canvas-javascript-drawing-app](http://www.williammalone.com/articles/create-html5-canvas-javascript-drawing-app/)
 
 ## Mobile
- * [jquerymobile](http://jquerymobile.com/)
- * Menus as in http://www.aviary.com/ or http://www.photoshop.com/products/mobile/express/android
- * iphone simulator: http://iphone4simulator.com/, also see [iOS Human Interface Guidelines](https://developer.apple.com/library/safari/#documentation/UserExperience/Conceptual/MobileHIG/Introduction/Introduction.html)
- * android simulator: using the Android SDK from http://developer.android.com (see also steps from [buildcontext android-browser-emulator](http://buildcontext.com/blog/2011/android-browser-emulator-windows-7-nexus-s-xoom-tablet)
- * CSS3: @media screen and (max-width: 600px) {}
  * Touch events: http://www.html5rocks.com/en/mobile/touch/
  * Viewport: https://developer.mozilla.org/en-US/docs/Mobile/Viewport_meta_tag
+
+ * Example apps: [Aviary](http://www.aviary.com), [Photoshop Express](http://www.photoshop.com/products/mobile/express)
+ * iphone simulator: http://iphone4simulator.com/, also see [iOS Human Interface Guidelines](https://developer.apple.com/library/safari/#documentation/UserExperience/Conceptual/MobileHIG/Introduction/Introduction.html)
+ * android simulator: using the Android SDK from http://developer.android.com (see also steps from [buildcontext android-browser-emulator](http://buildcontext.com/blog/2011/android-browser-emulator-windows-7-nexus-s-xoom-tablet)
 
 ## Other Examples
  * Opera lesson: http://dev.opera.com/articles/view/html5-canvas-painting/
