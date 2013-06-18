@@ -1,12 +1,9 @@
 ## Coding
- * Douglas Crockford videos (2006): [Generic](http://youtu.be/v2ifWcnQs6M), [DOM](http://youtu.be/Y2Y0U-2qJMs), [Advanced](http://youtu.be/DwYPG6vreJg)
- * Mozilla: [Javascript Guide](https://developer.mozilla.org/en/JavaScript/Guide), [Optimise](https://hacks.mozilla.org/2013/05/optimizing-your-javascript-game-for-firefox-os/)
- * [Design patterns](http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/) ([Addyosmani](http://addyosmani.com))
- * [Bindings](http://www.alistapart.com/articles/getoutbindingsituations)
- * [Passing arguments](http://snook.ca/archives/javascript/javascript_pass)
- * Minimise: [closure](http://closure-compiler.appspot.com/home)
- * MVC? http://javascriptmvc.com/
- * jQuery: http://jquery.com/
+ * General: Douglas Crockford videos (2006): [Generic](http://youtu.be/v2ifWcnQs6M), [DOM](http://youtu.be/Y2Y0U-2qJMs), [Advanced](http://youtu.be/DwYPG6vreJg); [mozilla](https://developer.mozilla.org/en/JavaScript/Guide), [Passing arguments](http://snook.ca/archives/javascript/javascript_pass)
+ * Optimise: [mozilla](https://hacks.mozilla.org/2013/05/optimizing-your-javascript-game-for-firefox-os/), [google](https://developers.google.com/speed)
+ * Design patterns: [Addyosmani](http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/), [MVC](http://javascriptmvc.com/)
+ * Bindings: [alistapart](http://www.alistapart.com/articles/getoutbindingsituations)
+ * Minimise: [closure](http://closure-compiler.appspot.com/home), [yuicompressor](http://yui.github.io/yuicompressor/), [jsmin](http://www.crockford.com/javascript/jsmin.html)
 
 ## Graphic libraries
  * Carousel: [caroufredsel](http://caroufredsel.frebsite.nl/) and [coolcarousels](http://coolcarousels.frebsite.nl/), [Elastislide](http://tympanus.net/Development/Elastislide/)
