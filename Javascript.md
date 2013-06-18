@@ -5,7 +5,8 @@
  * Optimise: [mozilla](https://hacks.mozilla.org/2013/05/optimizing-your-javascript-game-for-firefox-os/), [google](https://developers.google.com/speed), try: [jsperf](http://jsperf.com/)
  * Design patterns: [addyosmani](http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/), [MVC](http://javascriptmvc.com/), [GUI architecture](http://www.martinfowler.com/eaaDev/uiArchs.html)
  * Minimise: [closure](http://closure-compiler.appspot.com/home), [yuicompressor](http://yui.github.io/yuicompressor/), [jsmin](http://www.crockford.com/javascript/jsmin.html)
- * Graphics (mozilla): [Canvas](https://developer.mozilla.org/En/HTML:Canvas), [WebGl](https://developer.mozilla.org/en-US/docs/WebGL)
+ * Canvas: [mozilla](https://developer.mozilla.org/En/HTML:Canvas), [opera](http://dev.opera.com/articles/view/html5-canvas-painting/)
+ * WebGL: [mozilla](https://developer.mozilla.org/en-US/docs/WebGL)
  * License: [Javascript Trap](http://www.gnu.org/philosophy/javascript-trap.html)
 
 ## Graphic libraries
@@ -21,12 +22,8 @@ Examples apps: [Sketchpad](http://mugtug.com/sketchpad/), [Zwibbler](http://stev
  * iphone simulator: http://iphone4simulator.com/, also see [iOS Human Interface Guidelines](https://developer.apple.com/library/safari/#documentation/UserExperience/Conceptual/MobileHIG/Introduction/Introduction.html)
  * android simulator: using the Android SDK from http://developer.android.com (see also steps from [buildcontext android-browser-emulator](http://buildcontext.com/blog/2011/android-browser-emulator-windows-7-nexus-s-xoom-tablet)
 
-## Other Examples
- * Opera lesson: http://dev.opera.com/articles/view/html5-canvas-painting/
- * DICOM read: http://forums.dcm4che.org/jiveforums/thread.jspa?threadID=2509
-
 ## Debugging
 At the moment, it is easier to debug in browsers:
 
- * Chrome: {wrench} > Tools > Developer tools (or `Ctrl + Shift + i`). Allows to view created html, put breakpoints...
+ * Chrome: {wrench} > Tools > Developer tools (or `Ctrl + Shift + i`)
  * Firefox: {Firefox} > Web Developer > Inspector (or `Ctrl + Shift + i`, k for the Web Console)
