@@ -1,7 +1,8 @@
 ## Coding
- * General: Douglas Crockford videos [Generic](http://youtu.be/v2ifWcnQs6M), [DOM](http://youtu.be/Y2Y0U-2qJMs), [Advanced](http://youtu.be/DwYPG6vreJg) (2006); [mozilla](https://developer.mozilla.org/en/JavaScript/Guide), [Passing arguments](http://snook.ca/archives/javascript/javascript_pass)
+ * Reference: [mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
+ * General: Douglas Crockford videos [Generic](http://youtu.be/v2ifWcnQs6M), [DOM](http://youtu.be/Y2Y0U-2qJMs), [Advanced](http://youtu.be/DwYPG6vreJg) (2006); [mozilla](https://developer.mozilla.org/en/JavaScript/Guide), [passing arguments](http://snook.ca/archives/javascript/javascript_pass)
  * Optimise: [mozilla](https://hacks.mozilla.org/2013/05/optimizing-your-javascript-game-for-firefox-os/), [google](https://developers.google.com/speed)
- * Design patterns: [Addyosmani](http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/), [MVC](http://javascriptmvc.com/)
+ * Design patterns: [addyosmani](http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/), [MVC](http://javascriptmvc.com/)
  * Bindings: [alistapart](http://www.alistapart.com/articles/getoutbindingsituations)
  * Minimise: [closure](http://closure-compiler.appspot.com/home), [yuicompressor](http://yui.github.io/yuicompressor/), [jsmin](http://www.crockford.com/javascript/jsmin.html)
 
