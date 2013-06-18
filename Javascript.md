@@ -1,13 +1,10 @@
 ## Coding
- * Douglas Crockford videos (2006)
-  * Generic: http://youtu.be/v2ifWcnQs6M, 
-  * DOM: http://youtu.be/Y2Y0U-2qJMs,
-  * Advanced: http://youtu.be/DwYPG6vreJg
- * Mozilla Guide: https://developer.mozilla.org/en/JavaScript/Guide
- * Design patterns: http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/
- * Bindings: http://www.alistapart.com/articles/getoutbindingsituations
- * Passing arguments: http://snook.ca/archives/javascript/javascript_pass
- * Minimise: http://closure-compiler.appspot.com/home
+ * Douglas Crockford videos (2006): [Generic](http://youtu.be/v2ifWcnQs6M), [DOM](http://youtu.be/Y2Y0U-2qJMs), [Advanced](http://youtu.be/DwYPG6vreJg)
+ * Mozilla: [Javascript Guide](https://developer.mozilla.org/en/JavaScript/Guide), [Optimise](https://hacks.mozilla.org/2013/05/optimizing-your-javascript-game-for-firefox-os/)
+ * [Design patterns](http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/) ([Addyosmani](http://addyosmani.com))
+ * [Bindings](http://www.alistapart.com/articles/getoutbindingsituations)
+ * [Passing arguments](http://snook.ca/archives/javascript/javascript_pass)
+ * Minimise: [closure](http://closure-compiler.appspot.com/home)
  * MVC? http://javascriptmvc.com/
  * jQuery: http://jquery.com/
 
