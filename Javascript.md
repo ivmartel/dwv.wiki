@@ -16,7 +16,7 @@
 Examples apps: [Sketchpad](http://mugtug.com/sketchpad/), [Zwibbler](http://stevehanov.ca/blog/index.php?id=93), [javascript-drawing-program](http://madkingsmusings.blogspot.com/2010/08/javascript-drawing-program.html), [create-html5-canvas-javascript-drawing-app](http://www.williammalone.com/articles/create-html5-canvas-javascript-drawing-app/)
 
 ## Mobile
- * Touch events: http://www.html5rocks.com/en/mobile/touch/
+ * Touch events: [html5rocks](http://www.html5rocks.com/en/mobile/touch/)
  * Viewport: https://developer.mozilla.org/en-US/docs/Mobile/Viewport_meta_tag
  * Example apps: [Aviary](http://www.aviary.com), [Photoshop Express](http://www.photoshop.com/products/mobile/express)
  * iphone simulator: http://iphone4simulator.com/, also see [iOS Human Interface Guidelines](https://developer.apple.com/library/safari/#documentation/UserExperience/Conceptual/MobileHIG/Introduction/Introduction.html)
