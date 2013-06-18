@@ -3,19 +3,17 @@
  * General: Douglas Crockford videos [Generic](http://youtu.be/v2ifWcnQs6M), [DOM](http://youtu.be/Y2Y0U-2qJMs), [Advanced](http://youtu.be/DwYPG6vreJg) (2006); [mozilla](https://developer.mozilla.org/en/JavaScript/Guide)
  * Specific: [passing arguments](http://snook.ca/archives/javascript/javascript_pass), [bindings](http://www.alistapart.com/articles/getoutbindingsituations)
  * Optimise: [mozilla](https://hacks.mozilla.org/2013/05/optimizing-your-javascript-game-for-firefox-os/), [google](https://developers.google.com/speed), try: [jsperf](http://jsperf.com/)
- * Design patterns: [addyosmani](http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/), [MVC](http://javascriptmvc.com/)
+ * Design patterns: [addyosmani](http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/), [MVC](http://javascriptmvc.com/), [GUI architecture](http://www.martinfowler.com/eaaDev/uiArchs.html)
  * Minimise: [closure](http://closure-compiler.appspot.com/home), [yuicompressor](http://yui.github.io/yuicompressor/), [jsmin](http://www.crockford.com/javascript/jsmin.html)
+ * Graphics (mozilla): [Canvas](https://developer.mozilla.org/En/HTML:Canvas), [WebGl](https://developer.mozilla.org/en-US/docs/WebGL)
+ * License: [Javascript Trap](http://www.gnu.org/philosophy/javascript-trap.html)
 
 ## Graphic libraries
  * Carousel: [caroufredsel](http://caroufredsel.frebsite.nl/) and [coolcarousels](http://coolcarousels.frebsite.nl/), [Elastislide](http://tympanus.net/Development/Elastislide/)
  * Processing.js: http://ejohn.org/blog/processingjs/
  * Raphael: http://raphaeljs.com/
 
-References:
- * Canvas: https://developer.mozilla.org/En/HTML:Canvas
- * WebGl: https://developer.mozilla.org/en-US/docs/WebGL
-
-Examples: [Sketchpad](http://mugtug.com/sketchpad/), [Zwibbler](http://stevehanov.ca/blog/index.php?id=93), [javascript-drawing-program](http://madkingsmusings.blogspot.com/2010/08/javascript-drawing-program.html), [create-html5-canvas-javascript-drawing-app](http://www.williammalone.com/articles/create-html5-canvas-javascript-drawing-app/)
+Examples apps: [Sketchpad](http://mugtug.com/sketchpad/), [Zwibbler](http://stevehanov.ca/blog/index.php?id=93), [javascript-drawing-program](http://madkingsmusings.blogspot.com/2010/08/javascript-drawing-program.html), [create-html5-canvas-javascript-drawing-app](http://www.williammalone.com/articles/create-html5-canvas-javascript-drawing-app/)
 
 ## Mobile
  * Touch events: http://www.html5rocks.com/en/mobile/touch/
@@ -29,14 +27,8 @@ Examples: [Sketchpad](http://mugtug.com/sketchpad/), [Zwibbler](http://stevehano
  * Opera lesson: http://dev.opera.com/articles/view/html5-canvas-painting/
  * DICOM read: http://forums.dcm4che.org/jiveforums/thread.jspa?threadID=2509
 
-## License
- * The Javascript Trap: http://www.gnu.org/philosophy/javascript-trap.html
-
-## Design
- * GUI architecture: http://www.martinfowler.com/eaaDev/uiArchs.html
-
 ## Debugging
-I did not find a good solution for debugging using eclipse. At the moment, it is easier to debug in browsers:
+At the moment, it is easier to debug in browsers:
 
- * Chrome includes a debugger by default under {wrench} > Tools > Javascript Console. Allows to view created html, put breakpoints...
+ * Chrome includes a debugger by default under {wrench} > Tools > Javascript Console (or `CRTL + i`). Allows to view created html, put breakpoints...
  * [Firebug](http://getfirebug.com/) for Firefox. Similar to the chrome javascript console. 
