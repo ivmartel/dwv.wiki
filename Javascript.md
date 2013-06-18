@@ -1,5 +1,5 @@
 ## Coding
- * Reference: [mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference), try: [jsfiddle](http://jsfiddle.net/)
+ * Reference: [mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference), [caniuse](http://caniuse.com), try: [jsfiddle](http://jsfiddle.net/)
  * General: Douglas Crockford videos [Generic](http://youtu.be/v2ifWcnQs6M), [DOM](http://youtu.be/Y2Y0U-2qJMs), [Advanced](http://youtu.be/DwYPG6vreJg) (2006); [mozilla](https://developer.mozilla.org/en/JavaScript/Guide), [passing arguments](http://snook.ca/archives/javascript/javascript_pass)
  * Optimise: [mozilla](https://hacks.mozilla.org/2013/05/optimizing-your-javascript-game-for-firefox-os/), [google](https://developers.google.com/speed), try: [jsperf](http://jsperf.com/)
  * Design patterns: [addyosmani](http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/), [MVC](http://javascriptmvc.com/)
