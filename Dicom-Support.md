@@ -40,7 +40,9 @@ Arguments follow regular URI standard.
 Example: wado demo data from Switzerland (JPEG2000): [dicom.vital-it.ch](http://dicom.vital-it.ch:8089/wado?requestType=WADO&contentType=application/dicom&studyUID=2.16.840.1.113669.632.20.1211.10000744858&seriesUID=1.3.6.1.4.1.19291.2.1.2.2413568109772100001&objectUID=1.3.6.1.4.1.19291.2.1.3.2413568110716100007)
 
 ## Other
-The DICOM standard groups items in [Modules](http://www.dabsoft.ch/dicom/3/C/). This list are the ones of interest:
+The Part PS 3.3 of the DICOM Standard specifies the set of Information Object Definitions (IODs) which provide an abstract definition of real-world objects applicable to communication of digital medical information. The Attributes of an IOD describe the properties of a Real-World Object Instance. Related Attributes are grouped into [Modules](http://www.dabsoft.ch/dicom/3/C/) which represent a higher level of semantics documented in the Module Specifications found in Annex C of the DICOM Standard. Source: [leadtools](http://www.leadtools.com/sdk/medical/dicom-spec.htm).
+
+This list are the modules of interest:
  * [Radiotherapy module](http://www.dabsoft.ch/dicom/3/C.8.8/) ([sup11](ftp://medical.nema.org/medical/dicom/final/sup11_ft.pdf‎)) -> <font color="red">NO</font>
  * [Waveform module](http://www.dabsoft.ch/dicom/3/C.10.8/) ([sup30](http://medical.nema.org/Dicom/supps/sup30_lb.pdf)) -> <font color="red">NO</font>
 
@@ -61,5 +63,6 @@ The DICOM standard groups items in [Modules](http://www.dabsoft.ch/dicom/3/C/). 
  
  * DICOM is easy: [[http://dicomiseasy.blogspot.com.es/]]
  * David Clunie: [[http://www.dclunie.com/medical-image-faq/html/]]
+ * Leadtools: [[http://www.leadtools.com/sdk/medical/dicom-spec.htm]]
  * Lookup: [[http://dicomlookup.com]] and [[http://www.dicomtags.com]]
  * GDCM: [[http://www.creatis.insa-lyon.fr/software/public/Gdcm/ConformanceSummary.html]] and [presentation](http://2011.rmll.info/IMG/pdf/gdcm.pdf)
