@@ -40,9 +40,7 @@ To avoid getting errors from the external projects:
 
 ## Debugging
 
-You can view html in Eclipse by double clicking on the `index.html` file or right click and then choose `Open With` then `Web Editor`.
-
-But browsers do provided very extensive debugging tools:
+You can view html in Eclipse by double clicking on the `index.html` file or right click and then choose `Open With` then `Web Editor`. But browsers do provide better and very extensive debugging tools:
 
  * Chrome: {wrench} > Tools > Developer tools (or `Ctrl + Shift + i`)
  * Firefox: {Firefox} > Web Developer > Inspector (or `Ctrl + Shift + i`, k for the Web Console)
