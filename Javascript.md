@@ -21,9 +21,3 @@ Examples apps: [Sketchpad](http://mugtug.com/sketchpad/), [Zwibbler](http://stev
  * Example apps: [Aviary](http://www.aviary.com), [Photoshop Express](http://www.photoshop.com/products/mobile/express)
  * iphone simulator: http://iphone4simulator.com/, also see [iOS Human Interface Guidelines](https://developer.apple.com/library/safari/#documentation/UserExperience/Conceptual/MobileHIG/Introduction/Introduction.html)
  * android simulator: using the Android SDK from http://developer.android.com (see also steps from [buildcontext android-browser-emulator](http://buildcontext.com/blog/2011/android-browser-emulator-windows-7-nexus-s-xoom-tablet)
-
-## Debugging
-At the moment, it is easier to debug in browsers:
-
- * Chrome: {wrench} > Tools > Developer tools (or `Ctrl + Shift + i`)
- * Firefox: {Firefox} > Web Developer > Inspector (or `Ctrl + Shift + i`, k for the Web Console)
