@@ -35,6 +35,16 @@ To avoid getting errors from the external projects:
  * In the project properties, under `JavaScript > Include Path` tab `Source`, add `ext/` as an excluded path
  * Add `/ext/` to the excluded paths of the `jslint4java` preferences
 
+### Branching
+...
+
 ## Debugging
 
-Just double click on the `index.html` file or right click and then choose `Open With` then `Web Editor`.
+You can view html in Eclipse by double clicking on the `index.html` file or right click and then choose `Open With` then `Web Editor`.
+
+But browsers do provided very extensive debugging tools:
+
+ * Chrome: {wrench} > Tools > Developer tools (or `Ctrl + Shift + i`)
+ * Firefox: {Firefox} > Web Developer > Inspector (or `Ctrl + Shift + i`, k for the Web Console)
+
+Chrome allows to simulate touch events: in the settings of the `Developer tools` (the gear icon, bottom right), Overrides, tick `Emulate touch events`. Beware that this changes the way Chrome fires events, for example it stops sending `mousemove` events...
