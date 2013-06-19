@@ -1,11 +1,19 @@
 The dwv is a DICOM Web Viewer. Here is an intent at listing User Stories or Requirements Specification.
 
 # 1. I/O
-Definition: I use DICOM data to mean a DICOM file.
+Definitions:
+* DICOM data: a single DICOM file.
+* Image data: image data in JPG or PNG format.
+* Local: the data is present on the machine running the application. It is accessed via its file path.
+* Remote: the data is available on an allowed private network (the user has permission) or on a server that publishes the data so that same origin policy does not apply. It is accessed via a file URL.
 
 **1.00 Local DICOM**: The user can load local DICOM data.
 
-**1.10 Remote DICOM**: The user can load remote DICOM data. This means that the data is available on a private network or that the server that publishes the data so that same origin policy does not apply. 
+**1.10 Local Image**: The user can load local image data.
+
+**1.20 Remote DICOM**: The user can load remote DICOM data.
+
+**1.30 Remote Image**: The user can load remote image data.
 
 # 2. Display 
 **2.00 Image**: the image is displayed in a window. 
@@ -25,7 +33,9 @@ Definition: I use DICOM data to mean a DICOM file.
 
 **3.30 Drawing**: the user can draw shapes on the displayed data. Possible shapes are: rectangle, circle, free hand region of interest and line. The user must be able to change the colour of the drawing.
 
-**3.40 Image filtering**: the user can filter the input image using thresholding, contrast enhancement and contour extraction filters.
+**3.40 Livewire**: the user can draw a region of interest while guided with a [livewire segmentation technique](http://en.wikipedia.org/wiki/Livewire_Segmentation_Technique).
+
+**3.50 Image filtering**: the user can filter the input image using thresholding, contrast enhancement and contour extraction filters.
 
 # 4. Technical
 **4.00**: The application is a web application, a browser without any extensions must be sufficient to run the application. Supported browsers are those of [jquery](http://jquery.com/browser-support/) or those of [jquery-mobile](http://jquerymobile.com/gbs/).
