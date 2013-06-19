@@ -41,8 +41,8 @@ Example: wado demo data from Switzerland (JPEG2000): [dicom.vital-it.ch](http://
 
 ## Other
 The DICOM standard groups items in [Modules](http://www.dabsoft.ch/dicom/3/C/). This list are the ones of interest:
- * [Radiotherapy module](http://www.dabsoft.ch/dicom/3/C.8.8/) ([sup11](ftp://medical.nema.org/medical/dicom/final/sup11_ft.pdf‎) -> <font color="red">NO</font>
- * [Waveform module](http://www.dabsoft.ch/dicom/3/C.10.8/) ([sup30](http://medical.nema.org/Dicom/supps/sup30_lb.pdf) -> <font color="red">NO</font>
+ * [Radiotherapy module](http://www.dabsoft.ch/dicom/3/C.8.8/) ([sup11](ftp://medical.nema.org/medical/dicom/final/sup11_ft.pdf‎)) -> <font color="red">NO</font>
+ * [Waveform module](http://www.dabsoft.ch/dicom/3/C.10.8/) ([sup30](http://medical.nema.org/Dicom/supps/sup30_lb.pdf)) -> <font color="red">NO</font>
 
 ## Test data
 
