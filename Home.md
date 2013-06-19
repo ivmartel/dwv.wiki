@@ -21,7 +21,7 @@ Demos can be found here: http://ivmartel.github.com/dwv/
 * [[Standards]]: standards I try to follow
 * [[Roadmap]]: ideas for the future
 * [[Benchmark]]: similar initiatives
-* [[Developing with Eclipse]]: the steps needed to set up Eclipse to develop dwv
+* [[Developing]]: the steps and tools recommended to develop dwv
 * [[Javascript]]: javascript links
 
 
