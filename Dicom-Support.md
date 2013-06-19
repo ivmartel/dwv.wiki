@@ -39,6 +39,10 @@ Arguments follow regular URI standard.
 
 Example: wado demo data from Switzerland (JPEG2000): [dicom.vital-it.ch](http://dicom.vital-it.ch:8089/wado?requestType=WADO&contentType=application/dicom&studyUID=2.16.840.1.113669.632.20.1211.10000744858&seriesUID=1.3.6.1.4.1.19291.2.1.2.2413568109772100001&objectUID=1.3.6.1.4.1.19291.2.1.3.2413568110716100007)
 
+## Other
+The DICOM standard groups items in [Modules](http://www.dabsoft.ch/dicom/3/C/). This list are the ones of interest:
+ * [Radiotherapy module](http://www.dabsoft.ch/dicom/3/C.8.8/) ([sup11](ftp://medical.nema.org/medical/dicom/final/sup11_ft.pdf‎) -> <font color="red">NO</font>
+ * [Waveform module](http://www.dabsoft.ch/dicom/3/C.10.8/) ([sup30](http://medical.nema.org/Dicom/supps/sup30_lb.pdf) -> <font color="red">NO</font>
 
 ## Test data
 
