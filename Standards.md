@@ -1,13 +1,15 @@
 These are the standards that should be used when coding for this project.
 
- * Coding:  
+ * Code:  
   * http://javascript.crockford.com/code.html via the use of the [JSlint](http://www.jslint.com) Eclipse plugin and maintaining zero error/warning (see [[Developing with Eclipse]]),
   * No variables or functions should be defined in the global namespace, all should be in the `dwv` var,
   * Favour function expression (`a=function()`) rather than function declaration (`function a()`), see [link](http://javascriptweblog.wordpress.com/2010/07/06/function-declarations-vs-function-expressions/). It allows to put them in the global `dwv` object,
   * Use design patterns from [dofactory](http://www.dofactory.com/Patterns/Patterns.aspx) and [addyosmani](http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/)
- * Testing: use of [QUnit](http://docs.jquery.com/QUnit),
- * Documenting: use of [jsdoc-toolkit](http://code.google.com/p/jsdoc-toolkit/)
+ * Test:
+  * use of [QUnit](http://docs.jquery.com/QUnit),
+  * continuous integration using [travis-ci](https://travis-ci.org): builds using [node](http://nodejs.org/) (see `.travis.yml`) and [npm](https://npmjs.org/) (Node Packaged Modules). Travis executes `npm install` that reads the `package.json` file and then `npm test`. This test target is configured to run a task runner called [Grunt](http://gruntjs.com/) which is configured with the `Gruntfile.js` file. Grunt has an official plugin, [grunt-contrib-qunit](https://github.com/gruntjs/grunt-contrib-qunit) that allows to run qunit tests using a headless [PhantomJS](http://phantomjs.org/) instance ([webkit](http://www.webkit.org/) without a gui).
+ * Documentation: use of [jsdoc-toolkit](http://code.google.com/p/jsdoc-toolkit/)
   * see the tags [reference](http://code.google.com/p/jsdoc-toolkit/wiki/TagReference)
   * see the `jsdoc.conf` file for information on how to run it
  * Versioning: [Semantic Versioning](http://semver.org/)
- * Branching: try to follow some kind of [branching model](http://nvie.com/posts/a-successful-git-branching-model/)
+ * Branch: try to follow some kind of [branching model](http://nvie.com/posts/a-successful-git-branching-model/)
