@@ -54,6 +54,7 @@ For Meshes or more:
  * [VisionX](http://www.green-bamboo.com/template_2s.asp?id=26) from [Green Bamboo](http://www.green-bamboo.com). Tech: **Java**
  * Viewer from [DicomGrid](http://www.dicomgrid.com), Phoenix. Tech: **?**
  * Viewer from [Millensys](http://www.millensys.com), Cairo. Tech: **?**
+ * [MedViewer](http://www.medicalexchangemedting.com/products/products-overview/#cont3) from [MedTing](http://www.medicalexchangemedting.com/) (also [c2ctsis](http://www.c2ctsis.com/)): [try](http://medting.com). Tech: **Flash**
 
 
 Android: [results](https://play.google.com/store/search?q=dicom&c=apps) for searching "DICOM" on Google play. Not much help from the Apple app store in the medical section. [imedicalapps](http://www.imedicalapps.com) makes regular top apps lists.
