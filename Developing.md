@@ -36,7 +36,7 @@ To avoid getting errors from the external projects:
  * Add `/ext/` to the excluded paths of the `jslint4java` preferences
 
 ### Branching
-...
+In eclipse, switch to the git view. Right click on `Branches > Local`, choose `Switch To > New Branch` and create a new local branch selecting `Merge` as a `Pull Strategy`. You can then push the branch to the main repository. You are now set to develop on your new branch. When ready, the simplest is to merge from the github website via a pull request. 
 
 ## Debugging
 
