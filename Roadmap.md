@@ -5,7 +5,8 @@ Other ideas:
 * Improve testing using https://travis-ci.org/
 * MPR (http://en.wikipedia.org/wiki/X-ray_computed_tomography#Multiplanar_reconstruction)
 * Better quantification with object properties window
-* projections with wegGL (as kyle)?
+* Projections with wegGL (as kyle)?
+* Use [OpenLayers](http://en.wikipedia.org/wiki/OpenLayers) (as 3dicom)?
 * Validate html
 * register as app in: 
  * [Mozilla Apps](http://www.mozilla.org/en-US/apps/) (see [quick start](https://marketplace.firefox.com/developers/docs/quick_start))
