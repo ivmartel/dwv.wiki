@@ -15,7 +15,7 @@ Other ideas:
 
 (app info on [AppCircus](http://appcircus.com) or [AppsFuel](http://blog.appsfuel.com/))
 
-## Funding:
+## Funding
 
 * [Challenges](http://www.health2con.com/devchallenge/) from health2con (US) (as done in this [presentation](http://www.slideshare.net/cthan/ocular-imaging-challenge))
 * Mozilla
