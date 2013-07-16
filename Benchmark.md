@@ -35,7 +35,7 @@ For Meshes or more:
  * [viewer](http://www.youtube.com/watch?v=keAaRxQ782M) from [Medikka](http://www.medikka.com/) (Spain, related to kyle?).
  * [transdicom](http://www.trans-consult.org/products/transdicom-html5-webviewer/) from [trans-consult](http://www.trans-consult.org) (Romania).
  * KMIIS from [Kanteron](http://www.kanteron.com) (Valencia).
- * Dicom Web Viewer from [3dicom](http://www.3dicom.es/) (Valencia)
+ * [Dicom Web Viewer](http://productos.3dicom.es/3Dicom_Viewer.html) from [3dicom](http://www.3dicom.es/) (Valencia)
  * PacsViewer from [bmd-software](http://www.bmd-software.com) (Aveiro, Protugal).
  * [ClariPACS](http://www.claripacs.com/) from [Stanford Medicine](http://med.stanford.edu/) (US).
 
