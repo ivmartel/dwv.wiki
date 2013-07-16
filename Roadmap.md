@@ -2,7 +2,6 @@ See the [issues](https://github.com/ivmartel/dwv/issues) for short term road map
 Other ideas:
 
 * Improve [[Dicom Support]]
-* Improve testing using https://travis-ci.org/
 * MPR (http://en.wikipedia.org/wiki/X-ray_computed_tomography#Multiplanar_reconstruction)
 * Better quantification with object properties window
 * Projections with wegGL (as kyle)?
@@ -16,7 +15,7 @@ Other ideas:
 
 (app info on [AppCircus](http://appcircus.com) or [AppsFuel](http://blog.appsfuel.com/))
 
-Funding:
+## Funding:
 
 * [Challenges](http://www.health2con.com/devchallenge/) from health2con (US) (as done in this [presentation](http://www.slideshare.net/cthan/ocular-imaging-challenge))
 * Mozilla
