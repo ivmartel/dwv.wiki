@@ -2,11 +2,12 @@ See the [issues](https://github.com/ivmartel/dwv/issues) for short term road map
 Other ideas:
 
 * Improve [[Dicom Support]]
-* MPR (http://en.wikipedia.org/wiki/X-ray_computed_tomography#Multiplanar_reconstruction)
+* [MPR](http://en.wikipedia.org/wiki/X-ray_computed_tomography#Multiplanar_reconstruction)
 * Better quantification with object properties window
 * Projections with wegGL (as kyle)?
 * Use [OpenLayers](http://en.wikipedia.org/wiki/OpenLayers) (as 3dicom)?
 * Validate html
+* Other gestures? w3c [demos](http://www.w3.org/community/ar/demos-and-projects/)
 * register as app in: 
  * [Mozilla Apps](http://www.mozilla.org/en-US/apps/) (see [quick start](https://marketplace.firefox.com/developers/docs/quick_start))
  * [Mozilla Demo](https://developer.mozilla.org/en-US/demos/),
