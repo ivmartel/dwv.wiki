@@ -3,7 +3,7 @@
 ### HTML5
 For Images:
 
- * [webDICOM](https://github.com/mi-kas/webDICOM)
+ * [webDICOM](https://github.com/mi-kas/webDICOM) from [mi-kas](https://github.com/mi-kas) (on github)
  * thread from [dcm4che](http://forums.dcm4che.org/jiveforums/thread.jspa?threadID=2509) (thread of 05/2010)
  * [jsdicom](https://github.com/infogosoft/jsdicom) (GPL) from [Infogosoft](http://www.infogosoft.com/)
  * Kiles' [blog](http://kile.stravaganza.org/blog) (last DICOM post 08/2011)
