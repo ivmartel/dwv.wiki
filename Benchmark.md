@@ -3,7 +3,7 @@
 ### HTML5
 For Images:
 
- * [medview](https://github.com/jap1968/medview) (GPL, on github) from [jap1968](https://github.com/jap1968)
+ * [medview](https://github.com/jap1968/medview) (GPL, on github) from [jap1968](https://github.com/jap1968) (maintainer of the ex [stratos-viewer](http://sourceforge.net/projects/stratos-viewer/))
  * [webDICOM](https://github.com/mi-kas/webDICOM) (GPL, on github) from [mi-kas](https://github.com/mi-kas)
  * [jsdicom](https://github.com/infogosoft/jsdicom) (GPL, on github) from [Infogosoft](http://www.infogosoft.com/)
  * Kiles' [blog](http://kile.stravaganza.org/blog) (last DICOM post 08/2011)
@@ -11,7 +11,6 @@ For Images:
  * [dicomsee](http://dicomsee.appspot.com/)
  * thread from [dcm4che](http://forums.dcm4che.org/jiveforums/thread.jspa?threadID=2509) (thread of 05/2010)
  * [Oviyam](http://oviyam.raster.in/), related to dcm4che see [OV](http://www.dcm4che.org/confluence/display/OV/Home)
- * [stratos-viewer](http://sourceforge.net/projects/stratos-viewer/) (last update July 2009)
  * [Study Centric](https://github.com/cbmi/studycentric) or [here](http://chopcbmi.org/2012/10/24/studycentric-developing-a-research-oriented-open-source-web-based-dicom-viewer/)
  * [desk](http://www.creatis.insa-lyon.fr/site/en/desk) from [Creatis](http://www.creatis.insa-lyon.fr) (Lyon)
 
