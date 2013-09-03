@@ -1,11 +1,11 @@
-I recommend using Eclipse to develop dwv. Eclipse has plugins for javascript development (in the WebTools) that ease the code writing. There is also a plugin for Git integration (EGit). Eclipse project settings are available from the source root folder. These tips were made for Eclipse Indigo (3.7) and Juno (4.2).
+I recommend using Eclipse to develop dwv. Eclipse has plugins for javascript development (in the WebTools) that ease the code writing. There is also a plugin for Git integration (EGit). Eclipse project settings are available from the source root folder. These tips were made for Eclipse Juno (4.2, 06/2012) and Kepler (4.3, 06/2013).
 
 ## Eclipse
 
 ### Set up
 
 * First download Eclipse Classic from [[http://www.eclipse.org/downloads/]],
-* Install the [[EGit|http://www.eclipse.org/egit]] extensions by typing [[http://download.eclipse.org/egit/updates]] in the `Help > Install New Software...` (selecting only `Eclipse EGit` is sufficient),
+* For Eclipse Juno, install the [[EGit|http://www.eclipse.org/egit]] extensions by typing [[http://download.eclipse.org/egit/updates]] in the `Help > Install New Software...` (selecting only `Eclipse EGit` is sufficient),
 * Install the `JavaScript Development Tools` from `The Eclipse Web Tools Platform (WTP)` extensions by typing [[http://download.eclipse.org/webtools/repository/indigo/]] or [[http://download.eclipse.org/webtools/repository/juno/]] in the `Help > Install New Software...` (optionaly add the `Web Page Editor (Optional)` for editing html),
 * (optional) Install a JSLint plugin as the one from [[http://svn.codespot.com/a/eclipselabs.org/mobile-web-development-with-phonegap/tags/r1.2/download]] (http://www.mobiledevelopersolutions.com) in the `Help > Install New Software...` by choosing the `jslint4java`,
 
