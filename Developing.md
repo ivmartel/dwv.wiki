@@ -10,7 +10,7 @@ I recommend using Eclipse to develop dwv. Eclipse has plugins for javascript dev
  * Install the `JavaScript Development Tools` from `The Eclipse Web Tools Platform (WTP)` extensions by typing [[http://download.eclipse.org/webtools/repository/juno/]] in the `Help > Install New Software...` (optionally add the `Web Page Editor (Optional)` for editing html),
 * For Eclipse Kepler:
  * Install the `JavaScript Development Tools` from the `Web, XML, JavaEE and OSGi Entreprise Development` section by typing [[http://download.eclipse.org/releases/kepler/]] in the `Help > Install New Software...` (optionally add the `Eclipse Web Developer Tools` for editing html),,
-* (optional) Install a JSLint plugin as the one from [[http://svn.codespot.com/a/eclipselabs.org/mobile-web-development-with-phonegap/tags/r1.2/download]] (http://www.mobiledevelopersolutions.com) in the `Help > Install New Software...` by choosing the `jslint4java`,
+* (optional) Lint your code using the JSHint plugin from [[http://github.eclipsesource.com/jshint-eclipse/updates/]].
 
 ### Download the code
 
