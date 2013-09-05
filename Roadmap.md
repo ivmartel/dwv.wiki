@@ -19,12 +19,10 @@ Other ideas:
 ## Funding
 
 * [Challenges](http://www.health2con.com/devchallenge/) from health2con (US) (as done in this [presentation](http://www.slideshare.net/cthan/ocular-imaging-challenge))
-* Mozilla
- * [MozillaIgnite](https://mozillaignite.org/) (US) (see [terms](https://mozillaignite.org/terms_development/))
- * [Firefox OS](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS): ~~[phones-for-apps](https://hacks.mozilla.org/2013/05/phones-for-apps-for-firefox-os/)~~
- * [Heritage Challenge](https://heritagechallenge.openmhealth.org/heritage/) with [Open mHealth](http://openmhealth.org)
-* Accelerators
- * [Wayra](http://www.wayra.org)
+* [MozillaIgnite](https://mozillaignite.org/) (US) (see [terms](https://mozillaignite.org/terms_development/))
+* [Firefox OS](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS): ~~[phones-for-apps](https://hacks.mozilla.org/2013/05/phones-for-apps-for-firefox-os/)~~
+* [Heritage Challenge](https://heritagechallenge.openmhealth.org/heritage/) with [Open mHealth](http://openmhealth.org)
+* [Wayra](http://www.wayra.org)
 * NGO
  * Society for Imaging Informatics in Medicine: [SIIM](http://www.siimweb.org/)
  * International Medical Informatics Association: [IMIA](http://www.imia-medinfo.org)
