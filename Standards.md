@@ -12,6 +12,7 @@ These are the standards that should be used when coding for this project.
   * [grunt-contrib-jshint](https://github.com/gruntjs/grunt-contrib-jshint) that lints the code
   * [grunt-contrib-concat](https://github.com/gruntjs/grunt-contrib-concat) that concatenates a list of files together
   * [grunt-contrib-uglify](https://github.com/gruntjs/grunt-contrib-uglify) that minifies the code
+    The result will be pushed to the gh-pages branch using the script described [here](http://sleepycoders.blogspot.se/2013/03/sharing-travis-ci-generated-files.html) (note, to encrypt the github token you need to install travis. For windows, see [rubyinstaller](http://rubyinstaller.org/downloads/), download the ruby installer and the dev kit (install it with `ruby dk.rb init` and `ruby dk.rb install`).
  * Documentation: use of [jsdoc-toolkit](http://code.google.com/p/jsdoc-toolkit/)
   * see the tags [reference](http://code.google.com/p/jsdoc-toolkit/wiki/TagReference)
   * see the `jsdoc.conf` file for information on how to run it
