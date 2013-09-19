@@ -7,7 +7,7 @@ DWV is **a simple javascript/HTML5 (only) Dicom Web Viewer**. This means that yo
 
 It is released under GNU GPL license (see the license.txt at the root of the source code). I choose GPL because it is for me the more sustainable open source license. If, one day, people are interested in this code, I prefer that they come to me and we discuss possible exchange (and possible other license) rather than they take the code and make a 1px font reference to it in their About box of their closed source tool...
 
-Demos can be found here: http://ivmartel.github.com/dwv/
+Demos can be found here: http://ivmartel.github.io/dwv/
 
 ## User Documentation
 * [[Blog]]: some sparse news
