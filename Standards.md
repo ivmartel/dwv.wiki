@@ -5,11 +5,8 @@ These are the standards that should be used when coding for this project.
   * No variables or functions should be defined in the global namespace, all should be in the `dwv` var,
   * Favour function expression (`a=function()`) rather than function declaration (`function a()`), see [link](http://javascriptweblog.wordpress.com/2010/07/06/function-declarations-vs-function-expressions/). It allows to put them in the global `dwv` object,
   * Use design patterns from [dofactory](http://www.dofactory.com/Patterns/Patterns.aspx) and [addyosmani](http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/)
- * Test:
-  * use of [QUnit](http://docs.jquery.com/QUnit),
-  * coverage with [blanket](http://www.blanketjs.org/),
- * Documentation: use of [yuidoc](http://yui.github.io/yuidoc/)
-  * see the tags [reference](http://yui.github.io/yuidoc/syntax/index.html)
+ * Test: use of [QUnit](http://docs.jquery.com/QUnit) and coverage with [blanket](http://www.blanketjs.org/),
+ * Documentation: use of [yuidoc](http://yui.github.io/yuidoc/) (see the tags [reference](http://yui.github.io/yuidoc/syntax/index.html)),
  * Versioning: [Semantic Versioning](http://semver.org/)
  * Branch: try to follow some kind of [branching model](http://nvie.com/posts/a-successful-git-branching-model/) 
  * Continuous integration using [travis-ci](https://travis-ci.org): builds using [node](http://nodejs.org/) (see `.travis.yml`) and [npm](https://npmjs.org/) (Node Packaged Modules). Travis executes `npm install` that reads the `package.json` file and then runs `npm test`. This test target is configured to run a task runner called [Grunt](http://gruntjs.com/) which is configured with the `Gruntfile.js` file. The result will be pushed to the gh-pages branch using the script described [here](http://sleepycoders.blogspot.se/2013/03/sharing-travis-ci-generated-files.html) (note, to encrypt the github token you need to install travis. For windows, see [rubyinstaller](http://rubyinstaller.org/downloads/), download the ruby installer and the dev kit (install it with `ruby dk.rb init` and `ruby dk.rb install`). In turn, Grunt will run:
