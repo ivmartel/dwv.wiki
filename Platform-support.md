@@ -3,13 +3,15 @@ This page lists the platforms that were tested. If yours is not in the list, you
 ## Static
 By static I mean desktops and laptops. The interaction is done with a mouse. Everything should run smoothly on modern machines. The limitations will be caused by the browsers. DWV should support the same as jquery and jquery-ui ([list](http://jquery.com/browser-support/)) but just in case, I tried:
 
-| Browser | Version | v0.3 |
-|---------|---------|------|
-| Firefox | [20.0.1](https://www.mozilla.org/en-US/firefox/20.0.1/releasenotes/), [21.0](https://www.mozilla.org/en-US/firefox/21.0/releasenotes/), [22.0](https://www.mozilla.org/en-US/firefox/22.0/releasenotes/) | OK, a bit slower than Chrome |
-| Google Chrome | [26.0](http://googlechromereleases.blogspot.ca/2013/03/stable-channel-update_26.html), [27.0](http://googlechromereleases.blogspot.com.es/2013/05/stable-channel-release.html), [28.0](http://googlechromereleases.blogspot.co.uk/2013/07/stable-channel-update.html) | OK, but large drag selects all image |
-| IE | [10.0.9](http://support.microsoft.com/kb/2718695) | OK |
-| Safari | [5.1.7](http://www.apple.com/pr/library/2010/06/07Apple-Releases-Safari-5.html) | OK |
-| Opera | [12.15](http://www.opera.com/docs/history/#o1215) | display issues |
+| Browser | Version | v0.3 | v0.4 |
+|---------|---------|------|------|
+| Firefox | [20.0.1](https://www.mozilla.org/en-US/firefox/20.0.1/releasenotes/), [21.0](https://www.mozilla.org/en-US/firefox/21.0/releasenotes/), [22.0](https://www.mozilla.org/en-US/firefox/22.0/releasenotes/) | OK, a bit slower than Chrome | idem |
+| Firefox | [24.0](https://www.mozilla.org/en-US/firefox/24.0/releasenotes/) | - | OK |
+| Google Chrome | [26.0](http://googlechromereleases.blogspot.com/2013/03/stable-channel-update_26.html), [27.0](http://googlechromereleases.blogspot.com/2013/05/stable-channel-release.html), [28.0](http://googlechromereleases.blogspot.com/2013/07/stable-channel-update.html) | OK, but large drag selects all image | idem |
+| Google Chrome | [29.0](http://googlechromereleases.blogspot.com/2013/09/chrome-stable-update.html) | - | OK |
+| IE | [10.0.9](http://support.microsoft.com/kb/2718695) | OK | ? |
+| Safari | [5.1.7](http://www.apple.com/pr/library/2010/06/07Apple-Releases-Safari-5.html) | OK | ? |
+| Opera | [12.15](http://www.opera.com/docs/history/#o1215) | display issues | ? |
 
 ## Mobile
 By mobile I mean phones and tablets. The interaction is done with a finger.
