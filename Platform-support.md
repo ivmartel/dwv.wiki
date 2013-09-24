@@ -23,6 +23,7 @@ By mobile I mean phones and tablets. The interaction is done with a finger.
 | Tonio | phone | Samsung | [Galaxy Nexus](http://en.wikipedia.org/wiki/Galaxy_Nexus) | ARM Cortex | 2 | 1.2 | 1024 | Android 4.0.4 | Android Chrome | OK |
 | Ainex | phone | Apple | [IPhone 5](http://en.wikipedia.org/wiki/Iphone_5) | Apple ARM | 2 | 1.3 | 1000 | IOS 6 | Safari 6 | OK |
 | Enroc | phone | Sony | [Xperia Neo V](http://en.wikipedia.org/wiki/Sony_Ericsson_Xperia_neo_V) | Qualcomm S2 | 1 | 1 | 512 | Android 4.0.4 | Android Chrome | OK |
+| Aivilo | phone | Sony | [Xperia J](http://en.wikipedia.org/wiki/Sony_Xperia_J) | Qualcomm S1 | 1 | 1 | 512 | Android 4.1.2 | Android Chrome | OK |
 
 | Id | Type | Brand | Name | CPU | Cores | GHz | RAM (GB) | OS | Browser | v0.3 |
 |----|------|-------|------|-----|-------|-----|----------|----|---------|----------|
