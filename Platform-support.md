@@ -5,10 +5,10 @@ By static I mean desktops and laptops. The interaction is done with a mouse. Eve
 
 | Browser | Version | v0.3 | v0.4 |
 |---------|---------|------|------|
-| Firefox | [20.0.1](https://www.mozilla.org/en-US/firefox/20.0.1/releasenotes/), [21.0](https://www.mozilla.org/en-US/firefox/21.0/releasenotes/), [22.0](https://www.mozilla.org/en-US/firefox/22.0/releasenotes/) | OK, a bit slower than Chrome | idem |
 | Firefox | [24.0](https://www.mozilla.org/en-US/firefox/24.0/releasenotes/) | - | OK |
-| Google Chrome | [26.0](http://googlechromereleases.blogspot.com/2013/03/stable-channel-update_26.html), [27.0](http://googlechromereleases.blogspot.com/2013/05/stable-channel-release.html), [28.0](http://googlechromereleases.blogspot.com/2013/07/stable-channel-update.html) | OK, but large drag selects all image | idem |
+| Firefox | [20.0.1](https://www.mozilla.org/en-US/firefox/20.0.1/releasenotes/), [21.0](https://www.mozilla.org/en-US/firefox/21.0/releasenotes/), [22.0](https://www.mozilla.org/en-US/firefox/22.0/releasenotes/) | OK, a bit slower than Chrome | idem |
 | Google Chrome | [29.0](http://googlechromereleases.blogspot.com/2013/09/chrome-stable-update.html) | - | OK |
+| Google Chrome | [26.0](http://googlechromereleases.blogspot.com/2013/03/stable-channel-update_26.html), [27.0](http://googlechromereleases.blogspot.com/2013/05/stable-channel-release.html), [28.0](http://googlechromereleases.blogspot.com/2013/07/stable-channel-update.html) | OK, but large drag selects all image | idem |
 | IE | [10.0.9](http://support.microsoft.com/kb/2718695) | OK | ? |
 | Safari | [5.1.7](http://www.apple.com/pr/library/2010/06/07Apple-Releases-Safari-5.html) | OK | ? |
 | Opera | [12.15](http://www.opera.com/docs/history/#o1215) | display issues | ? |
