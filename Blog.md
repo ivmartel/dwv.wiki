@@ -1,3 +1,12 @@
+##v0.4.0
+And voila the fourth version! The main new functionality is the support for multi-slice data in multi-files or multi-urls. In terms of development, a lot has happen: continuous integration (see [travis](https://travis-ci.org/ivmartel/dwv)) with code linting, testing, minifying and documentation (see [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)). Github now provides binaries for releases so you can download the release zip file from the release page with everything to run dwv!
+ 
+ * View the issues of milestone [0.4](https://github.com/ivmartel/dwv/issues?milestone=4&page=1&state=closed)
+ * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.4.0) page. 
+ * Read the [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
+
+*Posted on September 24, 2013*
+
 ## Conquest DICOM software 1.4.17 released
 Featuring DWV as a possible image viewer! See the [announce](http://ingenium.home.xs4all.nl/dicom.html) and the [thread](http://forum.image-systems.biz/viewtopic.php?f=33&t=18892&sid=c5617ea354cb618a98f6d6561afa5c6c) on the forum.
 
