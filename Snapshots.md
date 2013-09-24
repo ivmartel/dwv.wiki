@@ -8,7 +8,7 @@ _Snapshot of dwv 'mobile' (v0.3) in Chrome 26 under Linux Fedora 18._
 
 <a href="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.3.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.3.png" height="50%" width="50%"/></a>
 
-_Snapshot of dwv 'static' (v0.3) in Fedora 20 under Linux Fedora 18._
+_Snapshot of dwv 'static' (v0.3) in Firefox 20 under Linux Fedora 18._
 
 <a href="https://github.com/ivmartel/dwv/wiki/images/dwv_mobile-v0.2.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_mobile-v0.2.png" height="25%" width="25%"/></a>
 
