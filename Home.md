@@ -1,7 +1,7 @@
-<a href="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.3.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.3.png" height="50%" width="50%"/></a>
-<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.3-galaxy_nexus-android404.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.3-galaxy_nexus-android404.png" height="17%" width="17%"/></a>
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.4.0.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.4.0.png" height="50%" width="50%"/></a>
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.4.0-sony_xperia-android412.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.4.0-sony_xperia-android412.png" height="19%" width="19%"/></a>
 
-_Snapshot of dwv v0.3: 'static' in Firefox 20 under Linux Fedora 18, 'mobile' on a Galaxy Nexus phone._
+_Snapshot of dwv v0.4.0: 'static' in Chrome 29 under Microsoft Windows 7, 'mobile' in Firefox on a Sony Xperia phone._
 
 DWV is **a simple javascript/HTML5 (only) Dicom Web Viewer**. This means that you can use it on any platform that provides a modern browser (laptop, tablet, phone and even modern TVs), without the need to install any plug-in.
 
