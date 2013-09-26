@@ -10,7 +10,7 @@ By static I mean desktops and laptops. The interaction is done with a mouse. Eve
 | Google Chrome | [29.0](http://googlechromereleases.blogspot.com/2013/09/chrome-stable-update.html) | - | OK |
 | Google Chrome | [26.0](http://googlechromereleases.blogspot.com/2013/03/stable-channel-update_26.html), [27.0](http://googlechromereleases.blogspot.com/2013/05/stable-channel-release.html), [28.0](http://googlechromereleases.blogspot.com/2013/07/stable-channel-update.html) | OK | - |
 | IE | [10.0.9](http://support.microsoft.com/kb/2718695) | OK | OK |
-| Safari | [5.1.7](http://www.apple.com/pr/library/2010/06/07Apple-Releases-Safari-5.html) | OK | OK |
+| Safari | [5.1.7](http://www.apple.com/pr/library/2010/06/07Apple-Releases-Safari-5.html) | OK, no local files | idem |
 | Safari | 6 | - | ? |
 | Opera | [12.15](http://www.opera.com/docs/changelogs/unified/1500/), [12.16](http://www.opera.com/docs/changelogs/unified/1600/) | OK | OK |
 
