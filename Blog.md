@@ -1,3 +1,10 @@
+##v0.4.1
+This one did not take long! There was a bug that made dwv not want to run with Internet Explorer (no support for a special array its' using). So for Internet Explorer I use the same code a for v0.3 which is a bit slower...
+ * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.4.1) page. 
+ * Read the [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
+
+*Posted on September 26, 2013*
+
 ##v0.4.0
 And voila the fourth version! The main new functionality is the support for multi-slice data in multi-files or multi-urls. In terms of development, a lot has happen: continuous integration (see [travis](https://travis-ci.org/ivmartel/dwv)) with code linting, testing, minifying and documentation (see [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)). Github now provides binaries for releases so you can download the release zip file from the release page with everything to run dwv!
  
