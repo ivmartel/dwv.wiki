@@ -7,7 +7,7 @@ Other ideas:
 * Projections with wegGL (as kyle)?
 * Use [OpenLayers](http://en.wikipedia.org/wiki/OpenLayers) (as 3dicom)?
 * Validate html
-* Other gestures? w3c [demos](http://www.w3.org/community/ar/demos-and-projects/)
+* Other gestures? w3c [demos](http://www.w3.org/community/ar/demos-and-projects/) (see [therapixel](http://www.therapixel.com/) or [tedcas](http://www.tedcas.com/))
 * register as app in: 
  * [Mozilla Apps](http://www.mozilla.org/en-US/apps/) (see [quick start](https://marketplace.firefox.com/developers/docs/quick_start))
  * [Mozilla Demo](https://developer.mozilla.org/en-US/demos/),
