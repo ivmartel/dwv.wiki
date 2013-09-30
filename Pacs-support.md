@@ -1,7 +1,7 @@
 This page details some PACS in which DWV was integrated, this via the Web Access to Dicom Object (WADO) protocol (see [[Dicom Support]]). By integrated, I mean that the PACS would handle the searching and once the data is found would allow the user to launch the viewer. Note: for development purposes, run Google Chrome with `--disable-web-security` if DWV is not deployed within the PACS to overcome same origin security policy (except if [cross-origin resource sharing](http://en.wikipedia.org/wiki/Cross-origin_resource_sharing) is enabled). 
 
 ## Conquest
-[Conquest](http://ingenium.home.xs4all.nl/dicom.html): "a full featured DICOM server based on the public domain UCDMC DICOM code" ([entry](http://www.idoimaging.com/program/183) on idoimaging).
+[Conquest](http://ingenium.home.xs4all.nl/dicom.html): _"a full featured DICOM server based on the public domain UCDMC DICOM code"_ ([entry](http://www.idoimaging.com/program/183) on idoimaging).
 
 Tested version: [1.4.17](http://forum.image-systems.biz/viewtopic.php?f=33&t=18892). See this [thread](http://forum.image-systems.biz/viewtopic.php?f=33&t=17196) on the Conquest forum and the issue [#15](https://github.com/ivmartel/dwv/issues/15). 
 
@@ -15,7 +15,7 @@ Tested version: [1.4.17](http://forum.image-systems.biz/viewtopic.php?f=33&t=188
     * to setup DWV, place the `resources/dwv.lua` script in the `webserver/viewers` folder and follow the instructions written in the [dwv.lua](https://github.com/ivmartel/dwv/blob/master/resources/dwv.lua) file.
 
 ## Dcm4chee
-[dcm4che](http://www.dcm4che.org/): DICOM archive and image manager, forming the server side of a PACS system ([entry](http://www.idoimaging.com/program/360) on idoimaging).
+[dcm4che](http://www.dcm4che.org/): _"DICOM archive and image manager, forming the server side of a PACS system"_ ([entry](http://www.idoimaging.com/program/360) on idoimaging).
 
 Tested version: [2.17.1-mysql](http://sourceforge.net/projects/dcm4che/files/dcm4chee/2.17.1/dcm4chee-2.17.1-mysql.zip/download) with [JBOSS 4.2.3.GA](http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.2.3.GA/jboss-4.2.3.GA.zip/download), see the installation [manual](http://www.dcm4che.org/confluence/display/ee2/Installation). See this [thread](https://groups.google.com/forum/?hl=en&fromgroups=#!topic/dcm4che/I-99m7p4N4I) on the dcm4che Google group and this issue [#1](https://github.com/ivmartel/dwv/issues/1).
 
@@ -31,7 +31,7 @@ See the [dcm4chee users](http://www.dcm4che.org/confluence/pages/viewpage.action
  * [dicom.vital-it.ch](http://dicom.vital-it.ch:8089/dcm4chee-web3/) (user/user)
 
 ## ClearCanvas
-[ClearCanvas](http://www.clearcanvas.ca): "...dedicated to making medical imaging and informatics accessible to all by offering both free open source solutions as well as easy-to-use, affordable clinical solutions approved by regulatory agencies worldwide." ([entry](http://www.idoimaging.com/program/357) on idoimaging). The code is available on [github](https://github.com/ClearCanvas/ClearCanvas).
+[ClearCanvas](http://www.clearcanvas.ca): _"...dedicated to making medical imaging and informatics accessible to all by offering both free open source solutions as well as easy-to-use, affordable clinical solutions approved by regulatory agencies worldwide."_ ([entry](http://www.idoimaging.com/program/357) on idoimaging). The code is available on [github](https://github.com/ClearCanvas/ClearCanvas).
 
 In progress: see issue [#22](https://github.com/ivmartel/dwv/issues/22).
 
