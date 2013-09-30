@@ -19,9 +19,8 @@ See also this post on : [healthcareit.stackexchange](http://healthcareit.stackex
 For Meshes or more:
 
  * [ParaViewWeb](http://paraview.org/Wiki/ParaViewWeb) from [Kitware](http://www.kitware.com/), US
- * [Visiblepatient](http://visiblepatient.eu/) from [IRCAD](http://www.ircad.fr/), Strasbourg, France
- * [Zygotebody](http://www.zygotebody.com/) from [Zygote](http://www.zygote.com/), uses [open-3d-viewer](http://code.google.com/p/open-3d-viewer/) (with the cow example)
  * [XTK](http://www.goxtk.com/) and commercial [Slicedrop](http://slicedrop.com/) from Boston, US
+ * [open-3d-viewer](http://code.google.com/p/open-3d-viewer/) (with the cow example)
  * [three](http://threejs.org/) from [Mr Doob](http://www.mrdoob.com/)
 
 ### Other language
@@ -41,6 +40,11 @@ For Meshes or more:
  * [ClariPACS](http://www.claripacs.com/) from [Stanford Medicine](http://med.stanford.edu/) (US).
  * [PacsOnWeb](http://www.dobcomed.com/pacsonweb/en/home.php) from [Dobcomed](http://www.dobcomed.com/) (Belgium).
  * [NilRead](http://www.clarontech.com/nil-read.php) from [Claron](http://www.clarontech.com) (Canada)
+
+For Meshes or more:
+ * [Visiblepatient](http://visiblepatient.eu/) from [IRCAD](http://www.ircad.fr/), Strasbourg, France
+ * [Zygotebody](http://www.zygotebody.com/) from [Zygote](http://www.zygote.com/), American Fork, Utah
+ * [BioDigital Human](https://www.biodigitalhuman.com), New York
 
 ### Other language
  * [Leadtools](http://www.leadtools.com/sdk/medical/dicom.htm): imaging sdk, see the [demo](http://demo.leadtools.com/MedicalViewer/) and code on [codeproject](http://www.codeproject.com/Articles/397527/HTML5-Zero-Footprint-Viewer-for-DICOM-and-PACS) (Charlotte, US). Tech: **?**
