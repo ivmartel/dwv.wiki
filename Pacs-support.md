@@ -1,7 +1,7 @@
 This page details some PACS in which DWV was integrated, this via the Web Access to Dicom Object (WADO) protocol (see [[Dicom Support]]). By integrated, I mean that the PACS would handle the searching and once the data is found would allow the user to launch the viewer. Note: for development purposes, run Google Chrome with `--disable-web-security` if DWV is not deployed within the PACS to overcome same origin security policy (except if [cross-origin resource sharing](http://en.wikipedia.org/wiki/Cross-origin_resource_sharing) is enabled). 
 
 ## Conquest
-[Conquest](http://ingenium.home.xs4all.nl/dicom.html): a full featured DICOM server based on the public domain UCDMC DICOM code ([entry](http://www.idoimaging.com/program/183) on idoimaging).
+[Conquest](http://ingenium.home.xs4all.nl/dicom.html): "a full featured DICOM server based on the public domain UCDMC DICOM code" ([entry](http://www.idoimaging.com/program/183) on idoimaging).
 
 Tested version: [1.4.17](http://forum.image-systems.biz/viewtopic.php?f=33&t=18892). See this [thread](http://forum.image-systems.biz/viewtopic.php?f=33&t=17196) on the Conquest forum and the issue [#15](https://github.com/ivmartel/dwv/issues/15). 
 
