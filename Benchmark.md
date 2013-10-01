@@ -40,6 +40,7 @@ For Meshes or more:
  * [ClariPACS](http://www.claripacs.com/) from [Stanford Medicine](http://med.stanford.edu/) (US).
  * [PacsOnWeb](http://www.dobcomed.com/pacsonweb/en/home.php) from [Dobcomed](http://www.dobcomed.com/) (Belgium).
  * [NilRead](http://www.clarontech.com/nil-read.php) from [Claron](http://www.clarontech.com) (Canada)
+ * [Image32](https://www.image32.com) (California)
 
 For Meshes or more:
  * [Visiblepatient](http://visiblepatient.eu/) from [IRCAD](http://www.ircad.fr/), Strasbourg, France
