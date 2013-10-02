@@ -24,7 +24,7 @@ Tested version: [2.17.1-mysql](http://sourceforge.net/projects/dcm4che/files/dcm
     * to launch the PACS: start the MySQL56 service and then run the `run.bat` of the `bin` folder, you can then access the web interface at http://127.0.0.1:8080/dcm4chee-web3/.
     * to setup DWV: you need to put a `dwv.war` in the deploy folder `server\default\deploy`. To create the war file type `jar -cvf dwv.war *` in a folder containing an html file and all its dependencies. You can then access it from http://127.0.0.1:8080/dwv
 
-In progress: not sure if a Weasis like [installation](http://www.dcm4che.org/confluence/display/WEA/Installing+Weasis+in+DCM4CHEE) is possible, using the [weasis-pacs-connector](http://www.dcm4che.org/confluence/display/WEA/Building+weasis-pacs-connector). First step is to create a web viewer as the existing ones in dcm4chee-web [svn](https://svn.code.sf.net/p/dcm4che/svn/dcm4chee/dcm4chee-web/trunk).
+In progress: not sure if a Weasis like [installation](http://www.dcm4che.org/confluence/display/WEA/Installing+Weasis+in+DCM4CHEE) is possible, using the [weasis-pacs-connector](http://www.dcm4che.org/confluence/display/WEA/Building+weasis-pacs-connector). First step is to create a web viewer as the existing ones in dcm4chee-web [svn](https://svn.code.sf.net/p/dcm4che/svn/dcm4chee/dcm4chee-web/tags/DCM4CHEE_WEB_3_0_3/).
 
 See the [dcm4chee users](http://www.dcm4che.org/confluence/pages/viewpage.action?pageId=393) for some example and some on-line test PACS:
  * [Cardiacatlas](https://cardiacatlas.org:8443/dcm4chee-web/) (see [data access](http://www.cardiacatlas.org/web/guest/data-access))
