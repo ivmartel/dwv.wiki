@@ -16,3 +16,6 @@ These standards are enforced using Continuous Integration with [travis-ci](https
   * [grunt-contrib-jshint](https://github.com/gruntjs/grunt-contrib-jshint) that lints the code
   * [grunt-contrib-concat](https://github.com/gruntjs/grunt-contrib-concat) that concatenates a list of files together
   * [grunt-contrib-uglify](https://github.com/gruntjs/grunt-contrib-uglify) that minifies the code
+
+Others
+ * Icons: firefox-os [styleguide](http://www.mozilla.org/en-US/styleguide/products/firefox-os/icons/)
