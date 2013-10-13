@@ -45,11 +45,11 @@ In eclipse, switch to the git view. Right click on `Branches > Local`, choose `S
 
 You can view html in Eclipse by double clicking on the `index.html` file or right click and then choose `Open With` then `Web Editor`. But browsers do provide better and very extensive debugging tools:
 
- * Chrome: {Three lines} > Tools > Developer tools (or `Ctrl + Shift + i`)
+ * Chrome: {Settings Icon} > Tools > Developer tools (or `Ctrl + Shift + i`)
  * Firefox: {Firefox} > Web Developer > Inspector (or `Ctrl + Shift + i`, k for the Web Console)
 
 Chrome allows to simulate touch events: in the settings of the `Developer tools` (the gear icon, bottom right), Overrides, tick `Emulate touch events`. Beware that this changes the way Chrome fires events, for example it stops sending `mousemove` events...
 
 For the application behaviour, you have:
  * Firefox OS [Simulator](https://addons.mozilla.org/en-US/firefox/addon/firefox-os-simulator/)
- * Chrome application: 
+ * Chrome application: see [building your first app](http://developer.chrome.com/apps/first_app.html)
