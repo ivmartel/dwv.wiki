@@ -53,3 +53,7 @@ Chrome allows to simulate touch events: in the settings of the `Developer tools`
 For the application behaviour, you have:
  * Firefox OS [Simulator](https://addons.mozilla.org/en-US/firefox/addon/firefox-os-simulator/) (see [howto](https://marketplace.firefox.com/developers/docs/firefox_os_simulator)): see [quick start](https://marketplace.firefox.com/developers/docs/quick_start)
  * Chrome application: see [building your first app](http://developer.chrome.com/apps/first_app.html)
+
+Regarding application cache:
+ * [manifesto](http://manifesto.ericdelabar.com/) to check that all resources of the cache are present
+ * 'chrome://appcache-internals/' to check what has been cached
