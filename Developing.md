@@ -56,4 +56,4 @@ For the application behaviour, you have:
 
 Regarding application cache:
  * [manifesto](http://manifesto.ericdelabar.com/) to check that all resources of the cache are present
- * `chrome://appcache-internals/` to check what has been cached
+ * `chrome://appcache-internals` to check what has been cached
