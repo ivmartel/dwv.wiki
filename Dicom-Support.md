@@ -3,25 +3,25 @@ This page details which parts of DICOM the DWV supports and also plans to suppor
 ## Transfer syntax
 See a quick [list](http://docs.intersystems.com/ens20102/csp/docbook/DocBook.UI.Page.cls?KEY=EDICOM_transfer_syntax) or the [definition](http://www.dabsoft.ch/dicom/5/10/).
 
- * 1.2.840.10008.1.2: Implicit VR - Little Endian -> <font color="green">v0.2</font>
- * 1.2.840.10008.1.2.1: Explicit VR - Little Endian -> <font color="green">v0.2</font>
- * 1.2.840.10008.1.2.1.99: Deflated Explicit VR - Little Endian -> <font color="red">NO</font>
- * 1.2.840.10008.1.2.2: Explicit VR - Big Endian -> <font color="green">v0.2</font>
- * 1.2.840.10008.1.2.4.100: MPEG2 Image Compression -> <font color="red">NO</font>
- * 1.2.840.10008.1.2.4.5\*, 6\*, 7\* and 8\*: JPEG -> <font color="red">NO</font>. 
+ * `1.2.840.10008.1.2`: Implicit VR - Little Endian -> <font color="green">v0.2</font>
+ * `1.2.840.10008.1.2.1`: Explicit VR - Little Endian -> <font color="green">v0.2</font>
+ * `1.2.840.10008.1.2.1.99`: Deflated Explicit VR - Little Endian -> <font color="red">NO</font>
+ * `1.2.840.10008.1.2.2`: Explicit VR - Big Endian -> <font color="green">v0.2</font>
+ * `1.2.840.10008.1.2.4.100`: MPEG2 Image Compression -> <font color="red">NO</font>
+ * `1.2.840.10008.1.2.4.5\*, 6\*, 7\* and 8\*`: JPEG -> <font color="red">NO</font>. 
   * Tried using [jpg.js](https://github.com/notmasteryet/jpgjs) but it does not recognise JFIF marker FFC1 and FFC3 (see [jpeg](http://www.impulseadventure.com/photo/jpeg-decoder.html) details) which seem to be used in the test data (compsamples_jpeg*) from the [nema](ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG04/)...
   * Others: [javascript-jpeg-encoder](https://github.com/owencm/javascript-jpeg-encoder) (also in [google closure](http://docs.closure-library.googlecode.com/git/class_goog_crypt_JpegEncoder.html))
- * 1.2.840.10008.1.2.4.9*: JPEG 2000 -> <font color="red">NO</font>. 
+ * `1.2.840.10008.1.2.4.9*`: JPEG 2000 -> <font color="red">NO</font>. 
   * Tried using [j2k.js](https://github.com/kripken/j2k.js) but I'm having troubles plotting the result data (2 channels?).
   * Others: [jpx.js](https://github.com/mozilla/pdf.js/blob/master/src/core/jpx.js) of Mozilla's pdf.js
- * 1.2.840.10008.1.2.5 RLE -> <font color="red">NO</font>
+ * `1.2.840.10008.1.2.5`: RLE -> <font color="red">NO</font>
 
 ## Photometric Interpretation
 See a quick [list](http://www.medicalconnections.co.uk/kb/Photometric_Interpretations) or the [definition](http://www.dabsoft.ch/dicom/3/C.7.6.3.1.2/). The [planar configuration](https://www.dabsoft.ch/dicom/3/C.7.6.3.1.3/) is used to define the memory layout of colour images.
- * MONOCHROME1 -> <font color="green">v0.2</font>
- * MONOCHROME2 -> <font color="green">v0.3</font>
- * RGB -> <font color="green">v0.3</font> (both planar configuration)
- * YBR -> <font color="red">NO</font>
+ * `MONOCHROME1` -> <font color="green">v0.2</font>
+ * `MONOCHROME2` -> <font color="green">v0.3</font>
+ * `RGB` -> <font color="green">v0.3</font> (both planar configuration)
+ * `YBR` -> <font color="red">NO</font>
 
 ## Data elements
 All Value Representations (VR) should be supported. See a [quick list](http://www.dicomtags.com/vrs), the [definition](http://www.dabsoft.ch/dicom/5/6.2/) or an [example](http://www.leadtools.com/help/leadtools/v18/dicom/api/ltcommon/introdes.htm).
