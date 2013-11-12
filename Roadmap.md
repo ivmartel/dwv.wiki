@@ -16,6 +16,16 @@ Other ideas:
 
 (app info on [AppCircus](http://appcircus.com) or [AppsFuel](http://blog.appsfuel.com/))
 
+## Open source medical
+
+ * [debian-med](http://www.debian.org/devel/debian-med/): packaged software
+ * [ubuntu-med](http://ubuntuguide.org/wiki/Ubuntu-Med_FAQ): packaged software
+ * [fedora-med](http://fedoraproject.org/wiki/SIGs/FedoraMedical)
+ * [gnumed](http://wiki.gnumed.de/bin/view/Gnumed): open patient record
+ * [gnu health](http://health.gnu.org/): free health and hospital information system. Uses viewers like [Ginkgo](http://ginkgo-cadx.com) or [Aeskulap](http://aeskulap.nongnu.org/) ([ref](http://opensource.com/health/13/3/interview-luis-falcon-gnu-health))
+ * Lists: [medfloss](http://www.medfloss.org), [wikipedia](http://en.wikipedia.org/wiki/List_of_open-source_healthcare_software)
+ * [Cenatic](http://www.cenatic.es/) (for Spain, not only medical)
+
 ## Funding
 
 * [Challenges](http://www.health2con.com/devchallenge/) from health2con (US) (as done in this [presentation](http://www.slideshare.net/cthan/ocular-imaging-challenge))
