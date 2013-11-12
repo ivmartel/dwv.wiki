@@ -38,3 +38,8 @@ Other ideas:
  * International Medical Informatics Association: [IMIA](http://www.imia-medinfo.org)
  * European Federation for Medical Informatics: [EFMI](http://www.efmi.org/)
  * Association française d'informatique médicale: [AIM](http://france-aim.org/)
+* Raising platforms
+ * [Kickstarter](http://www.kickstarter.com/)
+ * [Indiegogo](http://www.indiegogo.com/)
+ * [Fundly](http://fundly.com/)
+ * [Crowdfunder](http://www.crowdfunder.com/)
