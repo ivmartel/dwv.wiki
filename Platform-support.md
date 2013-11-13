@@ -15,6 +15,9 @@ By static I mean desktops and laptops. The interaction is done with a mouse. Eve
 | Opera | [12.15](http://www.opera.com/docs/changelogs/unified/1500/), [12.16](http://www.opera.com/docs/changelogs/unified/1600/) | OK | OK |
 
 As a general note, it seems the fastest browser for DWV is Chrome. Be careful with large mouse moves, then can trigger special select behaviour of browser.
+Notes:
+ * The desktop chrome has the concept of [chrome apps](http://developer.chrome.com/apps/about_apps.html). DWV can loaded as such but not from the chrome store, see this [paragraph](http://developer.chrome.com/apps/first_app.html#five) on how to set it up.
+ * Firefox can create desktop shortcuts to websites, see [howto](https://support.mozilla.org/en-US/kb/create-desktop-shortcut-website).
 
 ## Mobile
 By mobile I mean phones and tablets. The interaction is done with a finger.
@@ -31,6 +34,11 @@ By mobile I mean phones and tablets. The interaction is done with a finger.
 | Jaja | tablet| Samsung | [Galaxy Tab 2 10.1](http://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_2_%2810.1%29) | Texas Inst OMAP | 2 | 1 | 1000 | Android 4.0 | Android Chrome | OK with downloaded chrome, problems with Firefox |
 | Ainex | tablet| Apple | [IPad Retina](http://en.wikipedia.org/wiki/IPad_%284th_generation%29) | Apple Swift | 2 | 1.4 | 1000 | iOS 6 | Safari | OK | 
 | Coil | tablet| ACER | [Icona A500](http://en.wikipedia.org/wiki/Acer_Iconia_Tab_A500) | NVIDIA tegra 2 | 2 | 1 | 1000 | Android 4.0.3 | Android Chrome | OK with downloaded chrome, problems with Firefox | 
+
+Notes:
+ * [Bookmarks](https://support.mozilla.org/en-US/kb/use-bookmarks-firefox-android) in Firefox for Android.
+ * [Add to homescreen](https://developers.google.com/chrome/mobile/docs/installtohomescreen) in Chrome Mobile.
+ * [Add to homescreen](http://its.danebank.nsw.edu.au/?page_id=328) in Safari 7.
 
 ## Links
  * Android: [version history](http://en.wikipedia.org/wiki/Android_version_history), [list of devices](http://en.wikipedia.org/wiki/List_of_Android_devices)
