@@ -39,4 +39,8 @@ In progress: see issue [#22](https://github.com/ivmartel/dwv/issues/22).
 [Orthanc](http://code.google.com/p/orthanc/): _"Orthanc aims at providing a simple, yet powerful standalone DICOM server. Orthanc can turn any computer running Windows or Linux into a DICOM store (in other words, a mini-PACS system). Its architecture is lightweight, meaning that no complex database administration is required, nor the installation of third-party dependencies."_ License: GPL (see [licensing](http://code.google.com/p/orthanc/#Licensing)).
 
 In progress: see [thread](https://groups.google.com/forum/#!topic/orthanc-users/3UpChXyKCHI).
+Usage (for now):
+ * Get the list of OrthancID instances: http://localhost:8042/instances
+ * Get the OrthancID of the image: http://localhost:8042/instances/{instance} 
+ * Load it with a url ~ index.html?input=http://localhost:8042/instances/{id}/file
 
