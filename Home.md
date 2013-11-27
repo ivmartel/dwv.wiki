@@ -16,6 +16,7 @@ Demos can be found here: http://ivmartel.github.io/dwv/
 * [[Pacs Support]]: PACS checklist
 * [[Platform Support]]: Platform checklist
 * [[User Stories]]: requirements of the application
+* [[Error Messages]]: possible errors of the application and how to overcome them
 
 ## Development Documentation
 * [[Standards]]: standards I try to follow
