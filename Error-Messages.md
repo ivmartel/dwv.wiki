@@ -1,4 +1,6 @@
-Error: `Not a valid DICOM file (no magic DICM word found).`
+This page lists the possible error thrown by the application with some explanation and a possible quick fix.
+
+## Not a valid DICOM file (no magic DICM word found)
 
 Quick fix for above error.
 
