@@ -1,11 +1,7 @@
 This page lists the possible error thrown by the application with some explanation and a possible quick fix.
 
-Error: `Not a valid DICOM file (no magic DICM word found)`
+**Error** `Not a valid DICOM file (no magic DICM word found)`
 
-Quick fix for above error.
-
-1. Install [gdcm](http://gdcm.sourceforge.net/wiki/index.php/Main_Page)
-
-2. Use -raw option with gdcmconv  like this - gdcmconv --raw -i {dcm_file_path} -o {dcm_file_path}
+All DICOM files should start with the DICOM prefix `DICM` (see [DICOM File Meta Information](https://www.dabsoft.ch/dicom/10/7.1/)). If not, it is not a valid DICOM. To fix it you can use tolerant conversion tools such as [gdcm](http://gdcm.sourceforge.net/wiki/index.php/Main_Page) (convert to raw with `gdcmconv --raw -i {dcm_file_path} -o {dcm_file_path}`).
 
 
