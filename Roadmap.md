@@ -18,7 +18,7 @@ Other ideas:
 
 ## Open source medical
 
- * Distribution related: [debian-med](http://www.debian.org/devel/debian-med/), [ubuntu-med](http://ubuntuguide.org/wiki/Ubuntu-Med_FAQ), [fedora-med](http://fedoraproject.org/wiki/SIGs/FedoraMedical), [opensuse-med](http://en.opensuse.org/Portal:Medical)
+ * Distribution related: [debian-med](http://www.debian.org/devel/debian-med/) ([imaging](https://wiki.debian.org/DebianMedImaging)), [ubuntu-med](http://ubuntuguide.org/wiki/Ubuntu-Med_FAQ), [fedora-med](http://fedoraproject.org/wiki/SIGs/FedoraMedical), [opensuse-med](http://en.opensuse.org/Portal:Medical)
  * [gnumed](http://wiki.gnumed.de/bin/view/Gnumed): open patient record
  * [gnu health](http://health.gnu.org/): free health and hospital information system. Uses viewers like [Ginkgo](http://ginkgo-cadx.com) or [Aeskulap](http://aeskulap.nongnu.org/) ([ref](http://opensource.com/health/13/3/interview-luis-falcon-gnu-health))
  * Lists: [medfloss](http://www.medfloss.org), [wikipedia](http://en.wikipedia.org/wiki/List_of_open-source_healthcare_software)
