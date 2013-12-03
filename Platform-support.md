@@ -37,7 +37,7 @@ By mobile I mean phones and tablets. The interaction is done with a finger.
 
 Notes:
  * [Bookmarks](https://support.mozilla.org/en-US/kb/use-bookmarks-firefox-android) in Firefox for Android.
- * [Bookmarks](https://support.google.com/chrome/answer/2392063?hl=en) in Chrome Mobile ([Add to homescreen](https://developers.google.com/chrome/mobile/docs/installtohomescreen) in beta).
+ * [Bookmarks](https://support.google.com/chrome/answer/2392063?hl=en) in Chrome Mobile ([Add to homescreen](https://developers.google.com/chrome/mobile/docs/installtohomescreen) in [Chrome beta](https://www.google.com/intl/en/chrome/browser/beta.html)).
  * [Add to homescreen](http://its.danebank.nsw.edu.au/?page_id=328) in Safari on iOS7.
 
 ## Links
