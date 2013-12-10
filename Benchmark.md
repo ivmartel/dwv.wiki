@@ -37,7 +37,7 @@ For Meshes or more:
  * KMIIS from [Kanteron](http://www.kanteron.com) (Valencia).
  * [Dicom Web Viewer](http://productos.3dicom.es/3Dicom_Viewer.html) from [3dicom](http://www.3dicom.es/) (Valencia). In fact implemented by [Cuatroochenta](http://www.cuatroochenta.com), see [page](http://www.cuatroochenta.com/portfolio/3dicom-viewer/) and [annonce](http://www.cuatroochenta.com/cuatroochenta-desarrolla-para-3dicom-un-visor-web-de-imagenes-radiologicas-con-la-tecnologia-de-los-mapas-on-line-para-mejorar-la-telerradiologia-en-clinicas-y-hospitales/)
  * PacsViewer from [bmd-software](http://www.bmd-software.com) (Aveiro, Protugal).
- * [ClariPACS](http://www.claripacs.com/) from [Stanford Medicine](http://med.stanford.edu/) (US).
+ * [ClariPACS](http://www.claripacs.com/) from [Stanford Medicine](http://med.stanford.edu/) (US). [Reference ](http://www.auntminnie.com/index.aspx?d=1&sec=sup&sub=pac&pag=dis&ItemID=102477) in auntminnie.
  * [PacsOnWeb](http://www.dobcomed.com/pacsonweb/en/home.php) from [Dobcomed](http://www.dobcomed.com/) (Belgium).
  * [NilRead](http://www.clarontech.com/nil-read.php) from [Claron](http://www.clarontech.com) (Canada)
  * [Image32](https://www.image32.com) (California)
