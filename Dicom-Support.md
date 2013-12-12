@@ -59,6 +59,7 @@ This list are the modules of interest:
  * Washington University in St. Louis: 1996 RSNA test [datasets](http://erl.wustl.edu/research/dicom/imageindex.html)
  * The National Biomedical Imaging Archive of the NIH: [NBIA](https://imaging.nci.nih.gov/)
  * DICOM RT: [test data](http://code.google.com/p/dicompyler/downloads/detail?name=testdata.zip&can=2&q=) from [dicompyler](http://code.google.com/p/dicompyler/)
+ * Offis display test [datasets](ftp://dicom.offis.de/pub/dicom/offis/software/mesa_cpi/)
 
 ## Links
  
