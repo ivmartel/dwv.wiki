@@ -70,5 +70,5 @@ If you are using [[Tortoise-git|http://code.google.com/p/tortoisegit/]], you nee
  * Check the [build status](https://travis-ci.org/ivmartel/dwv)
  * Try loading the test [data](https://github.com/ivmartel/dwv/tree/master/data)
  * ...
- * Create release with github (creates a tag)
+ * Create release from [github releases](https://github.com/ivmartel/dwv/releases) (also creates a tag)
  * Update demo website
