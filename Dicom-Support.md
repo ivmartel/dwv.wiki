@@ -54,7 +54,7 @@ This list are the modules of interest:
  * [gdcmData](http://sourceforge.net/apps/mediawiki/gdcm/index.php?title=General_questions#What_is_gdcmData_.3F): repository for their regression dashboard,
  * [nanodicom](https://github.com/nanodocumet/Nanodicom): see the 'samples' folder of this php DICOM toolkit,
  * [fruits](http://insideinsides.blogspot.com): Magnetic Resonance Imaging of Foods, retrieved some data some time ago, not sure it is still available
- * Demo data for XTK: [babymri](http://x.babymri.org/?53320924&.dcm) (no need to disable web security)
+ * Demo data from the Research Study for Infants: [babymri](http://x.babymri.org/?53320924&.dcm) (no need to disable web security)
  * See the list of [aycan](http://www.aycan.de/lp/sample-dicom-images.html)
  * Washington University in St. Louis: 1996 RSNA test [datasets](http://erl.wustl.edu/research/dicom/imageindex.html)
  * The National Biomedical Imaging Archive of the NIH: [NBIA](https://imaging.nci.nih.gov/)
