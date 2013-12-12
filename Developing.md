@@ -68,7 +68,7 @@ If you are using [[Tortoise-git|http://code.google.com/p/tortoisegit/]], you nee
 ## Release tasks
  * Update the version number: [index.html](https://github.com/ivmartel/dwv/blob/master/index.html), [index.m.html](https://github.com/ivmartel/dwv/blob/master/index.m.html), [package.json](https://github.com/ivmartel/dwv/blob/master/package.json), [manifest.json](https://github.com/ivmartel/dwv/blob/master/manifest.json), [manifest.webapp](https://github.com/ivmartel/dwv/blob/master/manifest.webapp), [cache.manifest](https://github.com/ivmartel/dwv/blob/master/cache.manifest), [cache.m.manifest](https://github.com/ivmartel/dwv/blob/master/cache.m.manifest), [resources/dwv.lua](https://github.com/ivmartel/dwv/blob/master/resources/dwv.lua)
  * Check the [build status](https://travis-ci.org/ivmartel/dwv)
- * Try loading the test data
+ * Try loading the test [data](https://github.com/ivmartel/dwv/tree/master/data)
  * ...
  * Create release with github (creates a tag)
  * Update demo website
