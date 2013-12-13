@@ -68,6 +68,7 @@ If you are using [[Tortoise-git|http://code.google.com/p/tortoisegit/]], you nee
 ## Release tasks
  * Update the version number: [index.html](https://github.com/ivmartel/dwv/blob/master/index.html), [index.m.html](https://github.com/ivmartel/dwv/blob/master/index.m.html), [package.json](https://github.com/ivmartel/dwv/blob/master/package.json), [manifest.json](https://github.com/ivmartel/dwv/blob/master/manifest.json), [manifest.webapp](https://github.com/ivmartel/dwv/blob/master/manifest.webapp), [cache.manifest](https://github.com/ivmartel/dwv/blob/master/cache.manifest), [cache.m.manifest](https://github.com/ivmartel/dwv/blob/master/cache.m.manifest), [resources/dwv.lua](https://github.com/ivmartel/dwv/blob/master/resources/dwv.lua)
  * Check the [build status](https://travis-ci.org/ivmartel/dwv)
+ * Check functionalities visually on one test data (babymri for example)
  * Check [DICOM support](https://github.com/ivmartel/dwv/wiki/DICOM-support) by loading the test [data](https://github.com/ivmartel/dwv/tree/master/data)
  * Check [PACS support](https://github.com/ivmartel/dwv/wiki/PACS-support) by launching dwv in PACS software
  * Check [Platform support](https://github.com/ivmartel/dwv/wiki/Platform-support) by launching dwv on different machine/browsers...
