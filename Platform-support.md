@@ -43,5 +43,5 @@ Notes:
 ## Links
  * Android: [version history](http://en.wikipedia.org/wiki/Android_version_history), [list of devices](http://en.wikipedia.org/wiki/List_of_Android_devices)
  * IOS: [general](http://en.wikipedia.org/wiki/IOS), [list of devices](http://en.wikipedia.org/wiki/List_of_iOS_devices)
- * [browserstack](http://browserstack.com/)
+ * Platform test websites: [saucelabs](https://saucelabs.com/) (free for open source), [browserstack](http://browserstack.com/)
 
