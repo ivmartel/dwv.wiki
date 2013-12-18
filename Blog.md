@@ -1,3 +1,11 @@
+##v0.5.0
+This new release adds support for JPEG 2000 DICOM data, uses the HTML application cache for off-line usage, starts some app supports (chrome and firefox OS) and introduces user help.
+ * View the issues of milestone [0.5.0](https://github.com/ivmartel/dwv/issues?milestone=6&page=1&state=closed)
+ * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.5.0) page. 
+ * Read the [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
+
+*Posted on December 18, 2013*
+
 ##v0.4.1
 This one did not take long! There was a bug that made dwv not want to run with Internet Explorer (no support for a special array its' using). So for Internet Explorer I use the same code a for v0.3 which is a bit slower...
  * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.4.1) page. 
