@@ -1,4 +1,4 @@
-<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.5.0-wiko-android412.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.5.0-sony_wiko-android412.png" height="25%"  width="25%"/></a>
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.5.0-wiko-android412.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.5.0-wiko-android412.png" height="25%"  width="25%"/></a>
 
 _Snapshot of dwv 'mobile' (v0.5.0) in Chrome 31 on a Wiko with Android 4.1.2._
 
