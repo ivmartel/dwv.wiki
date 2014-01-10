@@ -1,18 +1,10 @@
 This page lists the platforms that were tested. If yours is not in the list, you can send me your specs and comments and I will add them to the list.
 
 ## Static
-By static I mean desktops and laptops. The interaction is done with a mouse. Everything should run smoothly on modern machines. The limitations will be caused by the browsers. DWV should support the same as jquery and jquery-ui ([list](http://jquery.com/browser-support/)) but just in case, I tried:
+By static I mean desktops and laptops. The interaction is done with a mouse. Everything should run smoothly on modern machines. The limitations will be caused by the browsers. 
 
-| Browser | Version | v0.3 | v0.4.1 |
-|---------|---------|------|------|
-| Firefox | [24.0](https://www.mozilla.org/en-US/firefox/24.0/releasenotes/) | - | OK |
-| Firefox | [20.0.1](https://www.mozilla.org/en-US/firefox/20.0.1/releasenotes/), [21.0](https://www.mozilla.org/en-US/firefox/21.0/releasenotes/), [22.0](https://www.mozilla.org/en-US/firefox/22.0/releasenotes/) | OK | - |
-| Google Chrome | [29.0](http://googlechromereleases.blogspot.com/2013/09/chrome-stable-update.html) | - | OK |
-| Google Chrome | [26.0](http://googlechromereleases.blogspot.com/2013/03/stable-channel-update_26.html), [27.0](http://googlechromereleases.blogspot.com/2013/05/stable-channel-release.html), [28.0](http://googlechromereleases.blogspot.com/2013/07/stable-channel-update.html) | OK | - |
-| IE | [10.0.9](http://support.microsoft.com/kb/2718695) | OK | OK |
-| Safari | [5.1.7](http://www.apple.com/pr/library/2010/06/07Apple-Releases-Safari-5.html) | OK, no local files | idem |
-| Safari | 6 | - | ? |
-| Opera | [12.15](http://www.opera.com/docs/changelogs/unified/1500/), [12.16](http://www.opera.com/docs/changelogs/unified/1600/) | OK | OK |
+Regarding DWV v0.5, it should support the same browsers as jquery 2.x ([list](http://jquery.com/browser-support/)) and jquery-ui 1.10.x ([list](http://jqueryui.com/browser-support/))  but just in case, I tried: Firefox [26.0](https://www.mozilla.org/en-US/firefox/24.0/releasenotes/), Google Chrome [31](http://googlechromereleases.blogspot.com.es/2013/12/stable-channel-update-for-chrome-os_18.html), Microsoft Internet Explorer [11](http://blogs.msdn.com/b/ie/archive/2013/11/07/ie11-for-windows-7-globally-available-for-consumers-and-businesses.aspx), Safari [5.1.7](http://www.apple.com/pr/library/2010/06/07Apple-Releases-Safari-5.html) (no local files load) and Opera [12.16](http://www.opera.com/docs/changelogs/unified).
+All this mainly under Microsoft Windows 7 and Fedora 20 (firefox and chrome).
 
 As a general note, it seems the fastest browser for DWV is Chrome. Be careful with large mouse moves, then can trigger special select behaviour of browser.
 Notes:
