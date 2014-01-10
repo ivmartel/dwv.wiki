@@ -75,3 +75,5 @@ If you are using [[Tortoise-git|http://code.google.com/p/tortoisegit/]], you nee
  * ...
  * Create release from [github releases](https://github.com/ivmartel/dwv/releases) (also creates a tag)
  * Update demo website: [gh-pages](https://github.com/ivmartel/dwv/tree/gh-pages) branch
+  * enable web cache in html
+  * modify manifest.webapp paths
