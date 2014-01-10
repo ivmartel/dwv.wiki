@@ -4,9 +4,8 @@ This page lists the platforms that were tested. If yours is not in the list, you
 By static I mean desktops and laptops. The interaction is done with a mouse. Everything should run smoothly on modern machines. The limitations will be caused by the browsers. 
 
 Regarding DWV v0.5, it should support the same browsers as jquery 2.x ([list](http://jquery.com/browser-support/)) and jquery-ui 1.10.x ([list](http://jqueryui.com/browser-support/))  but just in case, I tried: Firefox [26.0](https://www.mozilla.org/en-US/firefox/24.0/releasenotes/), Google Chrome [31](http://googlechromereleases.blogspot.com.es/2013/12/stable-channel-update-for-chrome-os_18.html), Microsoft Internet Explorer [11](http://blogs.msdn.com/b/ie/archive/2013/11/07/ie11-for-windows-7-globally-available-for-consumers-and-businesses.aspx), Safari [5.1.7](http://www.apple.com/pr/library/2010/06/07Apple-Releases-Safari-5.html) (no local files load) and Opera [12.16](http://www.opera.com/docs/changelogs/unified).
-All this mainly under Microsoft Windows 7 and Fedora 20 (firefox and chrome).
+All this mainly under Microsoft Windows 7 and Fedora 20 (firefox and chrome). As a general note, it seems the fastest browser for DWV is Chrome. Be careful with large mouse moves, then can trigger special select behaviour of browser.
 
-As a general note, it seems the fastest browser for DWV is Chrome. Be careful with large mouse moves, then can trigger special select behaviour of browser.
 Notes:
  * The desktop chrome has the concept of [chrome apps](http://developer.chrome.com/apps/about_apps.html). DWV can loaded as such but not from the chrome store, see this [paragraph](http://developer.chrome.com/apps/first_app.html#five) on how to set it up.
  * Firefox can create desktop shortcuts to websites, see [howto](https://support.mozilla.org/en-US/kb/create-desktop-shortcut-website).
