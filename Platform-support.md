@@ -7,7 +7,8 @@ Regarding DWV v0.5, it should support the same browsers as jquery 2.x ([list](ht
 All this mainly under Microsoft Windows 7 and Fedora 20 (firefox and chrome). As a general note, it seems the fastest browser for DWV is Chrome. Be careful with large mouse moves, then can trigger special select behaviour of browser.
 
 Notes:
- * The desktop chrome has the concept of [chrome apps](http://developer.chrome.com/apps/about_apps.html). DWV can loaded as such but not from the chrome store, see this [paragraph](http://developer.chrome.com/apps/first_app.html#five) on how to set it up.
+ * The desktop chrome has the concept of [chrome apps](http://developer.chrome.com/apps/about_apps.html) available from the [chrome webstore](https://chrome.google.com/webstore). DWV can loaded as such but not from the chrome store, see this [paragraph](http://developer.chrome.com/apps/first_app.html#five) on how to set it up.
+ * dwv is available from the Mozilla Marketplace: [dwv app](https://marketplace.firefox.com/app/dwv/)
  * Firefox can create desktop shortcuts to websites, see [howto](https://support.mozilla.org/en-US/kb/create-desktop-shortcut-website).
 
 ## Mobile
