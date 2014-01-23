@@ -60,11 +60,11 @@ For Meshes or more:
  * [iClarity](http://icrcompany.com/PACS/iclarity.html) from [ICR](http://icrcompany.com/) (St. Torrance, California, US). Tech: **?**
  * [j4care-viewer](http://www.j4care.com/Products/J4Care%20Viewer) from [j4care](http://www.j4care.com) (Austria). Tech: **?**
  * [VisionX](http://www.green-bamboo.com/template_2s.asp?id=26) from [Green Bamboo](http://www.green-bamboo.com). Tech: **Java**
- * Viewer from [DicomGrid](http://www.dicomgrid.com), Phoenix. Tech: **?**
- * Viewer from [Millensys](http://www.millensys.com), Cairo. Tech: **?**
+ * Viewer from [DicomGrid](http://www.dicomgrid.com) (Phoenix). Tech: **?**
+ * Viewer from [Millensys](http://www.millensys.com) (Cairo). Tech: **?**
  * [MedViewer](http://www.medicalexchangemedting.com/products/products-overview/#cont3) from [MedTing](http://www.medicalexchangemedting.com/) (Mallorca, also [c2ctsis](http://www.c2ctsis.com/)): [try](http://medting.com). Tech: **Flash**
  * Siemens Syngo.via [WebViewer](http://www.healthcare.siemens.com/medical-imaging-it/syngoviaspecialtopics/syngovia-webviewer?stc=wwhim800608), [demo](http://www.healthcare.siemens.com/medical-imaging-it/syngoviaspecialtopics/syngovia-webviewer/webviewer) (done by HIPGraphics??). Tech: **?**
- * [HeartIT](http://www.heartit.com/) WebPAX. Tech: **?** (zero footprint)
+ * [HeartIT](http://www.heartit.com/) WebPAX (North Carolina). Tech: **?** (zero footprint)
 
 Android: [results](https://play.google.com/store/search?q=dicom&c=apps) for searching "DICOM" on Google play. Not much help from the Apple app store in the medical section. [imedicalapps](http://www.imedicalapps.com) makes regular top apps lists.
 
