@@ -34,7 +34,7 @@ For Meshes or more:
  * [pacs2u](http://www.pacs2u.com/) from [Infomedica](http://www.infomedica.hr/html5/) (Croatia) (last post 10/2012).
  * [viewer](http://www.youtube.com/watch?v=keAaRxQ782M) from [Medikka](http://www.medikka.com/) (Spain, related to kyle?).
  * [transdicom](http://www.trans-consult.org/products/transdicom-html5-webviewer/) from [trans-consult](http://www.trans-consult.org) (Romania).
- * KMIIS from [Kanteron](http://www.kanteron.com) (Valencia). See linkedin [entry](http://www.linkedin.com/company/kanteron-systems/kmiis-kanteron-medical-imaging-integrated-server-1856632/product) for HTML5 claim, medfloss [entry](http://www.medfloss.org/node/105) for open source details.
+ * KMIIS from [Kanteron](http://www.kanteron.com) (Valencia). See linkedin [entry](http://www.linkedin.com/company/kanteron-systems/kmiis-kanteron-medical-imaging-integrated-server-1856632/product) for HTML5 claim (seems via Weasis), medfloss [entry](http://www.medfloss.org/node/105) for open source details.
  * [Dicom Web Viewer](http://productos.3dicom.es/3Dicom_Viewer.html) from [3dicom](http://www.3dicom.es/) (Valencia). In fact implemented by [Cuatroochenta](http://www.cuatroochenta.com), see [page](http://www.cuatroochenta.com/portfolio/3dicom-viewer/) and [annonce](http://www.cuatroochenta.com/cuatroochenta-desarrolla-para-3dicom-un-visor-web-de-imagenes-radiologicas-con-la-tecnologia-de-los-mapas-on-line-para-mejorar-la-telerradiologia-en-clinicas-y-hospitales/)
  * PacsViewer from [bmd-software](http://www.bmd-software.com) (Aveiro, Protugal).
  * [ClariPACS](http://www.claripacs.com/) from [Stanford Medicine](http://med.stanford.edu/) (US). [Reference ](http://www.auntminnie.com/index.aspx?d=1&sec=sup&sub=pac&pag=dis&ItemID=102477) in auntminnie.
