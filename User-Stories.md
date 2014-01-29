@@ -16,20 +16,28 @@ Definitions:
 **1.30 Remote Image**: The user can load remote image data.
 
 # 2. Display 
-**2.00 Image**: the image is displayed in a window. 
+**2.00 Display**: the user can view the image data in an optimised way according to the browser window properties. 
 
-**2.10 Overlay information**: the user can view the current window and level, the zoom level, the X and Y coordinates and the pixel intensity overlayed on the image.
+**2.10 Interaction**: the user can control the application with a computer mouse or with touch enabled devices. 
 
-**2.20 Histogram**: the user can view the histogram of the image data.
+**2.20 Overlay information**: the user can view the current window and level, the zoom level, the X and Y coordinates and the pixel intensity overlayed on the image.
 
-**2.30 DICOM information**: the user can choose to view a table of the full DICOM information except the pixel data.
+**2.30 Histogram**: the user can view the histogram of the image data.
+
+**2.40 DICOM information**: the user can choose to view a table of the full DICOM information except the pixel data.
 
 # 3. Tools
-**3.00 Window/Level**: the user can change the window/level of the displayed data. The default interaction is using the mouse drag: up/down changes the window, left/right changes the level. The window/level values must be displayed to the user. Specific data pre-sets must be made available. 
+**3.00 Window/Level**: the user can change the window/level of the displayed data.  The window/level values must be displayed to the user. Specific data pre-sets must be made available. The default interaction are:
+ * `left click drag up/down` or `touch drag up/down` changes the window,
+ * `left click drag left/right` or `touch drag up/down` changes the level,
+ * `double left click` or `double touch` centre's the window/level on the clicked intensity,
+ * `left click` or `touch` shows the position and intensity.
 
-**3.10 Zoom/Pan**: the user can zoom/pan the displayed data. The default interaction is using the mouse drag for panning and the mouse wheel for zooming. The zoom value must be displayed to the user. The user must be able to reset the zoom/pan value to their original values.
+**3.10 Zoom/Pan**: the user can zoom/pan the displayed data. The zoom value must be displayed to the user. The user must be able to reset the zoom/pan value to their original values. The default interaction are:
+ * `left click drag` or `touch drag` for panning,
+ * `mouse scroll` or `pinch` for zooming.
 
-**3.20 Undo/Redo**: the user can undo/redo all effects of tools using CRTL-Z and CRTL-Y.
+**3.20 Undo/Redo**: the user can undo/redo all effects of tools using `CRTL-Z` and `CRTL-Y` or special buttons on touch enabled devices.
 
 **3.30 Drawing**: the user can draw shapes on the displayed data. Possible shapes are: rectangle, circle, free hand region of interest and line. The user must be able to change the colour of the drawing.
 
@@ -38,6 +46,6 @@ Definitions:
 **3.50 Image filtering**: the user can filter the input image using thresholding, contrast enhancement and contour extraction filters.
 
 # 4. Under the hood
-**4.00 Web Application**: The application is a web application, a browser without any extensions must be sufficient to run the application. Supported browsers are listed in the [Platform-support](https://github.com/ivmartel/dwv/wiki/Platform-support) wiki page.
+**4.00 Web Application**: the application is a web application, a browser without any extensions must be sufficient to run the application. Supported browsers are listed in the [Platform-support](https://github.com/ivmartel/dwv/wiki/Platform-support) wiki page.
 
-**4.10 Third parties**: The third parties used by the application are: [jquery](/ivmartel/dwv/blob/master/ext/jquery/readme.md) (core, ui, mobile and qunit), [flot](/ivmartel/dwv/blob/master/ext/flot/readme.md) and [openjpeg](/ivmartel/dwv/blob/master/ext/openjpeg/readme.md). See the [ext](https://github.com/ivmartel/dwv/tree/master/ext) folder in the repository.
+**4.10 Third parties**: the third parties used by the application are: [jquery](/ivmartel/dwv/blob/master/ext/jquery/readme.md) (core, ui, mobile and qunit), [flot](/ivmartel/dwv/blob/master/ext/flot/readme.md) and [openjpeg](/ivmartel/dwv/blob/master/ext/openjpeg/readme.md). See the [ext](https://github.com/ivmartel/dwv/tree/master/ext) folder in the repository.
