@@ -37,8 +37,7 @@ Definitions:
 
 **3.50 Image filtering**: the user can filter the input image using thresholding, contrast enhancement and contour extraction filters.
 
-# 4. Technical
+# 4. Under the hood
 **4.00 Web Application**: The application is a web application, a browser without any extensions must be sufficient to run the application. Supported browsers are listed in the [Platform-support](https://github.com/ivmartel/dwv/wiki/Platform-support) wiki page.
 
-# 5. Third parties
-The third parties used by the application are: [jquery](/ivmartel/dwv/blob/master/ext/jquery/readme.md) (core, ui, mobile and qunit), [flot](/ivmartel/dwv/blob/master/ext/flot/readme.md) and [openjpeg](/ivmartel/dwv/blob/master/ext/openjpeg/readme.md). See the [ext](https://github.com/ivmartel/dwv/tree/master/ext) folder in the repository.
+**4.10 The third parties used by the application are: [jquery](/ivmartel/dwv/blob/master/ext/jquery/readme.md) (core, ui, mobile and qunit), [flot](/ivmartel/dwv/blob/master/ext/flot/readme.md) and [openjpeg](/ivmartel/dwv/blob/master/ext/openjpeg/readme.md). See the [ext](https://github.com/ivmartel/dwv/tree/master/ext) folder in the repository.
