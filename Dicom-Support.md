@@ -3,7 +3,7 @@ This page details which parts of DICOM the DWV supports and also plans to suppor
 ## Transfer syntax
 See a quick [list](http://docs.intersystems.com/ens20102/csp/docbook/DocBook.UI.Page.cls?KEY=EDICOM_transfer_syntax) or the [definition](http://www.dabsoft.ch/dicom/5/10/).
 
- * `1.2.840.10008.1.2`: Implicit VR - Little Endian -> <font color="green">v0.2</font>
+ * `1.2.840.10008.1.2`: Implicit VR - Little Endian -> :white_check_mark: v0.2
  * `1.2.840.10008.1.2.1`: Explicit VR - Little Endian -> <font color="green">v0.2</font>
  * `1.2.840.10008.1.2.1.99`: Deflated Explicit VR - Little Endian -> <font color="red">NO</font>
  * `1.2.840.10008.1.2.2`: Explicit VR - Big Endian -> <font color="green">v0.2</font>
