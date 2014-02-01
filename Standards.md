@@ -19,3 +19,8 @@ These standards are enforced using Continuous Integration with [travis-ci](https
 
 Others
  * Icons: firefox-os [styleguide](http://www.mozilla.org/en-US/styleguide/products/firefox-os/icons/)
+
+## Other services
+ * [Coveralls](https://coveralls.io/): test coverage (free for open source)
+ * [Gemnasium](https://gemnasium.com/): dependency up to date checker
+ * [Code Climate](https://codeclimate.com): automated code review (free for open source)
