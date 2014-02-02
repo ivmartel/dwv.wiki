@@ -23,4 +23,4 @@ Others
 ## Other services
  * [Coveralls](https://coveralls.io/): test coverage (free for open source)
  * [Gemnasium](https://gemnasium.com/): dependency up to date checker
- * [Code Climate](https://codeclimate.com): automated code review ([javascript](http://blog.codeclimate.com/blog/2013/10/24/code-climate-for-javascript/) support, free for open source)
+ * [Code Climate](https://codeclimate.com): code review + test coverage + lint ([javascript](http://blog.codeclimate.com/blog/2013/10/24/code-climate-for-javascript/) support, free for open source)
