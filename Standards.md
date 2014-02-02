@@ -21,8 +21,9 @@ Others
  * Icons: firefox-os [styleguide](http://www.mozilla.org/en-US/styleguide/products/firefox-os/icons/)
 
 ## Services
- * [Travis](https://travis-ci.org)((status)[http://status.travis-ci.com/]): continuous integration, [dwv page](https://travis-ci.org/ivmartel/dwv)
- * [Code Climate](https://codeclimate.com)([status](http://status.codeclimate.com/)): code review + test coverage + lint, [dwv page](https://codeclimate.com/github/ivmartel/dwv)
+ * Github ([status](https://status.github.com/))
+ * [Travis](https://travis-ci.org) ([status](http://status.travis-ci.com/)): continuous integration, [dwv page](https://travis-ci.org/ivmartel/dwv)
+ * [Code Climate](https://codeclimate.com) ([status](http://status.codeclimate.com/)): code review + test coverage + lint, [dwv page](https://codeclimate.com/github/ivmartel/dwv)
 
 Future?
  * [Coveralls](https://coveralls.io/): test coverage (free for open source)
