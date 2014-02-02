@@ -20,7 +20,10 @@ These standards are enforced using Continuous Integration with [travis-ci](https
 Others
  * Icons: firefox-os [styleguide](http://www.mozilla.org/en-US/styleguide/products/firefox-os/icons/)
 
-## Other services
+## Services
+ * [Travis](https://travis-ci.org)((status)[http://status.travis-ci.com/]): continuous integration, [dwv page](https://travis-ci.org/ivmartel/dwv)
+ * [Code Climate](https://codeclimate.com)([status](http://status.codeclimate.com/)): code review + test coverage + lint, [dwv page](https://codeclimate.com/github/ivmartel/dwv)
+
+Future?
  * [Coveralls](https://coveralls.io/): test coverage (free for open source)
  * [Gemnasium](https://gemnasium.com/): dependency up to date checker
- * [Code Climate](https://codeclimate.com): code review + test coverage + lint ([javascript](http://blog.codeclimate.com/blog/2013/10/24/code-climate-for-javascript/) support, free for open source)
