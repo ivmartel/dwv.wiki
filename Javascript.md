@@ -18,6 +18,6 @@ Examples apps: [Sketchpad](http://mugtug.com/sketchpad/), [Zwibbler](http://stev
 ## Mobile
  * Touch events: [html5rocks](http://www.html5rocks.com/en/mobile/touch/)
  * Viewport: https://developer.mozilla.org/en-US/docs/Mobile/Viewport_meta_tag
- * Example apps: [Aviary](http://www.aviary.com), [Photoshop Express](http://www.photoshop.com/products/mobile/express)
+ * Example apps: [Aviary](http://www.aviary.com), [Pixlr](http://pixlr.com/), [Photoshop Express](http://www.photoshop.com/products/mobile/express)
  * iphone simulator: http://iphone4simulator.com/, also see [iOS Human Interface Guidelines](https://developer.apple.com/library/safari/#documentation/UserExperience/Conceptual/MobileHIG/Introduction/Introduction.html)
  * android simulator: using the Android SDK from http://developer.android.com (see also steps from [buildcontext android-browser-emulator](http://buildcontext.com/blog/2011/android-browser-emulator-windows-7-nexus-s-xoom-tablet)
