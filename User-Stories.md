@@ -33,19 +33,19 @@ Definitions:
  * `double left click` or `double touch` centre's the window/level on the clicked intensity,
  * `left click` or `touch` shows the position and intensity.
 
-**3.10 Windw/Level presets**: specific window/level data pre-sets must be made available. They are modality specific. For examples see: [radiantviewer](http://www.radiantviewer.com/dicom-viewer-manual/change_brightness_contrast.htm) or this [thread](http://forum.dicom-cd.de/viewtopic.php?p=9998&sid=28bfed23e680aae327c66d5ab7d28396).
+**3.10 Window/Level presets**: specific window/level data pre-sets must be made available. They are modality specific. For examples see: [radiantviewer](http://www.radiantviewer.com/dicom-viewer-manual/change_brightness_contrast.htm) or this [thread](http://forum.dicom-cd.de/viewtopic.php?p=9998&sid=28bfed23e680aae327c66d5ab7d28396).
 
-**3.20 Zoom/Pan**: the user can zoom/pan the displayed data. The zoom value must be displayed to the user. The user must be able to reset the zoom/pan value to their original values. The default interaction are:
+**3.40 Zoom/Pan**: the user can zoom/pan the displayed data. The zoom value must be displayed to the user. The user must be able to reset the zoom/pan value to their original values. The default interaction are:
  * `left click drag` or `touch drag` for panning,
  * `mouse scroll` or `pinch` for zooming.
 
-**3.30 Undo/Redo**: the user can undo/redo all effects of tools using `CRTL-Z` and `CRTL-Y` or special buttons on touch enabled devices.
+**3.60 Undo/Redo**: the user can undo/redo all effects of tools using `CRTL-Z` and `CRTL-Y` or special buttons on touch enabled devices.
 
-**3.40 Drawing**: the user can draw shapes on the displayed data. Possible shapes are: rectangle, circle, free hand region of interest and line. The user must be able to change the colour of the drawing.
+**3.80 Drawing**: the user can draw shapes on the displayed data. Possible shapes are: rectangle, circle, free hand region of interest and line. The user must be able to change the colour of the drawing.
 
-**3.40 Livewire**: the user can draw a region of interest while guided with a [livewire segmentation technique](http://en.wikipedia.org/wiki/Livewire_Segmentation_Technique).
+**3.100 Livewire**: the user can draw a region of interest while guided with a [livewire segmentation technique](http://en.wikipedia.org/wiki/Livewire_Segmentation_Technique).
 
-**3.50 Image filtering**: the user can filter the input image using thresholding, contrast enhancement and contour extraction filters.
+**3.120 Image filtering**: the user can filter the input image using thresholding, contrast enhancement and contour extraction filters.
 
 # 4. Under the hood
 **4.00 Web Application**: the application is a web application, a browser without any extensions must be sufficient to run the application. Supported browsers are listed in the [Platform-support](https://github.com/ivmartel/dwv/wiki/Platform-support) wiki page.
