@@ -3,22 +3,22 @@ This page details which parts of DICOM the DWV supports and also plans to suppor
 ## Transfer syntax
 See a quick [list](http://docs.intersystems.com/ens20102/csp/docbook/DocBook.UI.Page.cls?KEY=EDICOM_transfer_syntax) or the [definition](http://www.dabsoft.ch/dicom/5/10/).
 
- * `1.2.840.10008.1.2`: Implicit VR - Little Endian -> <font color="green">v0.2</font>
- * `1.2.840.10008.1.2.1`: Explicit VR - Little Endian -> <font color="green">v0.2</font>
- * `1.2.840.10008.1.2.1.99`: Deflated Explicit VR - Little Endian -> <font color="red">NO</font>
- * `1.2.840.10008.1.2.2`: Explicit VR - Big Endian -> <font color="green">v0.2</font>
- * `1.2.840.10008.1.2.4.100`: MPEG2 Image Compression -> <font color="red">NO</font>
- * `1.2.840.10008.1.2.4.5\*, 6\*, 7\* and 8\*`: JPEG -> <font color="red">NO</font>. 
+ * `1.2.840.10008.1.2`: Implicit VR - Little Endian -> :white_check_mark: since v0.2
+ * `1.2.840.10008.1.2.1`: Explicit VR - Little Endian -> :white_check_mark: since v0.2
+ * `1.2.840.10008.1.2.1.99`: Deflated Explicit VR - Little Endian -> :x:
+ * `1.2.840.10008.1.2.2`: Explicit VR - Big Endian -> :white_check_mark: since v0.2
+ * `1.2.840.10008.1.2.4.100`: MPEG2 Image Compression -> :x:
+ * `1.2.840.10008.1.2.4.5\*, 6\*, 7\* and 8\*`: JPEG -> :x: 
   * Tried using [jpg.js](https://github.com/notmasteryet/jpgjs) but it does not recognise JFIF marker FFC1 and FFC3 (see [jpeg](http://www.impulseadventure.com/photo/jpeg-decoder.html) details) which are used in jpeg Lossless data as in (compsamples_jpeg*) from the [nema](ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG04/). See issue [#61](https://github.com/ivmartel/dwv/issues/61).
- * `1.2.840.10008.1.2.4.9*`: JPEG 2000 -> <font color="green">v0.5</font> using 'openjpeg.js' from [j2k.js](https://github.com/kripken/j2k.js), see issue [#62](https://github.com/ivmartel/dwv/issues/62).
- * `1.2.840.10008.1.2.5`: RLE -> <font color="red">NO</font>
+ * `1.2.840.10008.1.2.4.9*`: JPEG 2000 -> :white_check_mark: since v0.5 using 'openjpeg.js' from [j2k.js](https://github.com/kripken/j2k.js), see issue [#62](https://github.com/ivmartel/dwv/issues/62).
+ * `1.2.840.10008.1.2.5`: RLE -> :x:
 
 ## Photometric Interpretation
 See a quick [list](http://www.medicalconnections.co.uk/kb/Photometric_Interpretations) or the [definition](http://www.dabsoft.ch/dicom/3/C.7.6.3.1.2/). The [planar configuration](https://www.dabsoft.ch/dicom/3/C.7.6.3.1.3/) is used to define the memory layout of colour images.
- * `MONOCHROME1` -> <font color="green">v0.2</font>
- * `MONOCHROME2` -> <font color="green">v0.3</font>
- * `RGB` -> <font color="green">v0.3</font> (both planar configuration)
- * `YBR` -> <font color="red">NO</font>
+ * `MONOCHROME1` -> :white_check_mark: since v0.2
+ * `MONOCHROME2` -> :white_check_mark: since v0.3
+ * `RGB` -> :white_check_mark: since v0.3 (both planar configuration)
+ * `YBR` -> :x:
 
 ## Data elements
 All Value Representations (VR) should be supported. See a [quick list](http://www.dicomtags.com/vrs), the [definition](http://www.dabsoft.ch/dicom/5/6.2/) or an [example](http://www.leadtools.com/help/leadtools/v18/dicom/api/ltcommon/introdes.htm).
@@ -30,10 +30,10 @@ Arguments follow regular URI standard.
  * `requestType`: WADO. **Required**
  * `contentType`: **Required**
   * application/dicom (see transfer syntax above for support)
-  * image/jpeg <font color="green">v0.3</font>
-  * image/gif <font color="green">v0.3</font>
-  * image/png <font color="green">v0.3</font>
-  * image/jp2 <font color="red">NO</font>
+  * image/jpeg :white_check_mark: since v0.3
+  * image/gif :white_check_mark: since v0.3
+  * image/png :white_check_mark: since v0.3
+  * image/jp2 :x:
  * `studyUID`, `seriesUID`, `objectUID`. **Required**
  * `anonymise`: true or false.
  * If the type is image, then `rows`, `columns`, `windowWidth`, `windowCenter` and more can be specified.
@@ -44,8 +44,8 @@ Example: wado demo data from Switzerland (JPEG2000): [dicom.vital-it.ch](http://
 The Part PS 3.3 of the DICOM Standard specifies the set of Information Object Definitions (IODs) which provide an abstract definition of real-world objects applicable to communication of digital medical information. The Attributes of an IOD describe the properties of a Real-World Object Instance. Related Attributes are grouped into [Modules](http://www.dabsoft.ch/dicom/3/C/) which represent a higher level of semantics documented in the Module Specifications found in Annex C of the DICOM Standard. Source: [leadtools](http://www.leadtools.com/sdk/medical/dicom-spec.htm).
 
 This list are the modules of interest:
- * [Radiotherapy module](http://www.dabsoft.ch/dicom/3/C.8.8/) ([sup11](ftp://medical.nema.org/medical/dicom/final/sup11_ft.pdf‎)) -> <font color="red">NO</font>
- * [Waveform module](http://www.dabsoft.ch/dicom/3/C.10.8/) ([sup30](http://medical.nema.org/Dicom/supps/sup30_lb.pdf)) -> <font color="red">NO</font>
+ * [Radiotherapy module](http://www.dabsoft.ch/dicom/3/C.8.8/) ([sup11](ftp://medical.nema.org/medical/dicom/final/sup11_ft.pdf‎)) -> :x:
+ * [Waveform module](http://www.dabsoft.ch/dicom/3/C.10.8/) ([sup30](http://medical.nema.org/Dicom/supps/sup30_lb.pdf)) -> :x:
 
 ## Test data
 
