@@ -72,7 +72,7 @@ Github uses the Open-ssh2 format. These keys can be generated using the `ssh-key
 If you are using [[Tortoise-git|http://code.google.com/p/tortoisegit/]], you need to convert your Open-ssh2 key to the putty key format. You can do this using the `PuttyGen` software by opening your Open-ssh2 key and then saving it. Load the putty key in the `Pageant` application and you are ready to pull code!
 
 ## Release tasks
- * Update the version number: [application.js](https://github.com/ivmartel/dwv/blob/master/src/application.js), [package.json](https://github.com/ivmartel/dwv/blob/master/package.json), [manifest.json](https://github.com/ivmartel/dwv/blob/master/manifest.json), [manifest.webapp](https://github.com/ivmartel/dwv/blob/master/manifest.webapp), [cache.manifest](https://github.com/ivmartel/dwv/blob/master/cache.manifest), [cache.m.manifest](https://github.com/ivmartel/dwv/blob/master/cache.m.manifest)
+ 1. Update the version number: [application.js](https://github.com/ivmartel/dwv/blob/master/src/application.js), [package.json](https://github.com/ivmartel/dwv/blob/master/package.json), [manifest.json](https://github.com/ivmartel/dwv/blob/master/manifest.json), [manifest.webapp](https://github.com/ivmartel/dwv/blob/master/manifest.webapp), [cache.manifest](https://github.com/ivmartel/dwv/blob/master/cache.manifest), [cache.m.manifest](https://github.com/ivmartel/dwv/blob/master/cache.m.manifest)
  * Check that help information is in sync
  * Check the [build status](https://travis-ci.org/ivmartel/dwv)
  * Check [User stories](https://github.com/ivmartel/dwv/wiki/User-stories) visually on one test data (babymri for example)
