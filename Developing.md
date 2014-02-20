@@ -73,6 +73,7 @@ If you are using [[Tortoise-git|http://code.google.com/p/tortoisegit/]], you nee
 
 ## Release tasks
  * Update the version number: [application.js](https://github.com/ivmartel/dwv/blob/master/src/application.js), [package.json](https://github.com/ivmartel/dwv/blob/master/package.json), [manifest.json](https://github.com/ivmartel/dwv/blob/master/manifest.json), [manifest.webapp](https://github.com/ivmartel/dwv/blob/master/manifest.webapp), [cache.manifest](https://github.com/ivmartel/dwv/blob/master/cache.manifest), [cache.m.manifest](https://github.com/ivmartel/dwv/blob/master/cache.m.manifest)
+ * Check that help information is in sync
  * Check the [build status](https://travis-ci.org/ivmartel/dwv)
  * Check [User stories](https://github.com/ivmartel/dwv/wiki/User-stories) visually on one test data (babymri for example)
  * Check [DICOM support](https://github.com/ivmartel/dwv/wiki/DICOM-support) by loading the test [data](https://github.com/ivmartel/dwv/tree/master/data)
