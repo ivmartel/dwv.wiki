@@ -72,17 +72,18 @@ Github uses the Open-ssh2 format. These keys can be generated using the `ssh-key
 If you are using [[Tortoise-git|http://code.google.com/p/tortoisegit/]], you need to convert your Open-ssh2 key to the putty key format. You can do this using the `PuttyGen` software by opening your Open-ssh2 key and then saving it. Load the putty key in the `Pageant` application and you are ready to pull code!
 
 ## Release tasks
+ 1. Fix all current [issues](https://github.com/ivmartel/dwv/issues)
  1. Update the version number: [application.js](https://github.com/ivmartel/dwv/blob/master/src/application.js), [package.json](https://github.com/ivmartel/dwv/blob/master/package.json), [manifest.json](https://github.com/ivmartel/dwv/blob/master/manifest.json), [manifest.webapp](https://github.com/ivmartel/dwv/blob/master/manifest.webapp), [cache.manifest](https://github.com/ivmartel/dwv/blob/master/cache.manifest), [cache.m.manifest](https://github.com/ivmartel/dwv/blob/master/cache.m.manifest)
- * Check that help information is in sync
- * Check the [build status](https://travis-ci.org/ivmartel/dwv)
- * Check [User stories](https://github.com/ivmartel/dwv/wiki/User-stories) visually on one test data (babymri for example)
- * Check [DICOM support](https://github.com/ivmartel/dwv/wiki/DICOM-support) by loading the test [data](https://github.com/ivmartel/dwv/tree/master/data)
- * Check [PACS support](https://github.com/ivmartel/dwv/wiki/PACS-support) by launching dwv in PACS software
- * Check [Platform support](https://github.com/ivmartel/dwv/wiki/Platform-support) by launching dwv on different machine/browsers...
- * ...
- * Create release from [github releases](https://github.com/ivmartel/dwv/releases) (also creates a tag)
- * Update demo website: [gh-pages](https://github.com/ivmartel/dwv/tree/gh-pages) branch
+ 1. Check that help information is in sync
+ 1. Check the [build status](https://travis-ci.org/ivmartel/dwv)
+ 1. Check [User stories](https://github.com/ivmartel/dwv/wiki/User-stories) visually on one test data (babymri for example)
+ 1. Check [DICOM support](https://github.com/ivmartel/dwv/wiki/DICOM-support) by loading the test [data](https://github.com/ivmartel/dwv/tree/master/data)
+ 1. Check [PACS support](https://github.com/ivmartel/dwv/wiki/PACS-support) by launching dwv in PACS software
+ 1. Check [Platform support](https://github.com/ivmartel/dwv/wiki/Platform-support) by launching dwv on different machine/browsers...
+ 1. ...
+ 1. Create release from [github releases](https://github.com/ivmartel/dwv/releases) (also creates a tag)
+ 1. Update demo website: [gh-pages](https://github.com/ivmartel/dwv/tree/gh-pages) branch
   * enable web cache in html
   * modify manifest.webapp paths
- * Create [[Snapshots]]
- * Add a post to the [[Blog]]
+ 1. Create [[Snapshots]]
+ 1. Add a post to the [[Blog]]
