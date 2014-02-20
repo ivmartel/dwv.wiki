@@ -31,7 +31,7 @@ For Meshes or more:
 ## Commercial
 
 ### HTML5
- * [pacs2u](http://www.pacs2u.com/) from [Infomedica](http://www.infomedica.hr/html5/) (Croatia) (last post 10/2012).
+ * [pacs2u](http://www.pacs2u.com/) from [Infomedica](http://www.infomedica.hr/) (Croatia) (last post 10/2012). See also [ioverglobe](http://www.ioverglobe.com/).
  * [viewer](http://www.youtube.com/watch?v=keAaRxQ782M) from [Medikka](http://www.medikka.com/) (Spain, related to kyle?).
  * [transdicom](http://www.trans-consult.org/products/transdicom-html5-webviewer/) from [trans-consult](http://www.trans-consult.org) (Romania).
  * KMIIS from [Kanteron](http://www.kanteron.com) (Valencia). See linkedin [entry](http://www.linkedin.com/company/kanteron-systems/kmiis-kanteron-medical-imaging-integrated-server-1856632/product) for HTML5 claim, medfloss [entry](http://www.medfloss.org/node/105) for open source details.
