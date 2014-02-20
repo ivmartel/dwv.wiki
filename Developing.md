@@ -83,3 +83,5 @@ If you are using [[Tortoise-git|http://code.google.com/p/tortoisegit/]], you nee
  * Update demo website: [gh-pages](https://github.com/ivmartel/dwv/tree/gh-pages) branch
   * enable web cache in html
   * modify manifest.webapp paths
+ * Create [[Snapshots]]
+ * Add a post to the [[Blog]]
