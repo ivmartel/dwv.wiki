@@ -54,7 +54,7 @@ For Meshes or more:
  * Stellar from [Novealis](http://www.novealis.com) (Lyon, France) (last update 2011). Tech: 100% web (**?**)
  * [OsiriX HD](https://itunes.apple.com/us/app/osirix-hd/id419227089) by [Pixmeo](http://pixmeo.pixmeo.com/) (Swiss). [Aycan](http://www.aycan.com) (Germany) sells a modified OsiriX PRO. Tech: **Objective C**
  * [ResolutionMD](http://www.calgaryscientific.com/resolutionmd/) from [Calgary Scientific](http://www.calgaryscientific.com/) (Calgary, [twitter](https://twitter.com/calsci)). Tech: **?**
- * [MIM Mobile](http://www.mimsoftware.com/markets/mobile-cloud/) from [MIM](http://www.mimsoftware.com) (Cleveland). Video: [youtube](http://www.youtube.com/watch?v=3OtMyEfyjmU). Tech: **JAVA**
+ * [MIM Mobile](http://www.mimsoftware.com/markets/mobile-cloud/) from [MIM](http://www.mimsoftware.com) (Cleveland). Video: [demo1](http://www.youtube.com/watch?v=3OtMyEfyjmU) and [demo2](www.youtube.com/watch?v=SubZAb20oEs). Tech: **JAVA**
  * [iConnect](http://www.merge.com/Solutions/Interoperability/iConnect-Access.aspx) from [Merge](http://www.merge.com) (Chicago, US). Tech: **?**
  * Airstrip Imaging ? from [Airstrip](http://airstriptech.com) (San Antonio, US). Tech: **?**
  * [iClarity](http://icrcompany.com/PACS/iclarity.html) from [ICR](http://icrcompany.com/) (St. Torrance, California, US). Tech: **?**
