@@ -10,7 +10,7 @@ Other ideas:
 * Other gestures? w3c [demos](http://www.w3.org/community/ar/demos-and-projects/) (see [therapixel](http://www.therapixel.com/) or [tedcas](http://www.tedcas.com/))
 * register as app? 
  * [Mozilla Apps](http://www.mozilla.org/en-US/apps/) (see [quick start](https://marketplace.firefox.com/developers/docs/quick_start)), [Mozilla Demo](https://developer.mozilla.org/en-US/demos/),
- * [Google Play](https://play.google.com/store) (see [publish](https://developers.google.com/chrome/web-store/docs/publish))
+ * [Google Play](https://play.google.com/store) (see [publish](https://developers.google.com/chrome/web-store/docs/publish) and chrome [web apps on mobile](https://github.com/MobileChromeApps/mobile-chrome-apps/blob/master/README.md)
  * [Windows Apps](http://www.windowsphone.com/en-us/store/featured-apps)
 
 (app info on [AppCircus](http://appcircus.com) or [AppsFuel](http://blog.appsfuel.com/))
