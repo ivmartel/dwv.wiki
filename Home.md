@@ -1,5 +1,5 @@
-<a href="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.6.0.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.6.0-small.png" height="43%" width="43%"/></a>
-<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.6.0-sony_xperia-android412.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.6.0-sony_xperia-android412.png" height="18%"  width="18%"/></a>
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.6.0.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.6.0-small.png"/></a>
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.6.0-sony_xperia-android412.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.6.0-sony_xperia-android412-small.png"/></a>
 
 _Snapshot of dwv v0.6.0: 'static' in Firefox 27 under Microsoft Windows 7 and in Chrome 31 on Android 4.1.2._
 
