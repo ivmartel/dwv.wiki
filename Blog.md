@@ -1,3 +1,11 @@
+##v0.6.0
+This version brings more flexible and configurable viewers. See for example the new simple viewer on the demo page. All feedback are welcome!
+ * View the issues of milestone [0.6.0](https://github.com/ivmartel/dwv/issues?milestone=10&page=1&state=closed)
+ * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.6.0) page. 
+ * Read the [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
+
+*Posted on February 24, 2014*
+
 ##v0.5.1
 First patch of the v0.5, this release uses the final jquery mobile version 1.4 and fixes hanging progress for the mobile version.
  * View the issues of milestone [0.5.1](https://github.com/ivmartel/dwv/issues?milestone=9&page=1&state=closed)
