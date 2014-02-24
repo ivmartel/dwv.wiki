@@ -48,7 +48,7 @@ You can view html in Eclipse by double clicking on the `index.html` file or righ
  * Chrome: {Settings Icon} > Tools > Developer tools (or `Ctrl + Shift + i`)
  * Firefox: {Firefox} > Web Developer > Inspector (or `Ctrl + Shift + i`, k for the Web Console)
 
-Chrome allows to simulate touch events: in the settings of the `Developer tools` (the gear icon, bottom right), Overrides, tick `Enable` and tick `Emulate touch events`. Beware that this changes the way Chrome fires events, for example it stops sending `mousemove` events...
+Chrome allows to simulate touch events: in the `Developer tools` window, from the `Console` tab, press `Esc` to pop up more settings and tick `Emulate touch screen` from its `Emulation` tab. Beware that this changes the way Chrome fires events, for example it stops sending `mousemove` events...
 
 For the application behaviour, you have:
  * Firefox OS [Simulator](https://addons.mozilla.org/en-US/firefox/addon/firefox-os-simulator/) (see [howto](https://marketplace.firefox.com/developers/docs/firefox_os_simulator)): see [quick start](https://marketplace.firefox.com/developers/docs/quick_start)
