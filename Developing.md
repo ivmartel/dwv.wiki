@@ -83,7 +83,8 @@ If you are using [[Tortoise-git|http://code.google.com/p/tortoisegit/]], you nee
  1. ...
  1. Create release from [github releases](https://github.com/ivmartel/dwv/releases) (also creates a tag)
  1. Update demo website: [gh-pages](https://github.com/ivmartel/dwv/tree/gh-pages) branch
-  * enable web cache in html
-  * modify manifest.webapp paths
+  * enable and check html web cache
+  * check Firefox application 
+  * check Chrome application
  1. Create [[Snapshots]]
  1. Add a post to the [[Blog]]
