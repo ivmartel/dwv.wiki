@@ -6,11 +6,11 @@ By static I mean desktops and laptops. The interaction is done with a mouse. Eve
 DWV v0.6 should support the same browsers as jquery 2.x ([list](http://jquery.com/browser-support/)) and jquery-ui 1.10.x ([list](http://jqueryui.com/browser-support/)).
 
 Just in case, I tried: 
-![Firefox](http://upload.wikimedia.org/wikipedia/en/thumb/e/e3/Firefox-logo.svg/20px-Firefox-logo.svg.png) Firefox [26.0](https://www.mozilla.org/en-US/firefox/26.0/releasenotes/), 
-![Chrome](http://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Google_Chrome_icon_%282011%29.svg/20px-Google_Chrome_icon_%282011%29.svg.png) Google Chrome [31](http://googlechromereleases.blogspot.com.es/2013/12/stable-channel-update-for-chrome-os_18.html), 
+![Firefox](http://upload.wikimedia.org/wikipedia/en/thumb/e/e3/Firefox-logo.svg/20px-Firefox-logo.svg.png) Firefox [27.0](https://www.mozilla.org/en-US/firefox/27.0.1/releasenotes/), 
+![Chrome](http://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Google_Chrome_icon_%282011%29.svg/20px-Google_Chrome_icon_%282011%29.svg.png) Google Chrome [33](http://googlechromereleases.blogspot.com.es/2014/02/stable-channel-update-for-chrome-os_24.html), 
 ![IE](http://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Internet_Explorer_10_logo.svg/20px-Internet_Explorer_10_logo.svg.png) Microsoft Internet Explorer [11](http://blogs.msdn.com/b/ie/archive/2013/11/07/ie11-for-windows-7-globally-available-for-consumers-and-businesses.aspx), 
 ![Safari](http://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Safari_rounded.svg/20px-Safari_rounded.svg.png) Safari [5.1.7](http://www.apple.com/pr/library/2010/06/07Apple-Releases-Safari-5.html) (no local files load) and 
-![Opera](http://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Opera_browser_logo_2013_vector.svg/20px-Opera_browser_logo_2013_vector.svg.png) Opera [12.16](http://www.opera.com/docs/changelogs/unified).
+![Opera](http://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Opera_browser_logo_2013_vector.svg/20px-Opera_browser_logo_2013_vector.svg.png) Opera [19](http://blogs.opera.com/desktop/2014/01/opera-19-going-stable/).
 All this mainly under Microsoft Windows 7 and Fedora 20 (firefox and chrome). As a general note, it seems the fastest browser for DWV is Google Chrome. Be careful with large mouse moves, then can trigger special select behaviour of the browser.
 
 Notes:
