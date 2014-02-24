@@ -3,7 +3,7 @@ This page lists the platforms that were tested. If yours is not in the list, you
 ## Static
 By static I mean desktops and laptops. The interaction is done with a mouse. Everything should run smoothly on modern machines. The limitations will be caused by the browsers. 
 
-DWV v0.5 should support the same browsers as jquery 2.x ([list](http://jquery.com/browser-support/)) and jquery-ui 1.10.x ([list](http://jqueryui.com/browser-support/)).
+DWV v0.6 should support the same browsers as jquery 2.x ([list](http://jquery.com/browser-support/)) and jquery-ui 1.10.x ([list](http://jqueryui.com/browser-support/)).
 
 Just in case, I tried: 
 ![Firefox](http://upload.wikimedia.org/wikipedia/en/thumb/e/e3/Firefox-logo.svg/20px-Firefox-logo.svg.png) Firefox [26.0](https://www.mozilla.org/en-US/firefox/26.0/releasenotes/), 
@@ -21,7 +21,7 @@ Notes:
 ## Mobile
 By mobile I mean phones and tablets. The interaction is done with one or more fingers. Best user experience with a minimum of a dual core at 1GHz with 1000MB of RAM.
 
-DWV v0.5 should support the same browsers as jquery-mobile 1.4 ([list](http://jquerymobile.com/gbs/1.4/)).
+DWV v0.6 should support the same browsers as jquery-mobile 1.4 ([list](http://jquerymobile.com/gbs/1.4/)).
 
 I mainly tested with Google Chrome and Firefox for Android and iOS Safari. DWV seems to have troubles with the Android Browser and IE mobile. Again, Chrome for Android seems the best choice. 
 
