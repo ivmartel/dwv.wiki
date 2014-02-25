@@ -8,6 +8,8 @@
  * Canvas: [mozilla](https://developer.mozilla.org/En/HTML:Canvas), [opera](http://dev.opera.com/articles/view/html5-canvas-painting/)
  * WebGL: [mozilla](https://developer.mozilla.org/en-US/docs/WebGL)
  * License: [Javascript Trap](http://www.gnu.org/philosophy/javascript-trap.html)
+ * Web workers: [basics](http://www.html5rocks.com/en/tutorials/workers/basics/) on html5rocks
+ * HTML5: [diveintohtml5](http://diveintohtml5.info/index.html)
 
 ## Graphic libraries
  * Generic: [processing.js](http://ejohn.org/blog/processingjs/), [raphael](http://raphaeljs.com/)
