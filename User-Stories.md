@@ -28,17 +28,17 @@ Definitions:
 
 # 3. Tools
 **3.00 Window/Level**: the user can change the window/level of the displayed data.  The window/level values must be displayed to the user. The default interaction are:
- * `left click drag up/down` or `touch drag up/down` changes the window,
- * `left click drag left/right` or `touch drag up/down` changes the level,
+ * `left click drag up/down` or `one touch drag up/down` changes the window,
+ * `left click drag left/right` or `one touch drag up/down` changes the level,
  * `double left click` or `double touch` centre's the window/level on the clicked intensity,
  * `left click` or `touch` shows the position and intensity.
 
 **3.10 Window/Level presets**: specific window/level data pre-sets must be made available. They are modality specific. For examples see: [radiantviewer](http://www.radiantviewer.com/dicom-viewer-manual/change_brightness_contrast.htm) or this [thread](http://forum.dicom-cd.de/viewtopic.php?p=9998&sid=28bfed23e680aae327c66d5ab7d28396).
 
-**3.20 Slice scroll**: the user can scroll the different slices of a multi-slice data using `left click drag` or `touch drag`. 
+**3.20 Slice scroll**: the user can scroll the different slices of a multi-slice data using `left click drag` or `one touch drag`. 
 
 **3.30 Zoom/Pan**: the user can zoom/pan the displayed data. The zoom value must be displayed to the user. The user must be able to reset the zoom/pan value to their original values. The default interaction are:
- * `left click drag` or `touch drag` for panning,
+ * `left click drag` or `one touch drag` for panning,
  * `mouse scroll` or `pinch` for zooming.
 
 **3.40 Drawing**: the user can draw shapes on the displayed data. Possible shapes are: rectangle, circle, free hand region of interest and line. The user must be able to change the colour of the drawing.
