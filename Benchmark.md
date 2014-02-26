@@ -41,6 +41,7 @@ For Meshes or more:
  * [PacsOnWeb](http://www.dobcomed.com/pacsonweb/en/home.php) from [Dobcomed](http://www.dobcomed.com/) (Belgium).
  * [NilRead](http://www.clarontech.com/nil-read.php) from [Claron](http://www.clarontech.com) (Canada)
  * [Image32](https://www.image32.com) (California)
+ * [Cleome](http://clearcanvas.ca/AboutUs/PressReleases/tabid/545/Default.aspx) from [ClearCanvas](http://clearcanvas.ca) (Canada)
 
 For Meshes or more:
  * [Visiblepatient](http://visiblepatient.eu/) from [IRCAD](http://www.ircad.fr/), Strasbourg, France
