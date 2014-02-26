@@ -24,7 +24,7 @@ _Snapshot of dwv 'static' (v0.5.0) in Chrome 31 under Microsoft Windows7._
 
 <a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.4.0-sony_xperia-android412.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.4.0-sony_xperia-android412.png" height="25%"  width="25%"/></a>
 
-_Snapshot of dwv 'mobile' (v0.4.0) in Firefox on a Sony Xperia with Android 4.1.2._
+_Snapshot of dwv 'mobile' (v0.4.0) in Firefox on a Sony [Xperia J](http://en.wikipedia.org/wiki/Sony_Xperia_J) with Android 4.1.2._
 
 <a href="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.4.0.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.4.0.png" height="50%" width="50%"/></a>
 
