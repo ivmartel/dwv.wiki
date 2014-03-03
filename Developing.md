@@ -36,7 +36,9 @@ If you go to the Javascript view, you should now see the dwv project.
 To avoid getting errors from the external projects:
 
  * In the project properties, under `JavaScript > Include Path` tab `Source`, add `ext/` as an excluded path
- * Add `/ext/` to the excluded paths of the `jslint4java` preferences
+ * For JSHint:
+  * allow it for all `.js` files in all folders (resolves to `//*.js`)
+  * exclude all `.js` files in the `ext` folder (resolves to `ext//*.js`)
 
 ### Branching
 In eclipse, switch to the git view. Right click on `Branches > Local`, choose `Switch To > New Branch` and create a new local branch selecting `Merge` as a `Pull Strategy`. You can then push the branch to the main repository. You are now set to develop on your new branch. When ready, the simplest is to merge from the github website via a pull request. 
