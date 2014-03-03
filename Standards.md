@@ -12,10 +12,11 @@ These are the standards that should be used when coding for this project.
  * Branch: try to follow some kind of [branching model](http://nvie.com/posts/a-successful-git-branching-model/) 
 
 These standards are enforced using Continuous Integration with [travis-ci](https://travis-ci.org): builds using [node](http://nodejs.org/) (see `.travis.yml`) and [npm](https://npmjs.org/) (Node Packaged Modules). Travis executes `npm install` that reads the `package.json` file and then runs `npm test`. This test target is configured to run a task runner called [Grunt](http://gruntjs.com/) which is configured with the `Gruntfile.js` file. The result will be pushed to the gh-pages branch using the script described [here](http://sleepycoders.blogspot.se/2013/03/sharing-travis-ci-generated-files.html) (note, to encrypt the github token you need to install travis. For windows, see [rubyinstaller](http://rubyinstaller.org/downloads/), download the ruby installer and the dev kit (install it with `ruby dk.rb init` and `ruby dk.rb install`). In turn, Grunt will run:
-  * [grunt-contrib-qunit](https://github.com/gruntjs/grunt-contrib-qunit) that allows to run qunit tests using a headless [PhantomJS](http://phantomjs.org/) instance ([webkit](http://www.webkit.org/) without a gui, the [gecko](https://developer.mozilla.org/en-US/docs/Mozilla/Gecko) one, [slimerjs](http://slimerjs.org/), is not integrated to date).
-  * [grunt-contrib-jshint](https://github.com/gruntjs/grunt-contrib-jshint) that lints the code
-  * [grunt-contrib-concat](https://github.com/gruntjs/grunt-contrib-concat) that concatenates a list of files together
-  * [grunt-contrib-uglify](https://github.com/gruntjs/grunt-contrib-uglify) that minifies the code
+  * [grunt-contrib-qunit](https://www.npmjs.org/package/grunt-contrib-qunit) that allows to run qunit tests using a headless [PhantomJS](http://phantomjs.org/) instance ([webkit](http://www.webkit.org/) without a gui, the [gecko](https://developer.mozilla.org/en-US/docs/Mozilla/Gecko) one, [slimerjs](http://slimerjs.org/), is not integrated to date).
+  * [grunt-contrib-jshint](https://www.npmjs.org/package/grunt-contrib-jshint) that lints the code
+  * [grunt-contrib-concat](https://www.npmjs.org/package/grunt-contrib-concat) that concatenates a list of files together
+  * [grunt-contrib-uglify](https://www.npmjs.org/package/grunt-contrib-uglify) that minifies the code
+  * [grunt-contrib-yuidoc](https://www.npmjs.org/package/grunt-contrib-yuidoc) that creates documentation
 
 Others
  * Icons: firefox-os [styleguide](http://www.mozilla.org/en-US/styleguide/products/firefox-os/icons/)
