@@ -44,6 +44,7 @@ For Meshes or more:
  * [Image32](https://www.image32.com) (California)
  * [Cleome](http://clearcanvas.ca/AboutUs/PressReleases/tabid/545/Default.aspx) from [ClearCanvas](http://clearcanvas.ca) (Canada)
  * [ORS Visual Web](http://www.theobjects.com/en/products/web/index.php) from [ORS](http://www.theobjects.com) (Canada)
+ * [Vue Motion](http://www.carestream.com/vue-motion.html) by [carestream](http://www.carestream.com) (USA). See the imedicalapps [test](http://www.imedicalapps.com/2011/12/review-vue-motion-medical-image-viewer/)
 
 For Meshes or more:
  * [Visiblepatient](http://visiblepatient.eu/) from [IRCAD](http://www.ircad.fr/), Strasbourg, France
