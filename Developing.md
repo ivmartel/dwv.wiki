@@ -56,11 +56,7 @@ For the application behaviour, you have:
  * Firefox OS [Simulator](https://addons.mozilla.org/en-US/firefox/addon/firefox-os-simulator/) (see [howto](https://marketplace.firefox.com/developers/docs/firefox_os_simulator)): see [quick start](https://marketplace.firefox.com/developers/docs/quick_start)
  * Chrome application: see [building your first app](http://developer.chrome.com/apps/first_app.html)
 
-[Same origin policy](http://en.wikipedia.org/wiki/Same-origin_policy) forbids pages on different domains to access each other. Browsers do have a switch to allow this (for development).
- * Google chrome: launch with `--disable-web-security` argument (see the [list](http://peter.sh/experiments/chromium-command-line-switches)).
- * Firefox: in about:config set `security.fileuri.strict_origin_policy` to false (see [fileuri.strict_origin_policy](http://kb.mozillazine.org/Security.fileuri.strict_origin_policy)).
-
-Server can allowed to be accessed from externals by enabling [cross-origin resource sharing](http://en.wikipedia.org/wiki/Cross-origin_resource_sharing).
+To overcome same origin policy for development, see [requesterror](https://github.com/ivmartel/dwv/wiki/Error-Messages#wiki-requesterror). Server can allowed to be accessed from externals by enabling [cross-origin resource sharing](http://en.wikipedia.org/wiki/Cross-origin_resource_sharing).
 
 Regarding application cache:
  * [manifesto](http://manifesto.ericdelabar.com/) to check that all resources of the cache are present
