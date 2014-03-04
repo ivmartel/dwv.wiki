@@ -42,6 +42,7 @@ For Meshes or more:
  * [NilRead](http://www.clarontech.com/nil-read.php) from [Claron](http://www.clarontech.com) (Canada)
  * [Image32](https://www.image32.com) (California)
  * [Cleome](http://clearcanvas.ca/AboutUs/PressReleases/tabid/545/Default.aspx) from [ClearCanvas](http://clearcanvas.ca) (Canada)
+ * [ORS Visual Web](http://www.theobjects.com/en/products/web/index.php) from [ORS](http://www.theobjects.com) (Canada)
 
 For Meshes or more:
  * [Visiblepatient](http://visiblepatient.eu/) from [IRCAD](http://www.ircad.fr/), Strasbourg, France
