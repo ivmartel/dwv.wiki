@@ -2,10 +2,10 @@ The dwv is a DICOM Web Viewer. Here is an intent at listing User Stories or Requ
 
 # 1. I/O
 Definitions:
-* DICOM data: a single or multiple DICOM files.
-* Image data: a single or multiple image files in JPG or PNG format.
-* Local: the data is present on the machine running the application. It is accessed via its file path.
-* Remote: the data is available on an allowed private network (the user has permission) or on a server that publishes the data so that same origin policy does not apply. It is accessed via a file URL, either a query (`root?key=value`) or direct link (`root/file.png`).
+* _DICOM data_: a single or multiple DICOM files.
+* _Image data_: a single or multiple image files in JPG or PNG format.
+* _Local_: the data is present on the machine running the application. It is accessed via its file path.
+* _Remote_: the data is available on an allowed private network (the user has permission) or on a server that publishes the data so that same origin policy does not apply. It is accessed via a file URL, either a query (`root?key=value`) or direct link (`root/file.png`).
 
 **1.00 Local DICOM**: The user can load local DICOM data.
 
