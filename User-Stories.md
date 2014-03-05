@@ -5,7 +5,7 @@ Definitions:
 * _DICOM data_: a single or multiple DICOM files.
 * _Image data_: a single or multiple image files in JPG or PNG format.
 * _Local_: the data is present on the machine running the application. It is accessed via its file path.
-* _Remote_: the data is available on an allowed private network (the user has permission) or on a server that publishes the data so that same origin policy does not apply. It is accessed via a file URL, either a query (`root?key=value`) or direct link (`root/file.png`).
+* _Remote_: the data is available on an allowed private network (the user has permission) or on a server that publishes the data so that same origin policy does not apply. 
 
 **1.00 Local DICOM**: The user can load local DICOM data.
 
@@ -14,6 +14,17 @@ Definitions:
 **1.20 Remote DICOM**: The user can load remote DICOM data.
 
 **1.30 Remote Image**: The user can load remote image data.
+
+**1.50 Multiple data**: The user can load multiple data via a key/value pair mechanism on the url. The scheme is:
+
+`[dwv root]?input=urlencode( [dicom root]?key0=value00&key0=value01&key1=value10 )`
+
+The `[dicom root]` part can either be a query (`root?key=value`) or a direct link (`root/file.png`). If a key is repeated (`key0` in the example above), the url will be split and resolve to the following list:
+
+ * `[dicom root]?key0=value00&key1=value10`
+ * `[dicom root]?key0=value01&key1=value10`
+
+An optional replace mode (`dwvReplaceMode`) allows to replace the repeated key, the value `void` removing it.
 
 # 2. Display 
 **2.00 Display**: the user can view the image data in an optimised way according to the browser window properties. 
