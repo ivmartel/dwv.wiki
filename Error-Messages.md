@@ -17,7 +17,7 @@ The data cannot be accessed, either because it does not exist, there had been a 
  * Safari: same switch as Google Chrome `--disable-web-security`,
  * Firefox: in `about:config` set `security.fileuri.strict_origin_policy` to false (see [fileuri.strict_origin_policy](http://kb.mozillazine.org/Security.fileuri.strict_origin_policy)).
 
-([source](http://romkey.com/2011/04/23/getting-around-same-origin-policy-in-web-browsers/))
+See [getting-around-same-origin-policy](http://romkey.com/2011/04/23/getting-around-same-origin-policy-in-web-browsers/) for more details.
 
 If you are accessing local files from the dwv url, you need to allow the browser to do it. 
  * Google Chrome: same as above or launch with '--allow-file-access' argument
