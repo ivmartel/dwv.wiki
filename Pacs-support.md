@@ -36,7 +36,7 @@ See the [dcm4chee users](http://www.dcm4che.org/confluence/pages/viewpage.action
 In progress: see issue [#22](https://github.com/ivmartel/dwv/issues/22).
 
 ## Orthanc
-[Orthanc](http://code.google.com/p/orthanc/): _"Orthanc aims at providing a simple, yet powerful standalone DICOM server. Orthanc can turn any computer running Windows or Linux into a DICOM store (in other words, a mini-PACS system). Its architecture is lightweight, meaning that no complex database administration is required, nor the installation of third-party dependencies."_ License: GPL (see [licensing](http://code.google.com/p/orthanc/#Licensing)).
+[Orthanc](http://www.orthanc-server.com/): _"Orthanc aims at providing a simple, yet powerful standalone DICOM server. Orthanc can turn any computer running Windows or Linux into a DICOM store (in other words, a mini-PACS system). Its architecture is lightweight, meaning that no complex database administration is required, nor the installation of third-party dependencies."_ License: GPL (see [licensing](http://code.google.com/p/orthanc/#Licensing)).
 
 In progress: see [thread](https://groups.google.com/forum/#!topic/orthanc-users/3UpChXyKCHI).
 Usage (for now):
