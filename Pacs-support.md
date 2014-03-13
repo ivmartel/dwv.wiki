@@ -30,6 +30,8 @@ See the [dcm4chee users](http://www.dcm4che.org/confluence/pages/viewpage.action
  * [Cardiacatlas](https://cardiacatlas.org:8443/dcm4chee-web/) (see [data access](http://www.cardiacatlas.org/web/guest/data-access))
  * [dicom.vital-it.ch](http://dicom.vital-it.ch:8089/dcm4chee-web3/) (user/user)
 
+Note: to add data to the dcm4chee database, use (for example) `dcmsnd DCM4CHEE@localhost:11112 data`. The command is part of the [dcm4che2](http://sourceforge.net/projects/dcm4che/files/dcm4che2/) toolkit.
+
 ## ClearCanvas
 [ClearCanvas](http://www.clearcanvas.ca): _"...dedicated to making medical imaging and informatics accessible to all by offering both free open source solutions as well as easy-to-use, affordable clinical solutions approved by regulatory agencies worldwide."_ ([entry](http://www.idoimaging.com/program/357) on idoimaging). The code is available on [github](https://github.com/ClearCanvas/ClearCanvas). License: GPL (see [license](https://github.com/ClearCanvas/ClearCanvas/blob/master/LICENSE.TXT)).
 
