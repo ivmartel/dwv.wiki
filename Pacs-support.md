@@ -23,14 +23,20 @@ Tested version: [2.17.1-mysql](http://sourceforge.net/projects/dcm4che/files/dcm
     * Mysql provides a bundle including a server: [MySQL Community Server](http://www.mysql.com/downloads/mysql/)
     * to launch the PACS: start the MySQL56 service and then run the `run.bat` of the `bin` folder, you can then access the web interface at http://127.0.0.1:8080/dcm4chee-web3/.
     * to setup DWV: you need to put a `dwv.war` in the deploy folder `server\default\deploy`. To create the war file type `jar -cvf dwv.war *` in a folder containing an html file and all its dependencies. You can then access it from http://127.0.0.1:8080/dwv
+    * copy the weasis-pacs-connector [v4.0.0](http://sourceforge.net/projects/dcm4che/files/Weasis/weasis-pacs-connector/4.0.0/weasis-pacs-connector.war/download) and dcm4chee-web-dwv [v0.1](https://github.com/ivmartel/dcm4chee-web-dwv/releases/download/v0.1/dcm4chee-web-dwv.jar) in the deploy folder
+    * From the JMX console `http://localhost:8080/jmx-console`:
+      * select `service=WebConfig` in the `dcm4chee.web` section,
+      * set `WebviewerNames = dwv` (dwv should be in the `InstalledWebViewer`),
+      * check that `WebviewerBaseUrl = NONE`,
+      * click the `Apply Changes` button.
 
-In progress: not sure if a Weasis like [installation](http://www.dcm4che.org/confluence/display/WEA/Installing+Weasis+in+DCM4CHEE) is possible, using the [weasis-pacs-connector](http://www.dcm4che.org/confluence/display/WEA/Building+weasis-pacs-connector). First step is to create a web viewer as the existing ones in dcm4chee-web [svn](https://svn.code.sf.net/p/dcm4che/svn/dcm4chee/dcm4chee-web/tags/DCM4CHEE_WEB_3_0_3/).
+You should now be able to directly launch dwv from the `Open Web Viewer` icon at the Patient, Series and Study level as for the [Weasis](http://www.dcm4che.org/confluence/display/WEA/Installing+Weasis+in+DCM4CHEE) web viewer (see [snapshot](http://www.dcm4che.org/confluence/download/attachments/16121882/screen1b.png)).
 
 See the [dcm4chee users](http://www.dcm4che.org/confluence/pages/viewpage.action?pageId=393) for some example and some on-line test PACS:
  * [Cardiacatlas](https://cardiacatlas.org:8443/dcm4chee-web/) (see [data access](http://www.cardiacatlas.org/web/guest/data-access))
  * [dicom.vital-it.ch](http://dicom.vital-it.ch:8089/dcm4chee-web3/) (user/user)
 
-Note: to add data to the dcm4chee database, use (for example) `dcmsnd DCM4CHEE@localhost:11112 data`. The command is part of the [dcm4che2](http://sourceforge.net/projects/dcm4che/files/dcm4che2/) toolkit.
+_Note_: to add data to the dcm4chee database, use (for example) `dcmsnd DCM4CHEE@localhost:11112 data`. The command is part of the [dcm4che2](http://sourceforge.net/projects/dcm4che/files/dcm4che2/) toolkit.
 
 ## ClearCanvas
 [ClearCanvas](http://www.clearcanvas.ca): _"...dedicated to making medical imaging and informatics accessible to all by offering both free open source solutions as well as easy-to-use, affordable clinical solutions approved by regulatory agencies worldwide."_ ([entry](http://www.idoimaging.com/program/357) on idoimaging). The code is available on [github](https://github.com/ClearCanvas/ClearCanvas). License: GPL (see [license](https://github.com/ClearCanvas/ClearCanvas/blob/master/LICENSE.TXT)).
