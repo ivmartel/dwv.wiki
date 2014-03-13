@@ -25,7 +25,7 @@ Tested version: [2.17.1-mysql](http://sourceforge.net/projects/dcm4che/files/dcm
     * to launch the PACS: start the MySQL56 service and then run the `run.bat` of the `bin` folder, you can then access the web interface at http://127.0.0.1:8080/dcm4chee-web3/.
 
 To setup DWV: 
- * you need to put a `dwv.war` in the deploy folder `server\default\deploy`. To create the war file type `jar -cvf dwv.war *` at the root of the dwv repository. You can then access it from http://127.0.0.1:8080/dwv
+ * you need to put a `dwv.war` in the dcm4chee deploy folder `server\default\deploy`. To create the war file type `jar -cvf dwv.war *` at the root of the dwv repository. You can then access it from http://127.0.0.1:8080/dwv
  * copy the weasis-pacs-connector [v4.0.0](http://sourceforge.net/projects/dcm4che/files/Weasis/weasis-pacs-connector/4.0.0/weasis-pacs-connector.war/download) and dcm4chee-web-dwv [v0.1](https://github.com/ivmartel/dcm4chee-web-dwv/releases/download/v0.1/dcm4chee-web-dwv.jar) in the deploy folder
  * From the JMX console `http://localhost:8080/jmx-console`:
     * select `service=WebConfig` in the `dcm4chee.web` section,
