@@ -12,7 +12,8 @@ Tested version: [1.4.17](http://forum.image-systems.biz/viewtopic.php?f=33&t=188
   * Under Windows7: 
     * using [wamp5](http://www.wampserver.com/) (install as admin, see [forum](http://forum.wampserver.com/read.php?1,88043)), the cgi bin folder is in `wamp/bin/apache/apache##/cgi-bin`
     * to launch the PACS: start the wamp service and run the `ConquestDICOMServer.exe`, you can then access the web interface at http://127.0.0.1/cgi-bin/dgate.exe?mode=top.
-    * to setup DWV, place the `resources/dwv.lua` script in the `webserver/viewers` folder and follow the instructions written in the [dwv.lua](https://github.com/ivmartel/dwv/blob/master/resources/dwv.lua) file.
+
+To setup DWV, place the `resources/dwv-*.lua` script in the `webserver/viewers` folder and follow the instructions written in the [dwv-static.lua](https://github.com/ivmartel/dwv/blob/master/resources/dwv-static.lua) file.
 
 ## Dcm4chee
 [dcm4che](http://www.dcm4che.org/): _"DICOM archive and image manager, forming the server side of a PACS system"_ ([entry](http://www.idoimaging.com/program/360) on idoimaging). License: GPL (see [license](http://www.dcm4che.org/confluence/display/proj/license)).
@@ -22,13 +23,15 @@ Tested version: [2.17.1-mysql](http://sourceforge.net/projects/dcm4che/files/dcm
   * Under Windows7:
     * Mysql provides a bundle including a server: [MySQL Community Server](http://www.mysql.com/downloads/mysql/)
     * to launch the PACS: start the MySQL56 service and then run the `run.bat` of the `bin` folder, you can then access the web interface at http://127.0.0.1:8080/dcm4chee-web3/.
-    * to setup DWV: you need to put a `dwv.war` in the deploy folder `server\default\deploy`. To create the war file type `jar -cvf dwv.war *` at the root of the dwv repository. You can then access it from http://127.0.0.1:8080/dwv
-    * copy the weasis-pacs-connector [v4.0.0](http://sourceforge.net/projects/dcm4che/files/Weasis/weasis-pacs-connector/4.0.0/weasis-pacs-connector.war/download) and dcm4chee-web-dwv [v0.1](https://github.com/ivmartel/dcm4chee-web-dwv/releases/download/v0.1/dcm4chee-web-dwv.jar) in the deploy folder
-    * From the JMX console `http://localhost:8080/jmx-console`:
-      * select `service=WebConfig` in the `dcm4chee.web` section,
-      * set `WebviewerNames = dwv` (dwv should be in the `InstalledWebViewer`),
-      * check that `WebviewerBaseUrl = NONE`,
-      * click the `Apply Changes` button.
+
+To setup DWV: 
+ * you need to put a `dwv.war` in the deploy folder `server\default\deploy`. To create the war file type `jar -cvf dwv.war *` at the root of the dwv repository. You can then access it from http://127.0.0.1:8080/dwv
+ * copy the weasis-pacs-connector [v4.0.0](http://sourceforge.net/projects/dcm4che/files/Weasis/weasis-pacs-connector/4.0.0/weasis-pacs-connector.war/download) and dcm4chee-web-dwv [v0.1](https://github.com/ivmartel/dcm4chee-web-dwv/releases/download/v0.1/dcm4chee-web-dwv.jar) in the deploy folder
+ * From the JMX console `http://localhost:8080/jmx-console`:
+    * select `service=WebConfig` in the `dcm4chee.web` section,
+    * set `WebviewerNames = dwv` (dwv should be in the `InstalledWebViewer`),
+    * check that `WebviewerBaseUrl = NONE`,
+    * click the `Apply Changes` button.
 
 You should now be able to directly launch dwv from the `Open Web Viewer` icon at the Patient, Series and Study level as for the [Weasis](http://www.dcm4che.org/confluence/display/WEA/Installing+Weasis+in+DCM4CHEE) web viewer (see [snapshot](http://www.dcm4che.org/confluence/download/attachments/16121882/screen1b.png)).
 
