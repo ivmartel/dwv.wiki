@@ -31,7 +31,7 @@ To setup DWV:
  * copy the weasis-pacs-connector [v4.0.0](http://sourceforge.net/projects/dcm4che/files/Weasis/weasis-pacs-connector/4.0.0/weasis-pacs-connector.war/download) and dcm4chee-web-dwv [v0.1](https://github.com/ivmartel/dcm4chee-web-dwv/releases/download/v0.1/dcm4chee-web-dwv.jar) in the deploy folder
  * From the JMX console http://127.0.0.1:8080/jmx-console :
     * select `service=WebConfig` in the `dcm4chee.web` section,
-    * set `WebviewerNames = dwv` (dwv should be in the `InstalledWebViewer`),
+    * set `WebviewerNames = dwv` (dwv should be in the `InstalledWebViewer`) or `WebviewerNames = ANY`,
     * check that `WebviewerBaseUrl = NONE`,
     * click the `Apply Changes` button.
 
