@@ -17,6 +17,7 @@ Notes:
  * The desktop chrome has the concept of [chrome apps](http://developer.chrome.com/apps/about_apps.html) available from the [chrome webstore](https://chrome.google.com/webstore). DWV can be loaded as such but not from the chrome store, see this [paragraph](http://developer.chrome.com/apps/first_app.html#five) on how to set it up.
  * dwv is available from the Mozilla Marketplace: [dwv app](https://marketplace.firefox.com/app/dwv/)
  * Firefox can create desktop shortcuts to websites, see [howto](https://support.mozilla.org/en-US/kb/create-desktop-shortcut-website).
+ * Apples' [ibooks](http://en.wikipedia.org/wiki/IBooks) can include HTML widgets, [this](https://github.com/ivmartel/dwv/wiki/resources/dwv-0.6.0.wdgt.zip) is an example one with dwv and a DICOM image.
 
 ## Mobile
 By mobile I mean phones and tablets. The interaction is done with one or more fingers. Best user experience with a minimum of a dual core at 1GHz with 1000MB of RAM.
