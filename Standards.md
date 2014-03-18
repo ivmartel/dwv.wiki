@@ -29,3 +29,4 @@ Others
 Future?
  * [Coveralls](https://coveralls.io/): test coverage (free for open source)
  * [Gemnasium](https://gemnasium.com/): dependency up to date checker
+ * [David-dm](https://david-dm.org/): dependency up to date checker
