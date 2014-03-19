@@ -7,6 +7,9 @@ Quick summary: [Conquest](#conquest) :white_check_mark:, [dcm4chee](#dcm4chee) :
 
 Tested version: [1.4.17](http://forum.image-systems.biz/viewtopic.php?f=33&t=18892). See this [thread](http://forum.image-systems.biz/viewtopic.php?f=33&t=17196) on the Conquest forum and the issue [#15](https://github.com/ivmartel/dwv/issues/15). 
 
+To setup DWV, place the `resources/dwv-*.lua` script in the `webserver/viewers` folder and follow the instructions written in the [dwv-static.lua](https://github.com/ivmartel/dwv/blob/master/resources/dwv-static.lua) file.
+
+Conquest installation details:
   * Under Fedora 18: [install under ubuntu linux](http://blog.kyodium.net/2010/10/install-conquest-on-ubuntu-1004.html) after [installing apache](http://www.howtoforge.com/installing-apache2-with-php5-and-mysql-support-on-fedora-17-lamp)
     * the g++ fedora package is called `gcc-c++`
     * the cgi-bin folder is in `/var/www` 
@@ -15,16 +18,10 @@ Tested version: [1.4.17](http://forum.image-systems.biz/viewtopic.php?f=33&t=188
     * using [wamp5](http://www.wampserver.com/) (install as admin, see [forum](http://forum.wampserver.com/read.php?1,88043)), the cgi bin folder is in `wamp/bin/apache/apache##/cgi-bin`
     * to launch the PACS: start the wamp service and run the `ConquestDICOMServer.exe`, you can then access the web interface at http://127.0.0.1/cgi-bin/dgate.exe?mode=top.
 
-To setup DWV, place the `resources/dwv-*.lua` script in the `webserver/viewers` folder and follow the instructions written in the [dwv-static.lua](https://github.com/ivmartel/dwv/blob/master/resources/dwv-static.lua) file.
-
 ## Dcm4chee
 [dcm4che](http://www.dcm4che.org/): _"DICOM archive and image manager, forming the server side of a PACS system"_ ([entry](http://www.idoimaging.com/program/360) on idoimaging). License: GPL (see [license](http://www.dcm4che.org/confluence/display/proj/license)).
 
 Tested version: [2.17.1-mysql](http://sourceforge.net/projects/dcm4che/files/dcm4chee/2.17.1/dcm4chee-2.17.1-mysql.zip/download) with [JBOSS 4.2.3.GA](http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.2.3.GA/jboss-4.2.3.GA.zip/download), see the installation [manual](http://www.dcm4che.org/confluence/display/ee2/Installation). See this [thread](https://groups.google.com/forum/?hl=en&fromgroups=#!topic/dcm4che/I-99m7p4N4I) on the dcm4che Google group and the issue [#1](https://github.com/ivmartel/dwv/issues/1).
-
-  * Under Windows7:
-    * Mysql provides a bundle including a server: [MySQL Community Server](http://www.mysql.com/downloads/mysql/)
-    * to launch the PACS: start the MySQL56 service and then run the `run.bat` of the `bin` folder, you can then access the web interface at http://127.0.0.1:8080/dcm4chee-web3.
 
 To setup DWV: 
  * you need to put a `dwv.war` in the dcm4chee deploy folder `server\default\deploy`. To create the war file type `jar -cvf dwv.war *` at the root of the dwv repository. You can then access it from http://127.0.0.1:8080/dwv.
@@ -40,6 +37,11 @@ You should now be able to directly launch dwv from the `Open Web Viewer` icon at
 See the [dcm4chee users](http://www.dcm4che.org/confluence/pages/viewpage.action?pageId=393) for some example and some on-line test PACS:
  * [Cardiacatlas](https://cardiacatlas.org:8443/dcm4chee-web/) (see [data access](http://www.cardiacatlas.org/web/guest/data-access))
  * [dicom.vital-it.ch](http://dicom.vital-it.ch:8089/dcm4chee-web3/) (user/user)
+
+Dcm4chee installation details:
+  * Under Windows7:
+    * Mysql provides a bundle including a server: [MySQL Community Server](http://www.mysql.com/downloads/mysql/)
+    * to launch the PACS: start the MySQL56 service and then run the `run.bat` of the `bin` folder, you can then access the web interface at http://127.0.0.1:8080/dcm4chee-web3.
 
 _Note_: to add data to the dcm4chee database, use (for example) `dcmsnd DCM4CHEE@localhost:11112 data`. The command is part of the [dcm4che2](http://sourceforge.net/projects/dcm4che/files/dcm4che2/) toolkit.
 
