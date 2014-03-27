@@ -24,6 +24,12 @@ Other ideas:
  * Lists: [medfloss](http://www.medfloss.org), [wikipedia](http://en.wikipedia.org/wiki/List_of_open-source_healthcare_software)
  * [Cenatic](http://www.cenatic.es/) (for Spain, not only medical)
 
+Some refs:
+ * [The Evolving Role of Open Source Software in Medicine and Health Services](http://timreview.ca/article/648), a bit long... (01/2013)
+ * [Lawyer demands software source](http://www.zdnet.com/cyborg-lawyer-demands-software-source-1339330089/) (01/2012)
+ * [Open Source Software: A Primer for Health Care Leaders](http://www.chcf.org/publications/2006/03/open-source-software-a-primer-for-health-care-leaders) (US, 2006)
+
+
 ## Funding
 
 * [Challenges](http://www.health2con.com/devchallenge/) from health2con (US) (as done in this [presentation](http://www.slideshare.net/cthan/ocular-imaging-challenge))
