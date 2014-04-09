@@ -27,7 +27,7 @@ The `[dicom root]` part can either be a query (`root?key=value`) or a direct lin
 An optional replace mode (`dwvReplaceMode`) allows to replace the repeated key, the value `void` removing it.
 
 # Display 
-**DWV-URS-FUNC-001 Web Application**: the application is a web application, a browser without any extensions must be sufficient to run the application. Supported browsers are listed in the [Platform-support](https://github.com/ivmartel/dwv/wiki/Platform-support) wiki page.
+**DWV-URS-UI-001 Web Application**: the application is a web application, a browser without any extensions must be sufficient to run the application. Supported browsers are listed in the [Platform-support](https://github.com/ivmartel/dwv/wiki/Platform-support) wiki page.
 
 **DWV-URS-UI-002 Display**: the user can view the image data in an optimised way according to the browser window properties. 
 
