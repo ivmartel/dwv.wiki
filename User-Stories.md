@@ -31,7 +31,7 @@ An optional replace mode (`dwvReplaceMode`) allows to replace the repeated key, 
 
 **DWV-URS-UI-002 Display**: the user can view the image data in an optimised way according to the browser window properties. 
 
-**DWV-URS-UI-003 Interaction**: the user can control the application with a computer mouse or with touch enabled devices. 
+**DWV-URS-UI-003 Interaction**: the user can control the application with a computer mouse or with a finger on touch enabled devices. 
 
 **DWV-URS-UI-004 Overlay information**: the user can view the current window and level, the zoom level, the X and Y coordinates and the pixel intensity overlayed on the image.
 
