@@ -27,15 +27,17 @@ The `[dicom root]` part can either be a query (`root?key=value`) or a direct lin
 An optional replace mode (`dwvReplaceMode`) allows to replace the repeated key, the value `void` removing it.
 
 # Display 
-**DWV-URS-UI-001 Display**: the user can view the image data in an optimised way according to the browser window properties. 
+**DWV-URS-FUNC-001 Web Application**: the application is a web application, a browser without any extensions must be sufficient to run the application. Supported browsers are listed in the [Platform-support](https://github.com/ivmartel/dwv/wiki/Platform-support) wiki page.
 
-**DWV-URS-UI-002 Interaction**: the user can control the application with a computer mouse or with touch enabled devices. 
+**DWV-URS-UI-002 Display**: the user can view the image data in an optimised way according to the browser window properties. 
 
-**DWV-URS-UI-003 Overlay information**: the user can view the current window and level, the zoom level, the X and Y coordinates and the pixel intensity overlayed on the image.
+**DWV-URS-UI-003 Interaction**: the user can control the application with a computer mouse or with touch enabled devices. 
 
-**DWV-URS-UI-004 Histogram**: the user can view the histogram of the image data.
+**DWV-URS-UI-004 Overlay information**: the user can view the current window and level, the zoom level, the X and Y coordinates and the pixel intensity overlayed on the image.
 
-**DWV-URS-UI-005 DICOM information**: the user can choose to view a table of the full DICOM information except the pixel data.
+**DWV-URS-UI-005 Histogram**: the user can view the histogram of the image data.
+
+**DWV-URS-UI-006 DICOM information**: the user can choose to view a table of the full DICOM information except the pixel data.
 
 # Tools
 **DWV-URS-UI-006 Window/Level**: the user can change the window/level of the displayed data.  The window/level values must be displayed to the user. The default interaction are:
@@ -59,11 +61,6 @@ An optional replace mode (`dwvReplaceMode`) allows to replace the repeated key, 
 **DWV-URS-UI-012 Image filtering**: the user can filter the input image using thresholding, contrast enhancement and contour extraction filters.
 
 **DWV-URS-UI-013 Undo/Redo**: the user can undo/redo all effects of tools using `CRTL-Z` and `CRTL-Y` or special buttons on touch enabled devices.
-
-# Under the hood
-**DWV-URS-FUNC-001 Web Application**: the application is a web application, a browser without any extensions must be sufficient to run the application. Supported browsers are listed in the [Platform-support](https://github.com/ivmartel/dwv/wiki/Platform-support) wiki page.
-
-**DWV-URS-FUNC-002 Third parties**: the third parties used by the application are: [jquery](/ivmartel/dwv/blob/master/ext/jquery/readme.md) (core, ui, mobile and qunit), [flot](/ivmartel/dwv/blob/master/ext/flot/readme.md) and [openjpeg](/ivmartel/dwv/blob/master/ext/openjpeg/readme.md). See the [ext](https://github.com/ivmartel/dwv/tree/master/ext) folder in the repository.
 
 ## Reference
  * [numbering](http://scietec.blogspot.com.es/2011/11/automatic-requirements-numbering.html), [numbering traps](http://www.smartmatix.com/Resources/RQMTipsTraps/NumberingTraps.aspx)
