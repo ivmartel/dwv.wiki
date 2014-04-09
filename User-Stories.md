@@ -26,7 +26,7 @@ The `[dicom root]` part can either be a query (`root?key=value`) or a direct lin
 
 An optional replace mode (`dwvReplaceMode`) allows to replace the repeated key, the value `void` removing it.
 
-# Display 
+# UI
 **DWV-URS-UI-001 Web Application**: the application is a web application, a browser without any extensions must be sufficient to run the application. Supported browsers are listed in the [Platform-support](https://github.com/ivmartel/dwv/wiki/Platform-support) wiki page.
 
 **DWV-URS-UI-002 Display**: the user can view the image data in an optimised way according to the browser window properties. 
@@ -39,28 +39,27 @@ An optional replace mode (`dwvReplaceMode`) allows to replace the repeated key, 
 
 **DWV-URS-UI-006 DICOM information**: the user can choose to view a table of the full DICOM information except the pixel data.
 
-# Tools
-**DWV-URS-UI-006 Window/Level**: the user can change the window/level of the displayed data.  The window/level values must be displayed to the user. The default interaction are:
+**DWV-URS-UI-007 Window/Level**: the user can change the window/level of the displayed data.  The window/level values must be displayed to the user. The default interaction are:
  * `left click drag up/down` or `one touch drag up/down` changes the window,
  * `left click drag left/right` or `one touch drag up/down` changes the level,
  * `double left click` or `double touch` centre's the window/level on the clicked intensity,
  * `left click` or `touch` shows the position and intensity.
 
-**DWV-URS-UI-007 Window/Level presets**: specific window/level data pre-sets must be made available. They are modality specific. For examples see: [radiantviewer](http://www.radiantviewer.com/dicom-viewer-manual/change_brightness_contrast.htm) or this [thread](http://forum.dicom-cd.de/viewtopic.php?p=9998&sid=28bfed23e680aae327c66d5ab7d28396).
+**DWV-URS-UI-008 Window/Level presets**: specific window/level data pre-sets must be made available. They are modality specific. For examples see: [radiantviewer](http://www.radiantviewer.com/dicom-viewer-manual/change_brightness_contrast.htm) or this [thread](http://forum.dicom-cd.de/viewtopic.php?p=9998&sid=28bfed23e680aae327c66d5ab7d28396).
 
-**DWV-URS-UI-008 Slice scroll**: the user can scroll the different slices of a multi-slice data using `left click drag` or `one touch drag`. 
+**DWV-URS-UI-009 Slice scroll**: the user can scroll the different slices of a multi-slice data using `left click drag` or `one touch drag`. 
 
-**DWV-URS-UI-009 Zoom/Pan**: the user can zoom/pan the displayed data. The zoom value must be displayed to the user. The user must be able to reset the zoom/pan value to their original values. The default interaction are:
+**DWV-URS-UI-010 Zoom/Pan**: the user can zoom/pan the displayed data. The zoom value must be displayed to the user. The user must be able to reset the zoom/pan value to their original values. The default interaction are:
  * `left click drag` or `one touch drag` for panning,
  * `mouse scroll` or `pinch` for zooming.
 
-**DWV-URS-UI-010 Drawing**: the user can draw shapes on the displayed data. Possible shapes are: rectangle, circle, free hand region of interest and line. The user must be able to change the colour of the drawing.
+**DWV-URS-UI-011 Drawing**: the user can draw shapes on the displayed data. Possible shapes are: rectangle, circle, free hand region of interest and line. The user must be able to change the colour of the drawing.
 
-**DWV-URS-UI-011 Livewire**: the user can draw a region of interest while guided with a [livewire segmentation technique](http://en.wikipedia.org/wiki/Livewire_Segmentation_Technique).
+**DWV-URS-UI-012 Livewire**: the user can draw a region of interest while guided with a [livewire segmentation technique](http://en.wikipedia.org/wiki/Livewire_Segmentation_Technique).
 
-**DWV-URS-UI-012 Image filtering**: the user can filter the input image using thresholding, contrast enhancement and contour extraction filters.
+**DWV-URS-UI-013 Image filtering**: the user can filter the input image using thresholding, contrast enhancement and contour extraction filters.
 
-**DWV-URS-UI-013 Undo/Redo**: the user can undo/redo all effects of tools using `CRTL-Z` and `CRTL-Y` or special buttons on touch enabled devices.
+**DWV-URS-UI-014 Undo/Redo**: the user can undo/redo all effects of tools using `CRTL-Z` and `CRTL-Y` or special buttons on touch enabled devices.
 
 ## Reference
  * [numbering](http://scietec.blogspot.com.es/2011/11/automatic-requirements-numbering.html), [numbering traps](http://www.smartmatix.com/Resources/RQMTipsTraps/NumberingTraps.aspx)
