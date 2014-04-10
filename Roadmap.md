@@ -2,6 +2,7 @@ See the [issues](https://github.com/ivmartel/dwv/issues) for short term road map
 Other ideas:
 
 * Improve [[Dicom Support]]
+* Follow [BIR](http://wiki.ihe.net/index.php?title=Basic_Image_Review) requirements
 * [MPR](http://en.wikipedia.org/wiki/X-ray_computed_tomography#Multiplanar_reconstruction)
 * Better quantification with object properties window
 * Projections with wegGL (as kyle)?
