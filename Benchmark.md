@@ -13,7 +13,8 @@ For Images:
  * [Oviyam](http://oviyam.raster.in/), related to dcm4che see [OV](http://www.dcm4che.org/confluence/display/OV/Home)
  * [Study Centric](https://github.com/cbmi/studycentric) or [here](http://chopcbmi.org/2012/10/24/studycentric-developing-a-research-oriented-open-source-web-based-dicom-viewer/)
  * [desk](http://www.creatis.insa-lyon.fr/site/en/desk) from [Creatis](http://www.creatis.insa-lyon.fr) (Lyon)
- * [cornerstone](https://github.com/chafey/cornerstone) (MIT, on github) from [Chris Hafey](https://github.com/chafey)
+ * [cornerstone](https://github.com/chafey/cornerstone) (MIT, on github) by [Chris Hafey](https://github.com/chafey)
+ * [dicombinator](https://github.com/jamesrowen/dicombinator) by [James Rowen](https://github.com/jamesrowen)
 
 See also this post on : [healthcareit.stackexchange](http://healthcareit.stackexchange.com/questions/529/developing-an-open-source-html5-dicom-viewer). Google search for [dicom+web+viewer+html5](http://www.google.com/search?hl=en&q=dicom+web+viewer+html5), Github search for [dicom+js](https://github.com/search?l=JavaScript&q=dicom&search_target=global&type=Repositories).
 
