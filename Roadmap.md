@@ -8,7 +8,7 @@ Other ideas:
 * Projections with wegGL (as kyle)?
 * Use [OpenLayers](http://en.wikipedia.org/wiki/OpenLayers) (as 3dicom)?
 * Validate html
-* Use [dat-gui](https://code.google.com/p/dat-gui/)?
+* Use [dat-gui](https://github.com/dataarts/dat.gui)?
 * Other gestures? w3c [demos](http://www.w3.org/community/ar/demos-and-projects/) (see [therapixel](http://www.therapixel.com/) or [tedcas](http://www.tedcas.com/))
 * register as app:
  * [Mozilla Apps](http://www.mozilla.org/en-US/apps/) (see [quick start](https://marketplace.firefox.com/developers/docs/quick_start)), [Mozilla Demo](https://developer.mozilla.org/en-US/demos/),
