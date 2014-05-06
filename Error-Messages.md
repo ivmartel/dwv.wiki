@@ -12,7 +12,7 @@ To fix the data you can use tolerant conversion tools such as [gdcm](http://gdcm
 
 Message: `RequestError: An error occurred while retrieving the file: (http) 0.`
 
-The data cannot be accessed, either because it does not exist, there had been a problem while transmitting it or because you do not have access permission to it. One possible reason for permission denial can be related to [Same origin policy](http://en.wikipedia.org/wiki/Same-origin_policy). It forbids pages on different domains to access each others' data. For development purposes, browsers do have a switch to allow this:
+The data cannot be accessed, either because it does not exist, there had been a problem while transmitting it or because you do not have access permission to it. One possible reason for permission denial can be related to [Same origin policy](http://en.wikipedia.org/wiki/Same-origin_policy). It forbids pages on different domains to access each others' data. Check your browser log for: 'Cross-Origin Request Blocked' in Firefox or 'No 'Access-Control-Allow-Origin' in Chrome. For development purposes, browsers do have a switch to allow this:
  * Google Chrome: launch with `--disable-web-security` argument (see the [list](http://peter.sh/experiments/chromium-command-line-switches)),
  * Safari: same switch as Google Chrome `--disable-web-security`,
  * Firefox: in `about:config` set `security.fileuri.strict_origin_policy` to false (see [fileuri.strict_origin_policy](http://kb.mozillazine.org/Security.fileuri.strict_origin_policy)).
