@@ -56,7 +56,7 @@ For the application behaviour, you have:
  * Firefox OS [Simulator](https://addons.mozilla.org/en-US/firefox/addon/firefox-os-simulator/) (see [howto](https://marketplace.firefox.com/developers/docs/firefox_os_simulator)): see [quick start](https://marketplace.firefox.com/developers/docs/quick_start)
  * Chrome application: see [building your first app](http://developer.chrome.com/apps/first_app.html)
 
-To overcome same origin policy for development, see [requesterror](https://github.com/ivmartel/dwv/wiki/Error-Messages#wiki-requesterror). Server can allowed to be accessed from externals by enabling [cross-origin resource sharing](http://en.wikipedia.org/wiki/Cross-origin_resource_sharing).
+To overcome same origin policy for development, see [requesterror](https://github.com/ivmartel/dwv/wiki/Error-Messages#wiki-requesterror). Server can allowed to be accessed from externals by enabling [cross-origin resource sharing](http://en.wikipedia.org/wiki/Cross-origin_resource_sharing) (CORS). See also [enable-cors.org](http://enable-cors.org/).
 
 Regarding application cache:
  * [manifesto](http://manifesto.ericdelabar.com/) to check that all resources of the cache are present
