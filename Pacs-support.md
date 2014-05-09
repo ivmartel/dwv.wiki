@@ -24,7 +24,7 @@ Conquest installation details:
 Tested version: [2.17.1-mysql](http://sourceforge.net/projects/dcm4che/files/dcm4chee/2.17.1/dcm4chee-2.17.1-mysql.zip/download) with [JBOSS 4.2.3.GA](http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.2.3.GA/jboss-4.2.3.GA.zip/download), see the installation [manual](http://www.dcm4che.org/confluence/display/ee2/Installation). See this [thread](https://groups.google.com/forum/?hl=en&fromgroups=#!topic/dcm4che/I-99m7p4N4I) on the dcm4che Google group and the issue [#1](https://github.com/ivmartel/dwv/issues/1).
 
 To setup DWV: 
- * you need to put a `dwv.war` in the dcm4chee deploy folder `server\default\deploy`. To create the war file type `jar -cvf dwv.war *` at the root of the dwv repository. You can then access it from http://127.0.0.1:8080/dwv.
+ * you need to put a `dwv.war` in the dcm4chee deploy folder `server\default\deploy`. To create the war file type `jar -cvf dwv.war *` at the root of the dwv repository. You can then access it from http://127.0.0.1:8080/dwv/viewers/[mobile|static].
  * copy the weasis-pacs-connector [v4.0.0](http://sourceforge.net/projects/dcm4che/files/Weasis/weasis-pacs-connector/4.0.0/weasis-pacs-connector.war/download) and dcm4chee-web-dwv [v0.1](https://github.com/ivmartel/dcm4chee-web-dwv/releases/download/v0.1/dcm4chee-web-dwv.jar) in the deploy folder
  * From the JMX console http://127.0.0.1:8080/jmx-console :
     * select `service=WebConfig` in the `dcm4chee.web` section,
