@@ -5,7 +5,7 @@ Other ideas:
 * Follow [BIR](http://wiki.ihe.net/index.php?title=Basic_Image_Review) requirements
 * [MPR](http://en.wikipedia.org/wiki/X-ray_computed_tomography#Multiplanar_reconstruction)
 * Better quantification with object properties window
-* Projections with wegGL (as kyle)?
+* Projections with wegGL (as kyle)? (webGL on Chrome for Android is sometimes not activated due to hardware restrictions, go to about://flags and disable ignore-gpu-blacklist (first one))
 * Use [OpenLayers](http://en.wikipedia.org/wiki/OpenLayers) (as 3dicom)?
 * Validate html
 * Use [dat-gui](https://github.com/dataarts/dat.gui)?
