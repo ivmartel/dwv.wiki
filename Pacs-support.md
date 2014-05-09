@@ -24,9 +24,9 @@ Conquest installation details:
 Tested version: [2.17.1-mysql](http://sourceforge.net/projects/dcm4che/files/dcm4chee/2.17.1/dcm4chee-2.17.1-mysql.zip/download) with [JBOSS 4.2.3.GA](http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.2.3.GA/jboss-4.2.3.GA.zip/download), see the installation [manual](http://www.dcm4che.org/confluence/display/ee2/Installation). See this [thread](https://groups.google.com/forum/?hl=en&fromgroups=#!topic/dcm4che/I-99m7p4N4I) on the dcm4che Google group and the issue [#1](https://github.com/ivmartel/dwv/issues/1).
 
 To setup DWV: 
- * you need to put a `dwv.war` in the dcm4chee deploy folder `server\default\deploy`. To create the war file type `jar -cvf dwv.war *` at the root of the dwv repository. You can then access it from http://127.0.0.1:8080/dwv/viewers/[mobile|static].
+ * you need to put a `dwv.war` in the dcm4chee deploy folder `server\default\deploy`. To create the war file type `jar -cvf dwv.war *` at the root of the dwv repository. You can then access it from [http://localhost:8080/dwv/viewers/mobile](http://localhost:8080/dwv/viewers/mobile) or [http://localhost:8080/dwv/viewers/static](http://localhost:8080/dwv/viewers/static).
  * copy the weasis-pacs-connector [v4.0.0](http://sourceforge.net/projects/dcm4che/files/Weasis/weasis-pacs-connector/4.0.0/weasis-pacs-connector.war/download) and dcm4chee-web-dwv [v0.1](https://github.com/ivmartel/dcm4chee-web-dwv/releases/download/v0.1/dcm4chee-web-dwv.jar) in the deploy folder
- * From the JMX console http://127.0.0.1:8080/jmx-console :
+ * From the JMX console [http://localhost:8080/jmx-console](http://localhost:8080/jmx-console) :
     * select `service=WebConfig` in the `dcm4chee.web` section,
     * set `WebviewerNames = dwv` (dwv should be in the `InstalledWebViewer`) or `WebviewerNames = ANY`,
     * check that `WebviewerBaseUrl = NONE`,
@@ -41,7 +41,7 @@ See the [dcm4chee users](http://www.dcm4che.org/confluence/pages/viewpage.action
 Dcm4chee installation details:
   * Under Windows7:
     * Mysql provides a bundle including a server: [MySQL Community Server](http://www.mysql.com/downloads/mysql/)
-    * to launch the PACS: start the MySQL56 service and then run the `run.bat` of the `bin` folder, you can then access the web interface at http://127.0.0.1:8080/dcm4chee-web3.
+    * to launch the PACS: start the MySQL56 service and then run the `run.bat` of the `bin` folder, you can then access the web interface at [http://localhost:8080/dcm4chee-web3](http://localhost:8080/dcm4chee-web3).
 
 _Note_: to add data to the dcm4chee database, use (for example) `dcmsnd DCM4CHEE@localhost:11112 data`. The command is part of the [dcm4che2](http://sourceforge.net/projects/dcm4che/files/dcm4che2/) toolkit.
 
@@ -55,7 +55,7 @@ In progress: see issue [#22](https://github.com/ivmartel/dwv/issues/22).
 
 In progress: see [thread](https://groups.google.com/forum/#!topic/orthanc-users/3UpChXyKCHI).
 Usage (for now):
- * Get the list of Orthanc instances from `http://localhost:8042/instances`
+ * Get the list of Orthanc instances from (http://localhost:8042/instances)[http://localhost:8042/instances]
  * Get the OrthancID of the image from `http://localhost:8042/instances/{instance}`
  * Load it with the following url: `index.html?input=http://localhost:8042/instances/{OrthancID}/file`
 
