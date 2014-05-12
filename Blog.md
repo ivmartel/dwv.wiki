@@ -1,3 +1,8 @@
+##I Do Imaging
+DWV now has its entry in [idoimaging](http://idoimaging.com)! See the program [entry](http://idoimaging.com/program/417) and the related blog [post](http://idoimaging.com/blog/?p=401).
+
+*Posted on May 5th, 2014*
+
 ##v0.6.0
 This version brings more flexible and configurable viewers. See for example the new simple viewer on the demo page. All feedback are welcome!
  * View the issues of milestone [0.6.0](https://github.com/ivmartel/dwv/issues?milestone=10&page=1&state=closed)
