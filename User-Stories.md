@@ -24,7 +24,7 @@ The `[dicom root]` part can either be a query (`root?key=value`) or a direct lin
  * `[dicom root]?key0=value00&key1=value10`
  * `[dicom root]?key0=value01&key1=value10`
 
-An optional replace mode (`dwvReplaceMode`) allows to replace the repeated key, the value `void` removing it.
+In the case of local files, the [dicom root] needs to contain the final '/'. An optional replace mode (`dwvReplaceMode`) allows to replace the repeated key, the value `void` removing it.
 
 # UI
 **DWV-URS-UI-001 Web Application**: the application is a web application, a browser without any extensions must be sufficient to run the application. Supported browsers are listed in the [Platform-support](https://github.com/ivmartel/dwv/wiki/Platform-support) wiki page.
