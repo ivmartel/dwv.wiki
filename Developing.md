@@ -52,10 +52,10 @@ You can view html in Eclipse by double clicking on the `index.html` file or righ
 
 Chrome allows to simulate touch events: in the `Developer tools` window, popup the `Drawer` from its button (top right) or press `Esc` and tick `Emulate touch screen` from its `Emulation` tab. Beware that this changes the way Chrome fires events, for example it stops sending `mousemove` events...
 
-For the application behaviour, you have:
+For the application behaviour, check these docs:
  * Firefox OS App Manager: [quick start](https://marketplace.firefox.com/developers/docs/quick_start), [Using the App Manager](https://developer.mozilla.org/en-US/Firefox_OS/Using_the_App_Manager)
- * Firefox [remote debugging](https://developer.mozilla.org/en-US/docs/Tools/Remote_Debugging/Firefox_for_Android)
  * Chrome application: [building your first app](http://developer.chrome.com/apps/first_app.html)
+ * Debugging Firefox for android: [remote](https://developer.mozilla.org/en-US/docs/Tools/Remote_Debugging/Firefox_for_Android) or [local](https://wiki.mozilla.org/Mobile/Fennec/Android/Emulator)
 
 To overcome same origin policy for development, see [requesterror](https://github.com/ivmartel/dwv/wiki/Error-Messages#wiki-requesterror). Server can allowed to be accessed from externals by enabling [cross-origin resource sharing](http://en.wikipedia.org/wiki/Cross-origin_resource_sharing) (CORS). See also [enable-cors.org](http://enable-cors.org/).
 
