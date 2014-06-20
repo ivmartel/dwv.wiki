@@ -56,6 +56,7 @@ For the application behaviour, check these docs:
  * Firefox OS App Manager: [quick start](https://marketplace.firefox.com/developers/docs/quick_start), [Using the App Manager](https://developer.mozilla.org/en-US/Firefox_OS/Using_the_App_Manager)
  * Chrome application: [building your first app](http://developer.chrome.com/apps/first_app.html)
  * Debugging Firefox for android: [remote](https://developer.mozilla.org/en-US/docs/Tools/Remote_Debugging/Firefox_for_Android) or [local](https://wiki.mozilla.org/Mobile/Fennec/Android/Emulator)
+ * Check speed with Google [tools](https://developers.google.com/speed/)
 
 To overcome same origin policy for development, see [requesterror](https://github.com/ivmartel/dwv/wiki/Error-Messages#wiki-requesterror). Server can allowed to be accessed from externals by enabling [cross-origin resource sharing](http://en.wikipedia.org/wiki/Cross-origin_resource_sharing) (CORS). See also [enable-cors.org](http://enable-cors.org/).
 
