@@ -3,15 +3,15 @@ This page lists the platforms that were tested. If yours is not in the list, you
 ## Static
 By static I mean desktops and laptops. The interaction is done with a mouse. Everything should run smoothly on modern machines. The limitations will be caused by the browsers. 
 
-DWV v0.6 should support the same browsers as jquery 2.x ([list](http://jquery.com/browser-support/)) and jquery-ui 1.10.x ([list](http://jqueryui.com/browser-support/)).
+DWV v0.7 should support the same browsers as jquery 2.x ([list](http://jquery.com/browser-support/)) and jquery-ui 1.10.x ([list](http://jqueryui.com/browser-support/)).
 
-Just in case, I tried: 
-![Firefox](http://upload.wikimedia.org/wikipedia/en/thumb/e/e3/Firefox-logo.svg/20px-Firefox-logo.svg.png) Firefox [27.0](https://www.mozilla.org/en-US/firefox/27.0.1/releasenotes/), 
-![Chrome](http://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Google_Chrome_icon_%282011%29.svg/20px-Google_Chrome_icon_%282011%29.svg.png) Google Chrome [33](http://googlechromereleases.blogspot.com.es/2014/02/stable-channel-update-for-chrome-os_24.html), 
+I tried: 
+![Firefox](http://upload.wikimedia.org/wikipedia/en/thumb/e/e3/Firefox-logo.svg/20px-Firefox-logo.svg.png) Firefox [30.0](https://www.mozilla.org/en-US/firefox/30.0/releasenotes/), 
+![Chrome](http://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Google_Chrome_icon_%282011%29.svg/20px-Google_Chrome_icon_%282011%29.svg.png) Google Chrome [35](http://googlechromereleases.blogspot.com.es/2014/06/stable-channel-update.html), 
 ![IE](http://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Internet_Explorer_10_logo.svg/20px-Internet_Explorer_10_logo.svg.png) Microsoft Internet Explorer [11](http://blogs.msdn.com/b/ie/archive/2013/11/07/ie11-for-windows-7-globally-available-for-consumers-and-businesses.aspx), 
 ![Safari](http://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Safari_rounded.svg/20px-Safari_rounded.svg.png) Safari [5.1.7](http://www.apple.com/pr/library/2010/06/07Apple-Releases-Safari-5.html) (no local files load) and 
-![Opera](http://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Opera_browser_logo_2013_vector.svg/20px-Opera_browser_logo_2013_vector.svg.png) Opera [19](http://blogs.opera.com/desktop/2014/01/opera-19-going-stable/).
-All this mainly under Microsoft Windows 7 and Fedora 20 (firefox and chrome). As a general note, it seems the fastest browser for DWV is Google Chrome. Be careful with large mouse moves, then can trigger special select behaviour of the browser.
+![Opera](http://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Opera_browser_logo_2013_vector.svg/20px-Opera_browser_logo_2013_vector.svg.png) Opera [22](http://blogs.opera.com/desktop/2014/06/opera-22-windows-mac-released-today-new-themes-silent-updates/).
+All this mainly under Microsoft Windows 7 and Fedora 20 (firefox and chrome). As a general note, the fastest browser for DWV is Google Chrome. 
 
 Notes:
  * The desktop chrome has the concept of [chrome apps](http://developer.chrome.com/apps/about_apps.html) available from the [chrome webstore](https://chrome.google.com/webstore). DWV can be loaded as such but not from the chrome store, see this [paragraph](http://developer.chrome.com/apps/first_app.html#five) on how to set it up.
@@ -22,9 +22,9 @@ Notes:
 ## Mobile
 By mobile I mean phones and tablets. The interaction is done with one or more fingers. Best user experience with a minimum of a dual core at 1GHz with 1000MB of RAM.
 
-DWV v0.6 should support the same browsers as jquery-mobile 1.4 ([list](http://jquerymobile.com/gbs/1.4/)).
+DWV v0.7 should support the same browsers as jquery-mobile 1.4 ([list](http://jquerymobile.com/gbs/1.4/)).
 
-I mainly tested with Google Chrome and Firefox for Android and iOS Safari. DWV seems to have troubles with the Android Browser and IE mobile. Again, Chrome for Android seems the best choice. 
+I mainly tested with Google Chrome and Firefox for Android and iOS Safari. DWV seems to have troubles with the Android Browser and IE mobile. Chrome for Android is the best choice, this version being very slow on Firefox for Android. 
 
 Notes:
  * [Bookmarks](https://support.mozilla.org/en-US/kb/use-bookmarks-firefox-android) in Firefox for Android.
@@ -36,3 +36,19 @@ Notes:
  * IOS: [general](http://en.wikipedia.org/wiki/IOS), [list of devices](http://en.wikipedia.org/wiki/List_of_iOS_devices)
  * Platform test websites: [saucelabs](https://saucelabs.com/) (free for open source), [browserstack](http://browserstack.com/)
 
+## Previous
+
+### v0.6
+DWV v0.6 should support the same browsers as jquery 2.x ([list](http://jquery.com/browser-support/)) and jquery-ui 1.10.x ([list](http://jqueryui.com/browser-support/)).
+
+Just in case, I tried: 
+![Firefox](http://upload.wikimedia.org/wikipedia/en/thumb/e/e3/Firefox-logo.svg/20px-Firefox-logo.svg.png) Firefox [27.0](https://www.mozilla.org/en-US/firefox/27.0.1/releasenotes/), 
+![Chrome](http://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Google_Chrome_icon_%282011%29.svg/20px-Google_Chrome_icon_%282011%29.svg.png) Google Chrome [33](http://googlechromereleases.blogspot.com.es/2014/02/stable-channel-update-for-chrome-os_24.html), 
+![IE](http://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Internet_Explorer_10_logo.svg/20px-Internet_Explorer_10_logo.svg.png) Microsoft Internet Explorer [11](http://blogs.msdn.com/b/ie/archive/2013/11/07/ie11-for-windows-7-globally-available-for-consumers-and-businesses.aspx), 
+![Safari](http://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Safari_rounded.svg/20px-Safari_rounded.svg.png) Safari [5.1.7](http://www.apple.com/pr/library/2010/06/07Apple-Releases-Safari-5.html) (no local files load) and 
+![Opera](http://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Opera_browser_logo_2013_vector.svg/20px-Opera_browser_logo_2013_vector.svg.png) Opera [19](http://blogs.opera.com/desktop/2014/01/opera-19-going-stable/).
+All this mainly under Microsoft Windows 7 and Fedora 20 (firefox and chrome). As a general note, it seems the fastest browser for DWV is Google Chrome. Be careful with large mouse moves, then can trigger special select behaviour of the browser.
+
+DWV v0.6 should support the same browsers as jquery-mobile 1.4 ([list](http://jquerymobile.com/gbs/1.4/)).
+
+I mainly tested with Google Chrome and Firefox for Android and iOS Safari. DWV seems to have troubles with the Android Browser and IE mobile. Again, Chrome for Android seems the best choice. 
