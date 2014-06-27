@@ -1,6 +1,8 @@
-I recommend using Eclipse to develop dwv. Eclipse has plugins for javascript development (in the WebTools) that ease the code writing. Git, the version control used for dwv, is directly integrated in the IDE either by default or via a plugin (EGit). Eclipse project settings are available from the source root folder. These tips were made for Eclipse Luna (4.4, 06/2014), Kepler (4.3, 06/2013) and Juno (4.2, 06/2012).
+I recommend using Eclipse to develop dwv. Eclipse has plugins for javascript development (in the WebTools) that ease the code writing. Git, the version control used for dwv, is directly integrated in the IDE either by default or via a plugin (EGit). Eclipse project settings are available from the source root folder. 
 
 ## Eclipse
+
+These tips were made for Eclipse Luna (4.4, 06/2014), Kepler (4.3, 06/2013) and Juno (4.2, 06/2012).
 
 ### Set up
 
