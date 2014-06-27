@@ -5,12 +5,16 @@ I recommend using Eclipse to develop dwv. Eclipse has plugins for javascript dev
 ### Set up
 
 * First download Eclipse Classic from [[http://www.eclipse.org/downloads/]],
-* For Eclipse Kepler:
- * Install the `JavaScript Development Tools` from the `Web, XML, JavaEE and OSGi Entreprise Development` section by typing [[http://download.eclipse.org/releases/kepler/]] in the `Help > Install New Software...` (optionally add the `Eclipse Web Developer Tools` for editing html),,
+* For Eclipse Luna and Kepler:
+ * In the `Help > Install New Software...`, `Work with` either [[http://download.eclipse.org/releases/luna/]] or [[http://download.eclipse.org/releases/kepler/]]
+ * Check and install the `JavaScript Development Tools` from the `Web, XML, JavaEE and OSGi Entreprise Development` section (optionally add the `Eclipse Web Developer Tools` for editing html),
 * For Eclipse Juno:
- * Install the [[EGit|http://www.eclipse.org/egit]] extensions by typing [[http://download.eclipse.org/egit/updates]] in the `Help > Install New Software...` (selecting only `Eclipse EGit` is sufficient),
- * Install the `JavaScript Development Tools` from `The Eclipse Web Tools Platform (WTP)` extensions by typing [[http://download.eclipse.org/webtools/repository/juno/]] in the `Help > Install New Software...` (optionally add the `Web Page Editor (Optional)` for editing html),
-* Install the [JSHint](http://www.jshint.com/) [eclipse plugin](http://github.eclipsesource.com/jshint-eclipse/) with this install link: [[http://github.eclipsesource.com/jshint-eclipse/updates/]]. Error messages are explained at [[http://jslinterrors.com/]].
+ * In the `Help > Install New Software...`, `Work with` [[http://download.eclipse.org/egit/updates]]
+ * Check and install the [[EGit|http://www.eclipse.org/egit]] extensions (selecting only `Eclipse EGit` is sufficient),
+ * In the `Help > Install New Software...`, `Work with` [[http://download.eclipse.org/webtools/repository/juno/]]
+ * Check and install the `JavaScript Development Tools` from `The Eclipse Web Tools Platform (WTP)` extensions (optionally add the `Web Page Editor (Optional)` for editing html),
+* In the `Help > Install New Software...`, `Work with` [[http://github.eclipsesource.com/jshint-eclipse/updates/]]
+* Check and install the [JSHint](http://www.jshint.com/) [eclipse plugin](http://github.eclipsesource.com/jshint-eclipse/). Error messages are explained at [[http://jslinterrors.com/]].
 
 ### Download the code
 
