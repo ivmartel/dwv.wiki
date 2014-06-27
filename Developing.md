@@ -1,15 +1,15 @@
-I recommend using Eclipse to develop dwv. Eclipse has plugins for javascript development (in the WebTools) that ease the code writing. Git, the version control used for dwv, is directly integrated in the IDE either by default or via a plugin (EGit). Eclipse project settings are available from the source root folder. These tips were made for Eclipse Juno (4.2, 06/2012) and Kepler (4.3, 06/2013).
+I recommend using Eclipse to develop dwv. Eclipse has plugins for javascript development (in the WebTools) that ease the code writing. Git, the version control used for dwv, is directly integrated in the IDE either by default or via a plugin (EGit). Eclipse project settings are available from the source root folder. These tips were made for Eclipse Luna (4.4, 06/2014), Kepler (4.3, 06/2013) and Juno (4.2, 06/2012).
 
 ## Eclipse
 
 ### Set up
 
 * First download Eclipse Classic from [[http://www.eclipse.org/downloads/]],
+* For Eclipse Kepler:
+ * Install the `JavaScript Development Tools` from the `Web, XML, JavaEE and OSGi Entreprise Development` section by typing [[http://download.eclipse.org/releases/kepler/]] in the `Help > Install New Software...` (optionally add the `Eclipse Web Developer Tools` for editing html),,
 * For Eclipse Juno:
  * Install the [[EGit|http://www.eclipse.org/egit]] extensions by typing [[http://download.eclipse.org/egit/updates]] in the `Help > Install New Software...` (selecting only `Eclipse EGit` is sufficient),
  * Install the `JavaScript Development Tools` from `The Eclipse Web Tools Platform (WTP)` extensions by typing [[http://download.eclipse.org/webtools/repository/juno/]] in the `Help > Install New Software...` (optionally add the `Web Page Editor (Optional)` for editing html),
-* For Eclipse Kepler:
- * Install the `JavaScript Development Tools` from the `Web, XML, JavaEE and OSGi Entreprise Development` section by typing [[http://download.eclipse.org/releases/kepler/]] in the `Help > Install New Software...` (optionally add the `Eclipse Web Developer Tools` for editing html),,
 * Install the [JSHint](http://www.jshint.com/) [eclipse plugin](http://github.eclipsesource.com/jshint-eclipse/) with this install link: [[http://github.eclipsesource.com/jshint-eclipse/updates/]]. Error messages are explained at [[http://jslinterrors.com/]].
 
 ### Download the code
