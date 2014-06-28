@@ -1,3 +1,12 @@
+##v0.7.0
+This version brings editable/undo-redoable/more stable shapes thanks to kineticjs. Connection to dcm4chee PACS is also now possible.
+
+ * View the issues of milestone [0.7.0](https://github.com/ivmartel/dwv/issues?milestone=7&page=1&state=closed)
+ * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.7.0) page. 
+ * Read the [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
+
+*Posted on June 28, 2014*
+
 ##I Do Imaging
 DWV now has its entry in [idoimaging](http://idoimaging.com)! See the program [entry](http://idoimaging.com/program/417) and the related blog [post](http://idoimaging.com/blog/?p=401).
 
