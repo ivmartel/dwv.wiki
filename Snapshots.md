@@ -2,7 +2,7 @@
 
 _Snapshot of dwv 'mobile' (v0.6.0) in Chrome 31 on a Sony Xperia with Android 4.1.2._
 
-<a href="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.6.0.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.6.0.png" height="50%" width="50%"/></a>
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.6.0-static.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.6.0-static.png" height="50%" width="50%"/></a>
 
 _Snapshot of dwv 'static' (v0.6.0) in Firefox 27 under Microsoft Windows7._
 
@@ -10,7 +10,7 @@ _Snapshot of dwv 'static' (v0.6.0) in Firefox 27 under Microsoft Windows7._
 
 _Snapshot of dwv 'mobile' (v0.5.1) in Firefox 26 on a Sony Xperia with Android 4.1.2._
 
-<a href="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.5.1.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.5.1.png" height="50%" width="50%"/></a>
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.5.1-static.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.5.1-static.png" height="50%" width="50%"/></a>
 
 _Snapshot of dwv 'static' (v0.5.1) in Firefox 26 under Microsoft Windows7._
 
@@ -18,7 +18,7 @@ _Snapshot of dwv 'static' (v0.5.1) in Firefox 26 under Microsoft Windows7._
 
 _Snapshot of dwv 'mobile' (v0.5.0) in Chrome 31 on a Wiko with Android 4.1.2._
 
-<a href="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.5.0.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.5.0.png" height="50%" width="50%"/></a>
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.5.0-static.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.5.0-static.png" height="50%" width="50%"/></a>
 
 _Snapshot of dwv 'static' (v0.5.0) in Chrome 31 under Microsoft Windows7._
 
@@ -26,7 +26,7 @@ _Snapshot of dwv 'static' (v0.5.0) in Chrome 31 under Microsoft Windows7._
 
 _Snapshot of dwv 'mobile' (v0.4.0) in Firefox on a Sony [Xperia J](http://en.wikipedia.org/wiki/Sony_Xperia_J) with Android 4.1.2._
 
-<a href="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.4.0.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.4.0.png" height="50%" width="50%"/></a>
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.4.0-static.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.4.0-static.png" height="50%" width="50%"/></a>
 
 _Snapshot of dwv 'static' (v0.4.0) in Chrome 29 under Microsoft Windows7._
 
@@ -34,19 +34,19 @@ _Snapshot of dwv 'static' (v0.4.0) in Chrome 29 under Microsoft Windows7._
 
 _Snapshot of dwv 'mobile' (v0.3) in Chrome on a Galaxy Nexus with Android 4.0.4._
 
-<a href="https://github.com/ivmartel/dwv/wiki/images/dwv_mobile-v0.3.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_mobile-v0.3.png" height="25%" width="25%"/></a>
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.3-mobile.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.3-mobile.png" height="25%" width="25%"/></a>
 
 _Snapshot of dwv 'mobile' (v0.3) in Chrome 26 under Linux Fedora 18._
 
-<a href="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.3.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.3.png" height="50%" width="50%"/></a>
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.3-static.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.3-static.png" height="50%" width="50%"/></a>
 
 _Snapshot of dwv 'static' (v0.3) in Firefox 20 under Linux Fedora 18._
 
-<a href="https://github.com/ivmartel/dwv/wiki/images/dwv_mobile-v0.2.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_mobile-v0.2.png" height="25%" width="25%"/></a>
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.2-mobile.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.2-mobile.png" height="25%" width="25%"/></a>
 
 _Snapshot of dwv 'mobile' (v0.2) in Chrome 22 under Microsoft Windows7._
 
-<a href="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.2.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv_static-v0.2.png" height="50%" width="50%"/></a>
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.2-static.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.2-static.png" height="50%" width="50%"/></a>
 
 _Snapshot of dwv 'static' (v0.2) in Chrome 22 under Microsoft Windows7._
 
