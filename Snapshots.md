@@ -1,3 +1,7 @@
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.7.0-static.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.7.0-static.png" height="50%" width="50%"/></a>
+
+_Snapshot of dwv 'static' (v0.7.0) in Firefox 30 under Linux Fedora 20._
+
 <a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.6.0-sony_xperia-android412.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.6.0-sony_xperia-android412.png" height="25%"  width="25%"/></a>
 
 _Snapshot of dwv 'mobile' (v0.6.0) in Chrome 31 on a Sony Xperia with Android 4.1.2._
