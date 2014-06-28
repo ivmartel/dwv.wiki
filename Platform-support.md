@@ -24,7 +24,7 @@ By mobile I mean phones and tablets. The interaction is done with one or more fi
 
 DWV v0.7 should support the same browsers as jquery-mobile 1.4 ([list](http://jquerymobile.com/gbs/1.4/)).
 
-I mainly tested with Google Chrome and Firefox for Android and iOS Safari. DWV seems to have troubles with the Android Browser and IE mobile. Chrome for Android is the best choice, this version being very slow on Firefox for Android (see issue #101). 
+I mainly tested with Google Chrome and Firefox for Android and iOS Safari. DWV seems to have troubles with the Android Browser and IE mobile. Chrome for Android is the best choice, this version being very slow on Firefox for Android (see issue [#101](https://github.com/ivmartel/dwv/issues/101)). 
 
 Notes:
  * [Bookmarks](https://support.mozilla.org/en-US/kb/use-bookmarks-firefox-android) in Firefox for Android.
