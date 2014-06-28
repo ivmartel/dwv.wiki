@@ -1,3 +1,7 @@
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.7.0-bq_fnac_3-android422.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.7.0-bq_fnac_3-android422.png" height="25%"  width="25%"/></a>
+
+_Snapshot of dwv 'mobile' (v0.7.0) in Chrome 35 on a BQ Fnac 3.0 with Android 4.2.2._
+
 <a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.7.0-static.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.7.0-static.png" height="50%" width="50%"/></a>
 
 _Snapshot of dwv 'static' (v0.7.0) in Firefox 30 under Linux Fedora 20._
