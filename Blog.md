@@ -8,7 +8,7 @@ This version brings editable/undo-redoable/more stable shapes thanks to kineticj
 *Posted on June 28, 2014*
 
 ##I Do Imaging
-DWV now has its entry in [idoimaging](http://idoimaging.com)! See the program [entry](http://idoimaging.com/program/417) and the related blog [post](http://idoimaging.com/blog/?p=401). There is even a dcm4chee PACS (server)[http://data.idoimaging.com:8080/dcm4chee-web3/] set up from which you can launch DWV (user: guest, pass: guest). 
+DWV now has its entry in [idoimaging](http://idoimaging.com)! See the program [entry](http://idoimaging.com/program/417) and the related blog [post](http://idoimaging.com/blog/?p=401). There is even a dcm4chee PACS [server](http://data.idoimaging.com:8080/dcm4chee-web3/) set up from which you can launch DWV (user: guest, pass: guest). 
 
 *Posted on May 5th, 2014*
 
