@@ -49,6 +49,7 @@ For Meshes or more:
  * [ORS Visual Web](http://www.theobjects.com/en/products/web/index.php) from [ORS](http://www.theobjects.com) (Canada)
  * [Vue Motion](http://www.carestream.com/vue-motion.html) by [Carestream](http://www.carestream.com) (USA). First FDA approved in 2011, see the imedicalapps [test](http://www.imedicalapps.com/2011/12/review-vue-motion-medical-image-viewer/).
  * [VitreaView](http://www.vitalimages.com/solutions/universal-viewing) from [Vital Images](http://www.vitalimages.com) (US, part of Toshiba medical)
+ * Viewer from [DicomGrid](http://www.dicomgrid.com) (Phoenix)
  * [MedXT](https://www.medxt.com/) (California)
 
 For Meshes or more:
@@ -69,7 +70,6 @@ For Meshes or more:
  * [iClarity](http://icrcompany.com/PACS/iclarity.html) from [ICR](http://icrcompany.com/) (St. Torrance, California, US). Tech: **?**
  * [j4care-viewer](http://www.j4care.com/Products/J4Care%20Viewer) from [j4care](http://www.j4care.com) (Austria). Tech: **?**
  * [VisionX](http://www.green-bamboo.com/template_2s.asp?id=26) from [Green Bamboo](http://www.green-bamboo.com). Tech: **Java**
- * Viewer from [DicomGrid](http://www.dicomgrid.com) (Phoenix). Tech: **?**
  * Viewer from [Millensys](http://www.millensys.com) (Cairo). Tech: **?**
  * [MedViewer](http://www.medicalexchangemedting.com/products/products-overview/#cont3) from [MedTing](http://www.medicalexchangemedting.com/) (Mallorca, also [c2ctsis](http://www.c2ctsis.com/)): [try](http://medting.com). Tech: **Flash**
  * Siemens Syngo.via [WebViewer](http://www.healthcare.siemens.com/medical-imaging-it/syngoviaspecialtopics/syngovia-webviewer?stc=wwhim800608), [demo](http://www.healthcare.siemens.com/medical-imaging-it/syngoviaspecialtopics/syngovia-webviewer/webviewer) (done by HIPGraphics??). Tech: **?**
