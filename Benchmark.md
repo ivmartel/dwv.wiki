@@ -48,9 +48,9 @@ For Meshes or more:
  * [Cleome](http://clearcanvas.ca/Products/Cleome/tabid/528/Default.aspx) from [ClearCanvas](http://clearcanvas.ca) (Canada)
  * [ORS Visual Web](http://www.theobjects.com/en/products/web/index.php) from [ORS](http://www.theobjects.com) (Canada)
  * [Vue Motion](http://www.carestream.com/vue-motion.html) by [Carestream](http://www.carestream.com) (USA). First FDA approved in 2011, see the imedicalapps [test](http://www.imedicalapps.com/2011/12/review-vue-motion-medical-image-viewer/).
- * [VitreaView](http://www.vitalimages.com/solutions/universal-viewing) from [Vital Images](http://www.vitalimages.com) (US, part of Toshiba medical)
+ * [VitreaView](http://www.vitalimages.com/solutions/universal-viewing) from [Vital Images](http://www.vitalimages.com) (Minnesota, part of Toshiba medical)
  * Viewer from [DicomGrid](http://www.dicomgrid.com) (Phoenix)
- * [MedXT](https://www.medxt.com/) (California)
+ * [MedXT](https://www.medxt.com/) (San Francisco)
 
 For Meshes or more:
  * [Visiblepatient](http://visiblepatient.eu/) from [IRCAD](http://www.ircad.fr/), Strasbourg, France
