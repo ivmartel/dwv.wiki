@@ -57,5 +57,5 @@ In progress: see [thread](https://groups.google.com/forum/#!topic/orthanc-users/
 Usage (for now):
  * Get the list of Orthanc instances from [http://localhost:8042/instances](http://localhost:8042/instances)
  * Get the `ID` of the instance from `http://localhost:8042/instances/{instance}`
- * Load it with the following url: `index.html?input=http://localhost:8042/instances/{OrthancID}/file`
+ * Load it in DWV with the following url: `index.html?input=http://localhost:8042/instances/{OrthancID}/file`
 
