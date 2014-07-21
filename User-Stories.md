@@ -34,9 +34,9 @@ Note that the current URL size limit of modern browsers is around 2000 character
 <wado_query wadoURL="http://localhost:8080/wado">
   <Patient PatientID="VafMYPDf">
     <Study StudyInstanceUID="2.16.840.1.113669.632.20.1211.10000322126">
-      <Series SeriesInstanceUID="1.3.12.2.1107.5.2.31.30222.30000006100606325120300005943">
-        <Instance SOPInstanceUID="1.3.12.2.1107.5.2.31.30222.30000006100606325120300006058" />
-        <Instance SOPInstanceUID="1.3.12.2.1107.5.2.31.30222.30000006100606325120300006176" />
+      <Series SeriesInstanceUID="1.3.12.2.1107.5.2.31.30222.6100606325120300005943">
+        <Instance SOPInstanceUID="1.3.12.2.1107.5.2.31.30222.6100606325120300006058" />
+        <Instance SOPInstanceUID="1.3.12.2.1107.5.2.31.30222.6100606325120300006176" />
       </Series>
     </Study>
   </Patient>
