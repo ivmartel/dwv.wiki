@@ -15,7 +15,7 @@ Definitions:
 
 **DWV-URS-IO-004 Remote Image**: The user can load remote image data.
 
-**DWV-URS-IO-005 Multiple data**: The user can load multiple data via a key/value pair mechanism on the url. The scheme is:
+**DWV-URS-IO-005 Multiple data URL**: The user can load multiple data via a key/value pair mechanism on the url. The scheme is:
 
 `[dwv root]?input=urlencode( [dicom root]?key0=value00&key0=value01&key1=value10 )`
 
@@ -25,6 +25,25 @@ The `[dicom root]` part can either be a query (`root?key=value`) or a direct lin
  * `[dicom root]?key0=value01&key1=value10`
 
 In the case of local files, the [dicom root] needs to contain the final '/'. An optional replace mode (`dwvReplaceMode`) allows to replace the repeated key, the value `void` removing it.
+
+Note that the current URL size limit of modern browsers is around 2000 characters (see [ref](http://stackoverflow.com/questions/417142/what-is-the-maximum-length-of-a-url-in-different-browsers)).
+
+**DWV-URS-IO-005 Multiple data Manifest**: The user can load multiple data via an XML manifest file. The manifest structure is the one used by the Weasis PACS connector of dcm4chee (see [link](http://www.dcm4che.org/confluence/display/WEA/How+to+launch+Weasis+from+any+environments) and [schema](https://github.com/nroduit/Weasis/blob/master/weasis-dicom/weasis-dicom-explorer/src/main/resources/config/wado_query.xsd)). The minimum information needed is:
+
+```xml
+<wado_query wadoURL="http://localhost:8080/wado">
+  <Patient PatientID="VafMYPDf">
+    <Study StudyInstanceUID="2.16.840.1.113669.632.20.1211.10000322126">
+      <Series SeriesInstanceUID="1.3.12.2.1107.5.2.31.30222.30000006100606325120300005943">
+        <Instance SOPInstanceUID="1.3.12.2.1107.5.2.31.30222.30000006100606325120300006058" />
+        <Instance SOPInstanceUID="1.3.12.2.1107.5.2.31.30222.30000006100606325120300006176" />
+      </Series>
+    </Study>
+  </Patient>
+</wado_query>
+```
+
+Only the first series of the first study of the first patient will be loaded.
 
 # UI
 **DWV-URS-UI-001 Web Application**: the application is a web application, a browser without any extensions must be sufficient to run the application. Supported browsers are listed in the [Platform-support](https://github.com/ivmartel/dwv/wiki/Platform-support) wiki page.
