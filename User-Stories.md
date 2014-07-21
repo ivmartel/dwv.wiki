@@ -28,7 +28,7 @@ In the case of local files, the [dicom root] needs to contain the final '/'. An 
 
 Note that the current URL size limit of modern browsers is around 2000 characters (see [ref](http://stackoverflow.com/questions/417142/what-is-the-maximum-length-of-a-url-in-different-browsers)).
 
-**DWV-URS-IO-005 Multiple data Manifest**: The user can load multiple data via an XML manifest file. The manifest structure is the one used by the Weasis PACS connector of dcm4chee (see [link](http://www.dcm4che.org/confluence/display/WEA/How+to+launch+Weasis+from+any+environments) and [schema](https://github.com/nroduit/Weasis/blob/master/weasis-dicom/weasis-dicom-explorer/src/main/resources/config/wado_query.xsd)). The minimum information needed is:
+**DWV-URS-IO-006 Multiple data Manifest**: The user can load multiple data via an XML manifest file. The manifest structure is the one used by the Weasis PACS connector of dcm4chee (see [link](http://www.dcm4che.org/confluence/display/WEA/How+to+launch+Weasis+from+any+environments) and [schema](https://github.com/nroduit/Weasis/blob/master/weasis-dicom/weasis-dicom-explorer/src/main/resources/config/wado_query.xsd)). The minimum information needed is:
 
 ```xml
 <wado_query wadoURL="http://localhost:8080/wado">
