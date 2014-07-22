@@ -1,3 +1,9 @@
+##Integration with OpenClinica
+
+[Tomas Skripcak](https://github.com/toskrip) made a speech at the [OpenClinica](https://www.openclinica.com/) 2014 Conference last June ([OC14](https://community.openclinica.com/conference/oc14program)) about his work on integrating OpenClinica with different IT systems. One of them is the Conquest PACS using DWV as a web viewer. You can find the presentation [here](https://community.openclinica.com/sites/fileuploads/akaza/cms-community/Tomas%20Skripcak%20-%20Lessons%20learned.pdf).
+
+*Posted on July 22, 2014*
+
 ##v0.7.0
 This version brings editable/undo-redoable/more stable shapes thanks to kineticjs. Connection to dcm4chee PACS is also now possible.
 
