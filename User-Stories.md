@@ -17,18 +17,22 @@ Definitions:
 
 **DWV-URS-IO-005 Multiple data URL**: The user can load multiple data via a key/value pair mechanism on the url. The scheme is:
 
-`[dwv root]?input=urlencode( [dicom root]?key0=value00&key0=value01&key1=value10 )`
+`[dwv root]?input=urlencode('[dicom root]?key0=value00&key0=value01&key1=value10')`
 
 The `[dicom root]` part can either be a query (`root?key=value`) or a direct link (`root/file.png`). If a key is repeated (`key0` in the example above), the url will be split and resolve to the following list:
 
  * `[dicom root]?key0=value00&key1=value10`
  * `[dicom root]?key0=value01&key1=value10`
 
-In the case of local files, the [dicom root] needs to contain the final '/'. An optional replace mode (`dwvReplaceMode`) allows to replace the repeated key, the value `void` removing it.
+In the case of local files, the `[dicom root]` needs to contain the final `/`. An optional replace mode (`dwvReplaceMode`) allows to replace the repeated key, the (default) value `void` removing it.
 
 Note that the current URL size limit of modern browsers is around 2000 characters (see [ref](http://stackoverflow.com/questions/417142/what-is-the-maximum-length-of-a-url-in-different-browsers)).
 
-**DWV-URS-IO-006 Multiple data Manifest**: The user can load multiple data via an XML manifest file. The manifest structure is the one used by the Weasis PACS connector of dcm4chee (see [link](http://www.dcm4che.org/confluence/display/WEA/How+to+launch+Weasis+from+any+environments) and [schema](https://github.com/nroduit/Weasis/blob/master/weasis-dicom/weasis-dicom-explorer/src/main/resources/config/wado_query.xsd)). The minimum information needed is:
+**DWV-URS-IO-006 Multiple data Manifest**: The user can load multiple data via an XML manifest file passed via the url. The scheme is:
+
+`[dwv root]?input=urlencode('[manifest]')&type=manifest`
+
+The manifest structure is the one used by the Weasis PACS connector of dcm4chee (see [link](http://www.dcm4che.org/confluence/display/WEA/How+to+launch+Weasis+from+any+environments) and [schema](https://github.com/nroduit/Weasis/blob/master/weasis-dicom/weasis-dicom-explorer/src/main/resources/config/wado_query.xsd)). The minimum information needed is:
 
 ```xml
 <wado_query wadoURL="http://localhost:8080/wado">
