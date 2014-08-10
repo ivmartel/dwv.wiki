@@ -30,7 +30,7 @@ Note that the current URL size limit of modern browsers is around 2000 character
 
 **DWV-URS-IO-006 Multiple data Manifest**: The user can load multiple data via an XML manifest file passed via the url. The scheme is:
 
-`[dwv root]?input=urlencode('[manifest]')&type=manifest`
+`[dwv root]?input=urlencode('[manifest file]')&type=manifest`
 
 The manifest structure is the one used by the Weasis PACS connector of dcm4chee (see [link](http://www.dcm4che.org/confluence/display/WEA/How+to+launch+Weasis+from+any+environments) and [schema](https://github.com/nroduit/Weasis/blob/master/weasis-dicom/weasis-dicom-explorer/src/main/resources/config/wado_query.xsd)). The minimum information needed is:
 
