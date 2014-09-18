@@ -1,3 +1,12 @@
+##v0.7.1
+This version brings back drawing quantification (yet only measures) and allows for drawings per slice.
+
+ * View the issues of milestone [0.7.1](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.7.1+is%3Aclosed)
+ * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.7.1). 
+ * Read the [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
+
+*Posted on September 18, 2014*
+
 ##Integration with OpenClinica
 
 [Tomas Skripcak](https://github.com/toskrip) made a speech at the [OpenClinica](https://www.openclinica.com/) 2014 Conference last June ([OC14](https://community.openclinica.com/conference/oc14program)) about his work on integrating OpenClinica with different IT systems. One of them is the Conquest PACS using DWV as a web viewer. You can find the presentation [here](https://community.openclinica.com/sites/fileuploads/akaza/cms-community/Tomas%20Skripcak%20-%20Lessons%20learned.pdf).
