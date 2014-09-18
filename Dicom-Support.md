@@ -49,18 +49,19 @@ This list are the modules of interest:
 
 ## Test data
 
- * NEMA [WG04](ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG04): ftp access to different kind of DICOM data with jpeg, jpegls, jpeg2000...
- * Osirixs' [datasets](http://www.osirix-viewer.com/datasets/): a lot of example data sets (all encoded in JPEG2000 transfer syntax),
- * [gdcmData](http://sourceforge.net/apps/mediawiki/gdcm/index.php?title=General_questions#What_is_gdcmData_.3F): repository for their regression dashboard,
+ * [NEMA WG04](ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG04): official jpeg, jpegls and jpeg2000 encoded example data,
+ * [datasets](http://www.osirix-viewer.com/datasets/): jpeg2000 encoded data (from [Osirix](http://www.osirix-viewer.com)),
+ * [gdcmData](http://sourceforge.net/p/gdcm/gdcmdata): all kind of data (from [GDCM](http://sourceforge.net/projects/gdcm/)),
  * [nanodicom](https://github.com/nanodocumet/Nanodicom): see the 'samples' folder of this php DICOM toolkit,
+ * [babymri](http://x.babymri.org/?53320924&.dcm): demo data from the Research Study for Infants (no need to disable web security)
+ * [sample-dicom-images](http://www.aycan.de/lp/sample-dicom-images.html): link list from [AYCAN](http://www.aycan.de) (PACS company),
+ * [1996 RSNA test data](http://erl.wustl.edu/research/dicom/imageindex.html): the Washington University in St. Louis,
+ * [NBIA](https://imaging.nci.nih.gov/): NIH National Biomedical Imaging Archive,
+ * [testdata.zip](http://code.google.com/p/dicompyler/downloads/detail?name=testdata.zip&can=2&q=): DICOM RT data (from [dicompyler](http://code.google.com/p/dicompyler/)),
+ * [imgdisplay_testcases.zip](ftp://dicom.offis.de/pub/dicom/offis/software/mesa_cpi/release_2004/imgdisplay_testcases.zip): display test data (from [Offis](http://dicom.offis.de/)),
+ * [medical data files](http://www.mve.info/Download/): Medical Volume Explorer ([MVE](http://www.mve.info)),
+ * [samples](http://www.santec.lu/project/optimage/samples): phantom data from the Tudor research centre (Luxembourg),
  * [fruits](http://insideinsides.blogspot.com): Magnetic Resonance Imaging of Foods, retrieved some data some time ago, not sure it is still available
- * Demo data from the Research Study for Infants: [babymri](http://x.babymri.org/?53320924&.dcm) (no need to disable web security)
- * See the list of [aycan](http://www.aycan.de/lp/sample-dicom-images.html)
- * Washington University in St. Louis: 1996 RSNA test [datasets](http://erl.wustl.edu/research/dicom/imageindex.html)
- * The National Biomedical Imaging Archive of the NIH: [NBIA](https://imaging.nci.nih.gov/)
- * DICOM RT: [test data](http://code.google.com/p/dicompyler/downloads/detail?name=testdata.zip&can=2&q=) from [dicompyler](http://code.google.com/p/dicompyler/)
- * [Offis](http://dicom.offis.de/) display test [datasets](ftp://dicom.offis.de/pub/dicom/offis/software/mesa_cpi/)
- * [MVE](http://www.mve.info) test [datasets](http://www.mve.info/Download/)
 
 ## Links
  
