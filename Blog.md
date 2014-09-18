@@ -17,7 +17,7 @@ This version brings back drawing quantification (yet only measures) and allows f
 This version brings editable/undo-redoable/more stable shapes thanks to kineticjs. Connection to dcm4chee PACS is also now possible.
 
  * View the issues of milestone [0.7.0](https://github.com/ivmartel/dwv/issues?milestone=7&page=1&state=closed)
- * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.7.0) page. 
+ * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.7.0). 
  * Read the [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
 
 *Posted on June 28, 2014*
@@ -30,7 +30,7 @@ DWV now has its entry in [idoimaging](http://idoimaging.com)! See the program [e
 ##v0.6.0
 This version brings more flexible and configurable viewers. See for example the new simple viewer on the demo page. All feedback are welcome!
  * View the issues of milestone [0.6.0](https://github.com/ivmartel/dwv/issues?milestone=10&page=1&state=closed)
- * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.6.0) page. 
+ * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.6.0). 
  * Read the [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
 
 *Posted on February 24, 2014*
@@ -38,7 +38,7 @@ This version brings more flexible and configurable viewers. See for example the 
 ##v0.5.1
 First patch of the v0.5, this release uses the final jquery mobile version 1.4 and fixes hanging progress for the mobile version.
  * View the issues of milestone [0.5.1](https://github.com/ivmartel/dwv/issues?milestone=9&page=1&state=closed)
- * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.5.1) page. 
+ * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.5.1). 
  * Read the [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
 
 *Posted on January 10, 2014*
@@ -46,14 +46,14 @@ First patch of the v0.5, this release uses the final jquery mobile version 1.4 a
 ##v0.5.0
 This new release adds support for JPEG 2000 DICOM data, uses the HTML application cache for off-line usage, starts some app supports (chrome and firefox OS) and introduces user help.
  * View the issues of milestone [0.5.0](https://github.com/ivmartel/dwv/issues?milestone=6&page=1&state=closed)
- * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.5.0) page. 
+ * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.5.0). 
  * Read the [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
 
 *Posted on December 18, 2013*
 
 ##v0.4.1
 This one did not take long! There was a bug that made dwv not want to run with Internet Explorer (no support for a special array its' using). So for Internet Explorer I use the same code a for v0.3 which is a bit slower...
- * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.4.1) page. 
+ * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.4.1). 
  * Read the [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
 
 *Posted on September 26, 2013*
@@ -62,7 +62,7 @@ This one did not take long! There was a bug that made dwv not want to run with I
 And voila the fourth version! The main new functionality is the support for multi-slice data in multi-files or multi-urls. In terms of development, a lot has happen: continuous integration (see [travis](https://travis-ci.org/ivmartel/dwv)) with code linting, testing, minifying and documentation (see [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)). Github now provides binaries for releases so you can download the release zip file from the release page with everything to run dwv!
  
  * View the issues of milestone [0.4](https://github.com/ivmartel/dwv/issues?milestone=4&page=1&state=closed)
- * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.4.0) page. 
+ * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.4.0). 
  * Read the [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
 
 *Posted on September 24, 2013*
