@@ -24,7 +24,7 @@ The `[dicom root]` part can either be a query (`root?key=value`) or a direct lin
  * `[dicom root]?key0=value00&key1=value10`
  * `[dicom root]?key0=value01&key1=value10`
 
-In the case of local files, the `[dicom root]` needs to contain the final `/`. An optional replace mode (`dwvReplaceMode`) allows to replace the repeated key, the (default) value `void` removing it.
+In the case of local files, the `[dicom root]` needs to contain the final `/`. An optional replace mode (`dwvReplaceMode`) allows to replace the repeated key, the (default) value `key` keeping it.
 
 Note that the current URL size limit of modern browsers is around 2000 characters (see [ref](http://stackoverflow.com/questions/417142/what-is-the-maximum-length-of-a-url-in-different-browsers)).
 
