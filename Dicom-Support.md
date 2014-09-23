@@ -8,8 +8,7 @@ See a quick [list](http://docs.intersystems.com/ens20102/csp/docbook/DocBook.UI.
  * `1.2.840.10008.1.2.1.99`: Deflated Explicit VR - Little Endian -> :x:
  * `1.2.840.10008.1.2.2`: Explicit VR - Big Endian -> :white_check_mark: since v0.2
  * `1.2.840.10008.1.2.4.100`: MPEG2 Image Compression -> :x:
- * `1.2.840.10008.1.2.4.5\*, 6\*, 7\* and 8\*`: JPEG -> :x: 
-  * Tried using [jpg.js](https://github.com/notmasteryet/jpgjs) but it does not recognise JFIF marker FFC1 and FFC3 (see [jpeg](http://www.impulseadventure.com/photo/jpeg-decoder.html) details) which are used in jpeg Lossless data as in (compsamples_jpeg*) from the [nema](ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG04/). See issue [#61](https://github.com/ivmartel/dwv/issues/61).
+ * `1.2.840.10008.1.2.4.5\*, 6\*, 7\* and 8\*`: JPEG -> :x: see issue [#61](https://github.com/ivmartel/dwv/issues/61).
  * `1.2.840.10008.1.2.4.9*`: JPEG 2000 -> :white_check_mark: since v0.5 using 'openjpeg.js' from [j2k.js](https://github.com/kripken/j2k.js), see issue [#62](https://github.com/ivmartel/dwv/issues/62).
  * `1.2.840.10008.1.2.5`: RLE -> :x:
 
