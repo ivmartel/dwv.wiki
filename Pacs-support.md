@@ -5,7 +5,7 @@ Quick summary: [Conquest](#conquest) :white_check_mark:, [dcm4chee](#dcm4chee) :
 ## Conquest 
 [Conquest](http://ingenium.home.xs4all.nl/dicom.html): _"a full featured DICOM server based on the public domain UCDMC DICOM code"_ ([entry](http://www.idoimaging.com/program/183) on idoimaging). License: Public Domain (see [medfloss](http://www.medfloss.org/node/93)).
 
-Tested version: [1.4.17](http://forum.image-systems.biz/viewtopic.php?f=33&t=18892). See this [thread](http://forum.image-systems.biz/viewtopic.php?f=33&t=17196) on the Conquest forum and the issue [#15](https://github.com/ivmartel/dwv/issues/15). 
+Tested version: [1.4.17](http://forum.image-systems.biz/viewtopic.php?f=33&t=18892). See this [thread](http://forum.image-systems.biz/viewtopic.php?f=33&t=17196) on the Conquest forum and the issue [#15](https://github.com/ivmartel/dwv/issues/15). Operational since dwv `v0.3.0`.
 
 To setup DWV, place the `resources/dwv-*.lua` script in the `webserver/viewers` folder and follow the instructions written in the [dwv-static.lua](https://github.com/ivmartel/dwv/blob/master/resources/dwv-static.lua) file.
 
@@ -21,7 +21,7 @@ Conquest installation details:
 ## Dcm4chee
 [dcm4che](http://www.dcm4che.org/): _"DICOM archive and image manager, forming the server side of a PACS system"_ ([entry](http://www.idoimaging.com/program/360) on idoimaging). License: GPL (see [license](http://www.dcm4che.org/confluence/display/proj/license)).
 
-Tested version: [2.17.1-mysql](http://sourceforge.net/projects/dcm4che/files/dcm4chee/2.17.1/dcm4chee-2.17.1-mysql.zip/download) with [JBOSS 4.2.3.GA](http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.2.3.GA/jboss-4.2.3.GA.zip/download), see the installation [manual](http://www.dcm4che.org/confluence/display/ee2/Installation). See this [thread](https://groups.google.com/forum/?hl=en&fromgroups=#!topic/dcm4che/I-99m7p4N4I) on the dcm4che Google group and the issue [#1](https://github.com/ivmartel/dwv/issues/1).
+Tested version: [2.17.1-mysql](http://sourceforge.net/projects/dcm4che/files/dcm4chee/2.17.1/dcm4chee-2.17.1-mysql.zip/download) with [JBOSS 4.2.3.GA](http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.2.3.GA/jboss-4.2.3.GA.zip/download), see the installation [manual](http://www.dcm4che.org/confluence/display/ee2/Installation). See this [thread](https://groups.google.com/forum/?hl=en&fromgroups=#!topic/dcm4che/I-99m7p4N4I) on the dcm4che Google group and the issue [#1](https://github.com/ivmartel/dwv/issues/1). Operational since dwv `v0.7.0`.
 
 To setup DWV: 
  * you need to put a `dwv.war` in the dcm4chee deploy folder `server\default\deploy`. You can download it from the release page (since v0.7) or create it. To create the war file from the sources type `jar -cvf dwv.war *` at the root of the dwv repository. You can then access then it from [http://localhost:8080/dwv/viewers/mobile](http://localhost:8080/dwv/viewers/mobile), [http://localhost:8080/dwv/viewers/static](http://localhost:8080/dwv/viewers/static) or [http://localhost:8080/dwv/viewers/simple](http://localhost:8080/dwv/viewers/simple).
@@ -48,7 +48,7 @@ _Note_: to add data to the dcm4chee database, use (for example) `dcmsnd DCM4CHEE
 ## Orthanc
 [Orthanc](http://www.orthanc-server.com/): _"Orthanc aims at providing a simple, yet powerful standalone DICOM server. Orthanc can turn any computer running Windows or Linux into a DICOM store (in other words, a mini-PACS system). Its architecture is lightweight, meaning that no complex database administration is required, nor the installation of third-party dependencies."_ ([entry](http://www.idoimaging.com/program/409) on idoimaging). License: GPL (see Licensing on the [download](http://www.orthanc-server.com/download.php) page).
 
-Tested version: 0.8.3 and 0.8.4. See this google group [thread](https://groups.google.com/forum/#!topic/orthanc-users/3UpChXyKCHI) and the issue [#110](https://github.com/ivmartel/dwv/issues/110).
+Tested version: 0.8.3 and 0.8.4. See this google group [thread](https://groups.google.com/forum/#!topic/orthanc-users/3UpChXyKCHI) and the issue [#110](https://github.com/ivmartel/dwv/issues/110). Operational since dwv `v0.8.0beta`.
 
 The integration is done via the [DwvExplorer](https://github.com/ivmartel/DwvExplorer), an Orthanc plugin based on the default OrthancExplorer that launches dwv when you preview instances or series. See its [readme](https://github.com/ivmartel/DwvExplorer#dwvexplorer) for build and installation instructions.
 
