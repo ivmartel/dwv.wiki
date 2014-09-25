@@ -1,6 +1,6 @@
 This page details some PACS in which DWV was integrated, this via the Web Access to Dicom Object (WADO) protocol (see [[Dicom Support]]). By integrated, I mean that the PACS would handle the searching and once the data is found would allow the user to launch the viewer. 
 
-Quick summary: [Conquest](#conquest) :white_check_mark:, [dcm4chee](#dcm4chee) :white_check_mark:, [Orthanc](#orthanc) :ballot_box_with_check:, [ClearCanvas](#clearcanvas) :x:.
+Quick summary: [Conquest](#conquest) :white_check_mark:, [dcm4chee](#dcm4chee) :white_check_mark:, [Orthanc](#orthanc) :white_check_mark:, [ClearCanvas](#clearcanvas) :x:.
 
 ## Conquest 
 [Conquest](http://ingenium.home.xs4all.nl/dicom.html): _"a full featured DICOM server based on the public domain UCDMC DICOM code"_ ([entry](http://www.idoimaging.com/program/183) on idoimaging). License: Public Domain (see [medfloss](http://www.medfloss.org/node/93)).
@@ -48,8 +48,11 @@ _Note_: to add data to the dcm4chee database, use (for example) `dcmsnd DCM4CHEE
 ## Orthanc
 [Orthanc](http://www.orthanc-server.com/): _"Orthanc aims at providing a simple, yet powerful standalone DICOM server. Orthanc can turn any computer running Windows or Linux into a DICOM store (in other words, a mini-PACS system). Its architecture is lightweight, meaning that no complex database administration is required, nor the installation of third-party dependencies."_ ([entry](http://www.idoimaging.com/program/409) on idoimaging). License: GPL (see Licensing on the [download](http://www.orthanc-server.com/download.php) page).
 
-In progress: see [thread](https://groups.google.com/forum/#!topic/orthanc-users/3UpChXyKCHI).
-Usage (for now):
+Tested version: 0.8.3 and 0.8.4. See this google group [thread](https://groups.google.com/forum/#!topic/orthanc-users/3UpChXyKCHI) and the issue [#110](https://github.com/ivmartel/dwv/issues/110).
+
+The integration is done via the [DwvExplorer](https://github.com/ivmartel/DwvExplorer), an Orthanc plugin based on the default OrthancExplorer that launches dwv when you preview instances or series. See its [readme](https://github.com/ivmartel/DwvExplorer#dwvexplorer) for build and installation instructions.
+
+Some key urls used in the plugin:
  * Get the list of Orthanc instances from [http://localhost:8042/instances](http://localhost:8042/instances)
  * Get the `ID` of the instance from `http://localhost:8042/instances/{instance}`
  * Load it in DWV with the following url: `index.html?input=http://localhost:8042/instances/{OrthancID}/file`
