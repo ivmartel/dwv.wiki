@@ -52,6 +52,7 @@ For Meshes or more:
  * Viewer from [DicomGrid](http://www.dicomgrid.com) (Phoenix)
  * [MedXT](https://www.medxt.com/) (San Francisco)
  * [ECS Imaging](http://imaging.evolucare.com/PACS-web-hospitalier.html) from [Evolucare](http://imaging.evolucare.com) (France)
+ * [Medimsight](https://www.medimsight.com/) (Madrid, Spain): uses XTK
 
 For Meshes or more:
  * [Visiblepatient](http://visiblepatient.eu/) from [IRCAD](http://www.ircad.fr/), Strasbourg, France
