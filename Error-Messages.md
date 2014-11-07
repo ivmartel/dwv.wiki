@@ -12,11 +12,11 @@ To fix the data you can use tolerant conversion tools such as [gdcm](http://gdcm
 
 Message: `RequestError: An error occurred while retrieving the file: (http) 0.`
 
-The data cannot be accessed, either because it does not exist, there had been a problem while transmitting it or because you do not have access permission to it. One possible reason for permission denial can be related to [Same origin policy](http://en.wikipedia.org/wiki/Same-origin_policy). It forbids pages on different domains to access each others' data. Check your browser log for: 'Cross-Origin Request Blocked' in Firefox or 'No Access-Control-Allow-Origin' in Chrome. For development purposes, browsers do have a switch to allow this:
- * Google Chrome: launch with `--disable-web-security` argument (see the [list](http://peter.sh/experiments/chromium-command-line-switches)),
- * Safari: same switch as Google Chrome `--disable-web-security`,
- * Firefox: in `about:config` set `security.fileuri.strict_origin_policy` to false (see [fileuri.strict_origin_policy](http://kb.mozillazine.org/Security.fileuri.strict_origin_policy)).
+The data cannot be accessed, either because it does not exist, there has been a problem while transmitting it or because you do not have access permission to it. 
 
-If you are accessing local files from the dwv url, you need to allow the browser to do it. 
- * Google Chrome: same as above or launch with '--allow-file-access' argument
- * Firefox: see [links to local pages](http://kb.mozillazine.org/Links_to_local_pages_do_not_work#Firefox_1.5.2C_SeaMonkey_1.0_and_newer)
+One possible reason for permission denial can be related to [Same origin policy](http://en.wikipedia.org/wiki/Same-origin_policy). It forbids pages on different domains to access each others' data. Check your browser log for: 'Cross-Origin Request Blocked' in Firefox or 'No Access-Control-Allow-Origin' in Chrome. DWV should be hosted on the same server as the data or you need to enable Cross-Origin Resource Sharing (CORS), see [enable-cors.org](http://enable-cors.org/) for details.
+
+The same happens when accessing local file(s) from the dwv url. For development purposes, browsers do have a switch to allow this:
+ * Google Chrome: launch with the `--disable-web-security` argument (see the [list](http://peter.sh/experiments/chromium-command-line-switches/#disable-web-security)),
+ * Apple Safari: in Safari preferences, Advanced, tick 'Show Develop menu in menu bar'. Then in the develop menu, tick: 'Disable Local File Restrictions'.
+ * Mozilla Firefox: in `about:config` set `security.fileuri.strict_origin_policy` to false (see [fileuri.strict_origin_policy](http://kb.mozillazine.org/Security.fileuri.strict_origin_policy)).
