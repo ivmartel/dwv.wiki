@@ -1,4 +1,4 @@
-<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.8.0-firefoxos.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.8.0-firefoxos.png" height="25%" width="25%"/></a>
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.8.0-firefoxos20.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.8.0-firefoxos20.png" height="25%" width="25%"/></a>
 
 _Snapshot of dwv 'mobile' (v0.8.0) in Chrome 39 on Firefox OS 2.0._
 
