@@ -1,5 +1,5 @@
 <a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.8.0-static.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.8.0-static_small.png" width="400"/></a>
-<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.8.0-firefoxos.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.8.0-firefoxos_small.png" width="130"/></a>
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.8.0-firefoxos20.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.8.0-firefoxos20_small.png" width="130"/></a>
 
 _Snapshot of dwv v0.8.0: 'static' in Opera 26 under Microsoft Windows 7 and 'mobile' in Firefox OS 2.0._
 
