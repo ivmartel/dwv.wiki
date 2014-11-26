@@ -1,7 +1,7 @@
 ##v0.8.0
 This release brings compatibility with the [Orthanc](http://www.orthanc-server.com) PACS via a dedicated plugin: [DwvExplorer](https://github.com/ivmartel/DwvExplorer). Beware if you are loading local files via a url, the scheme has changed, you need to use a special repeated key: `file` (see [User-Stories](https://github.com/ivmartel/dwv/wiki/User-Stories) and issue [111](https://github.com/ivmartel/dwv/issues/111)). This release also brings drag and drop support.
 
- * View the issues of milestone [0.8.0](https://github.com/ivmartel/dwv/issues?milestone%3A0.8.0+is%3Aclosed)
+ * View the issues of milestone [0.8.0](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.8.0)
  * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.8.0). 
  * Read the [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
 
