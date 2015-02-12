@@ -7,5 +7,5 @@ and [stable](http://ivmartel.github.io/dwv/demo/stable/doc/).
 
 Some fiddles for you to play:
  * DWV [Basic](http://jsfiddle.net/ivmartel/LteeL0gf/): the simplest DICOM display example!
- * DICOM parser [example #1](http://jsfiddle.net/ivmartel/v2j2n6pc/): parse DICOM data and display a tag.
+ * DICOM [parser example #1](http://jsfiddle.net/ivmartel/v2j2n6pc/): parse DICOM data and display a tag.
  * to be continued... 
