@@ -1,0 +1,10 @@
+## Documentation
+
+The latest code documentation can be found there: [trunk](http://ivmartel.github.io/dwv/demo/trunk/doc/)
+and [stable](http://ivmartel.github.io/dwv/demo/stable/doc/).
+
+## Fiddle
+
+Some fiddles for you to play:
+ * [Basic](http://jsfiddle.net/ivmartel/LteeL0gf/): the simplest DICOM display example!
+ * to be continued... 
