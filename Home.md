@@ -19,6 +19,7 @@ Demos can be found here: http://ivmartel.github.io/dwv/
 * [[Error Messages]]: possible errors of the application and how to overcome them
 
 ## Development Documentation
+* [[API]]: dwv's application program interface
 * [[Standards]]: standards I try to follow
 * [[Roadmap]]: ideas for the future
 * [[Benchmark]]: similar initiatives
