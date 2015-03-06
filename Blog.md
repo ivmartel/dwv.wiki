@@ -1,3 +1,12 @@
+##v0.9.0
+At last a simple API to set up the app! Allowed me to create a new test page in [tests/pacs/data](https://github.com/ivmartel/dwv/blob/master/tests/pacs/data/index.html) to check the DICOM loading. And also to create cool js fiddles, see the links on new [[API]] wiki page. The scroll tools has been promoted and a new protractor tool has been added. The release adds support for DICOM per slice rescale slope and intercept.
+
+ * View the issues of milestone [0.9.0](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.9.0)
+ * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.9.0). 
+ * Read the [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
+
+*Posted on March 3rd, 2015*
+
 ##v0.8.0
 This release brings compatibility with the [Orthanc](http://www.orthanc-server.com) PACS via a dedicated plugin: [DwvExplorer](https://github.com/ivmartel/DwvExplorer). Beware if you are loading local files via a url, the scheme has changed, you need to use a special repeated key: `file` (see [User-Stories](https://github.com/ivmartel/dwv/wiki/User-Stories) and issue [111](https://github.com/ivmartel/dwv/issues/111)). This release also brings drag and drop support.
 
