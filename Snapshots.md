@@ -1,6 +1,14 @@
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.9.0-firefoxos20.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.9.0-firefoxos20.png" height="25%" width="25%"/></a>
+
+_Snapshot of dwv 'mobile' (v0.9.0) on Firefox OS 2.0._
+
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.9.0-simple.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.9.0-simple.png" height="50%" width="50%"/></a>
+
+_Snapshot of dwv 'static' (v0.9.0) in Chrome 41 under Microsoft Windows 7._
+
 <a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.8.0-firefoxos20.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.8.0-firefoxos20.png" height="25%" width="25%"/></a>
 
-_Snapshot of dwv 'mobile' (v0.8.0) in Chrome 39 on Firefox OS 2.0._
+_Snapshot of dwv 'mobile' (v0.8.0) on Firefox OS 2.0._
 
 <a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.8.0-static.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.8.0-static.png" height="50%" width="50%"/></a>
 
