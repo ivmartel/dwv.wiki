@@ -24,8 +24,10 @@ Other ideas:
 ## Open source medical
 
  * Distribution related: [debian-med](http://www.debian.org/devel/debian-med/) ([imaging](https://wiki.debian.org/DebianMedImaging) and [imaging packages](http://debian-med.alioth.debian.org/tasks/imaging)), [fedora-med](http://fedoraproject.org/wiki/SIGs/FedoraMedical) ([imaging](http://fedoraproject.org/wiki/Medical_Imaging)), [ubuntu-med](http://ubuntuguide.org/wiki/Ubuntu-Med_FAQ), [opensuse-med](http://en.opensuse.org/Portal:Medical) (last update 2010)
- * [gnumed](http://wiki.gnumed.de/bin/view/Gnumed): open patient record
- * [gnu health](http://health.gnu.org/): free health and hospital information system. Uses viewers like [Ginkgo](http://ginkgo-cadx.com) or [Aeskulap](http://aeskulap.nongnu.org/) ([ref](http://opensource.com/health/13/3/interview-luis-falcon-gnu-health))
+ * Hospital Information systems / Patient record:
+   * [gnumed](http://wiki.gnumed.de/bin/view/Gnumed): open patient record
+   * [gnu health](http://health.gnu.org/): free health and hospital information system. Uses viewers like [Ginkgo](http://ginkgo-cadx.com) or [Aeskulap](http://aeskulap.nongnu.org/) ([ref](http://opensource.com/health/13/3/interview-luis-falcon-gnu-health))
+   * [OpenMRS](http://openmrs.org/): has a [radiology module](https://wiki.openmrs.org/display/docs/Radiology+Module+with+dcm4chee) using dcm4chee + weasis/ovyiam
  * Lists: [medfloss](http://www.medfloss.org), [wikipedia](http://en.wikipedia.org/wiki/List_of_open-source_healthcare_software)
  * [Cenatic](http://www.cenatic.es/) (for Spain, not only medical)
 
