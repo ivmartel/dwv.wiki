@@ -77,6 +77,7 @@ For Meshes or more:
  * Siemens Syngo.via [WebViewer](http://www.healthcare.siemens.com/medical-imaging-it/syngoviaspecialtopics/syngovia-webviewer?stc=wwhim800608), [demo](http://www.healthcare.siemens.com/medical-imaging-it/syngoviaspecialtopics/syngovia-webviewer/webviewer) (done by HIPGraphics??). Tech: **?**
  * [HeartIT](http://www.heartit.com/) WebPAX (North Carolina). Tech: **?** (zero footprint)
  * [Infinitt](http://www.infinitt.com) mobile viewer (Corea).  Tech: **?**
+ * [Thales](https://www.thalesgroup.com/en/microwave-imaging-sub-systems/digital-radiography-1) EZ2GO ([video](https://www.youtube.com/watch?v=Vu4JWBWoKjE)).
 
 Android: [results](https://play.google.com/store/search?q=dicom&c=apps) for searching "DICOM" on Google play. Not much help from the Apple app store in the medical section. [imedicalapps](http://www.imedicalapps.com) makes regular top apps lists.
 
