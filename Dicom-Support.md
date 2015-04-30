@@ -20,7 +20,7 @@ See a quick [list](http://www.medicalconnections.co.uk/kb/Photometric_Interpreta
  * `YBR` -> :x:
 
 ## Data elements
-All Value Representations (VR) should be supported. See a [quick list](http://www.dicomtags.com/vrs), the [definition](http://www.dabsoft.ch/dicom/5/6.2/) or an [example](http://www.leadtools.com/help/leadtools/v18/dicom/api/ltcommon/introdes.htm).
+All [Value Representations](http://www.dabsoft.ch/dicom/5/6.2/) (VR) should be supported.
 
 ## WADO
 Web Access to Dicom persistent Objects (WADO): [Part 18](http://medical.nema.org/Dicom/2011/11_18pu.pdf) of 2011. Data URL can be provided in the DWV URL using `?input=` since <font color="green">v0.3</font>.
