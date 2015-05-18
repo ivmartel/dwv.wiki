@@ -7,6 +7,11 @@ At last a simple API to set up the app! Allowed me to create a new test page in 
 
 *Posted on March 3rd, 2015*
 
+##VeNOS
+VeNOS, a Vendor Neutral Open Source DICOM Solution for Cloud-based Medical Image Sharing based on DWV was presented at this RSNA: see the [abstract](http://archive.rsna.org/2014/14006020.html) and the AuntMinnie [interview](http://www.auntminnie.com/index.aspx?sec=road&sub=pac_2014&pag=dis&itemId=108972).
+
+*Posted on November 30, 2014*
+
 ##v0.8.0
 This release brings compatibility with the [Orthanc](http://www.orthanc-server.com) PACS via a dedicated plugin: [DwvExplorer](https://github.com/ivmartel/DwvExplorer). Beware if you are loading local files via a url, the scheme has changed, you need to use a special repeated key: `file` (see [User-Stories](https://github.com/ivmartel/dwv/wiki/User-Stories) and issue [111](https://github.com/ivmartel/dwv/issues/111)). This release also brings drag and drop support.
 
