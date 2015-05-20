@@ -1,3 +1,8 @@
+##Web Medical Image Atlas
+Students from the Universidad Nacional Abierta y a Distancia of Bogotá published a paper about a [Open-Access Web-based Medical Image Atlas](http://www.sci.unal.edu.co/scielo.php?script=sci_arttext&pid=S1794-24702014000200003&lng=es&nrm=iso) using DWV.
+
+*Posted on May 5th, 2015*
+
 ##v0.9.0
 At last a simple API to set up the app! Allowed me to create a new test page in [tests/pacs/data](https://github.com/ivmartel/dwv/blob/master/tests/pacs/data/index.html) to check the DICOM loading. And also to create cool js fiddles, see the links on new [[API]] wiki page. The scroll tools has been promoted and a new protractor tool has been added. The release adds support for DICOM per slice rescale slope and intercept.
 
