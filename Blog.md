@@ -1,3 +1,12 @@
+##v0.10.0
+Speeding up things! The parser gets a boost by avoiding some non needed copy of data and using a new JPEG2000 decoder. DICOM sequences get a better support. Adding optional event subscribing and simple state save as json.
+
+ * View the issues of milestone [0.10.0](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.10.0)
+ * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.10.0). 
+ * Read the [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
+
+*Posted on May 27th, 2015*
+
 ##Web Medical Image Atlas
 Students from the Universidad Nacional Abierta y a Distancia of Bogotá published a paper about a [Open-Access Web-based Medical Image Atlas](http://www.sci.unal.edu.co/scielo.php?script=sci_arttext&pid=S1794-24702014000200003&lng=es&nrm=iso) using DWV.
 
