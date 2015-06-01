@@ -1,3 +1,6 @@
+##DICOM viewers review
+DWV is among the 5 DICOM Viewers for any practice ([link](http://technologyadvice.com/medical/blog/5-dicom-viewers/)), according to technologyadvice.com.
+
 ##v0.10.0
 Speeding up things! The parser gets a boost by avoiding some non needed copy of data and using a new JPEG2000 decoder. DICOM sequences get a better support. Adding optional event subscribing and simple state save as json.
 
