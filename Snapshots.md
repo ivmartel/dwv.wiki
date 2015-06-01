@@ -1,4 +1,4 @@
-<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.10.0-simple.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.10.0-simple.png" height="25%" width="25%"/></a>
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.10.0-mobile.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.10.0-mobile.png" height="25%" width="25%"/></a>
 
 _Snapshot of dwv 'mobile' (v0.10.0) in Chrome 43 under Microsoft Windows 7._
 
