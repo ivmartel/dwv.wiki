@@ -10,6 +10,7 @@
  * License: [Javascript Trap](http://www.gnu.org/philosophy/javascript-trap.html)
  * Web workers: [basics](http://www.html5rocks.com/en/tutorials/workers/basics/) on html5rocks
  * HTML5: [diveintohtml5](http://diveintohtml5.info/index.html)
+ * Framework: [polymer](https://www.polymer-project.org), [meteor](https://www.meteor.com/), [ionic](http://ionicframework.com/)
 
 ## Graphic libraries
  * Generic: [processing.js](http://ejohn.org/blog/processingjs/), [raphael](http://raphaeljs.com/)
