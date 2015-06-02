@@ -11,9 +11,9 @@ DICOM parsing:
  * [parser example #1](http://jsfiddle.net/ivmartel/v2j2n6pc/): parse DICOM data and display a tag.
  * [parser example #2](http://jsfiddle.net/ivmartel/fvy7L60j/): parse DICOM data and create an image.
 
-
 Displays:
  * [display example #1](http://jsfiddle.net/ivmartel/LteeL0gf/): the simplest DICOM display example!
  * [display example #2](http://jsfiddle.net/ivmartel/kkp7ytk3/): with window/level or zoom
+ * The [simple viewer](https://github.com/ivmartel/dwv/tree/master/viewers/simple) is a good next level example
 
 To be continued... 
