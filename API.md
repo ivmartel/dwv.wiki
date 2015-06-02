@@ -8,8 +8,8 @@ and [stable](http://ivmartel.github.io/dwv/demo/stable/doc/).
 Some fiddles for you to play...
 
 DICOM parsing:
- * DICOM [parser example #1](http://jsfiddle.net/ivmartel/v2j2n6pc/): parse DICOM data and display a tag.
- * DICOM [parser example #2](http://jsfiddle.net/ivmartel/fvy7L60j/): parse DICOM data and create an image.
+ * [parser example #1](http://jsfiddle.net/ivmartel/v2j2n6pc/): parse DICOM data and display a tag.
+ * [parser example #2](http://jsfiddle.net/ivmartel/fvy7L60j/): parse DICOM data and create an image.
 
 
 Displays:
