@@ -50,7 +50,7 @@ _Note_: to add data to the dcm4chee database, use (for example) `dcmsnd DCM4CHEE
 
 Tested version: 0.8.3, 0.8.4 and 0.8.5. See this google group [thread](https://groups.google.com/forum/#!topic/orthanc-users/3UpChXyKCHI) and the issue [#110](https://github.com/ivmartel/dwv/issues/110). Operational since dwv `v0.8.0beta`.
 
-The integration is done via the [DwvExplorer](https://github.com/ivmartel/DwvExplorer), an Orthanc plugin based on the default OrthancExplorer that launches dwv when you preview instances or series. See its [readme](https://github.com/ivmartel/DwvExplorer#dwvexplorer) for build and installation instructions.
+The integration is done via the [dwv-orthanc-plugin](https://github.com/ivmartel/dwv-orthanc-plugin), an Orthanc plugin that adds view buttons to preview instances or series using dwv. See its [wiki](https://github.com/ivmartel/dwv-orthanc-plugin/wiki) for build and installation instructions.
 
 Some key urls used in the plugin:
  * Get the list of Orthanc instances from [http://localhost:8042/instances](http://localhost:8042/instances)
