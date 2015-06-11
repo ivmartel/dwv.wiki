@@ -13,6 +13,7 @@ DICOM parsing:
 
 Displays:
  * [display example #1](http://jsfiddle.net/ivmartel/LteeL0gf/): the simplest DICOM display example!
+ * [display example #1.1](http://jsfiddle.net/ivmartel/jkcmj0px/): any number of displays you want.
  * [display example #2](http://jsfiddle.net/ivmartel/kkp7ytk3/): with window/level or zoom
  * The [simple viewer](https://github.com/ivmartel/dwv/tree/master/viewers/simple) is a good next level example
 
