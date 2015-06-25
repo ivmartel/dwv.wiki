@@ -1,5 +1,16 @@
+##v0.10.1
+This release is a patch to version 0.10.0 that removes (and speeds-up) an unnecessary swap in the dicomParser.
+
+ * View the issues of milestone [0.10.1](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.10.1)
+ * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.10.1). 
+ * Read the [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
+
+*Posted on June 26h, 2015*
+
 ##DICOM viewers review
 DWV is among the 5 DICOM Viewers for any practice ([link](http://technologyadvice.com/medical/blog/5-dicom-viewers/)), according to technologyadvice.com.
+
+*Posted on June 1st, 2015*
 
 ##v0.10.0
 Speeding up things! The parser gets a boost by avoiding some non needed copy of data and using a new JPEG2000 decoder. DICOM sequences get a better support. Adding optional event subscribing and simple state save as json.
