@@ -16,6 +16,7 @@ See a quick [list](http://docs.intersystems.com/ens20102/csp/docbook/DocBook.UI.
 See a quick [list](http://www.medicalconnections.co.uk/kb/Photometric_Interpretations) or the [definition](http://www.dabsoft.ch/dicom/3/C.7.6.3.1.2/). The [planar configuration](https://www.dabsoft.ch/dicom/3/C.7.6.3.1.3/) is used to define the memory layout of colour images.
  * `MONOCHROME1` -> :white_check_mark: since v0.2
  * `MONOCHROME2` -> :white_check_mark: since v0.3
+ * `PALETTE COLOUR` -> :x:
  * `RGB` -> :white_check_mark: since v0.3 (both planar configuration)
  * `YBR` -> :x:
 
