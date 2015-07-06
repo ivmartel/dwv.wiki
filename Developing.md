@@ -2,21 +2,16 @@ I recommend using Eclipse to develop dwv. Eclipse has plugins for javascript dev
 
 ## Eclipse
 
-These tips were made for Eclipse Luna (4.4, 06/2014), Kepler (4.3, 06/2013) and Juno (4.2, 06/2012).
+These tips were made for Eclipse Mars (4.5, 06/2015), Luna (4.4, 06/2014) and Kepler (4.3, 06/2013).
 
 ### Set up
 
-* First download Eclipse Classic from [[http://www.eclipse.org/downloads/]],
-* For Eclipse Luna and Kepler:
- * In the `Help > Install New Software...`, `Work with` either [[http://download.eclipse.org/releases/luna/]] or [[http://download.eclipse.org/releases/kepler/]]
- * Check and install the `JavaScript Development Tools` from the `Web, XML, JavaEE and OSGi Entreprise Development` section (optionally add the `Eclipse Web Developer Tools` for editing html),
-* For Eclipse Juno:
- * In the `Help > Install New Software...`, `Work with` [[http://download.eclipse.org/egit/updates]]
- * Check and install the [[EGit|http://www.eclipse.org/egit]] extensions (selecting only `Eclipse EGit` is sufficient),
- * In the `Help > Install New Software...`, `Work with` [[http://download.eclipse.org/webtools/repository/juno/]]
- * Check and install the `JavaScript Development Tools` from `The Eclipse Web Tools Platform (WTP)` extensions (optionally add the `Web Page Editor (Optional)` for editing html),
-* In the `Help > Install New Software...`, `Work with` [[http://github.eclipsesource.com/jshint-eclipse/updates/]]
-* Check and install the [JSHint](http://www.jshint.com/) [eclipse plugin](http://github.eclipsesource.com/jshint-eclipse/). Error messages are explained at [[http://jslinterrors.com/]].
+* Download Eclipse IDE for Java Developers from [[http://www.eclipse.org/downloads/]],
+* In the `Help > Install New Software...`, `Work with` the first official Eclipse repository
+* From the `Web, XML, JavaEE and OSGi Entreprise Development` section, check and install the `JavaScript Development Tools` (optionally add the `Eclipse Web Developer Tools` for editing html),
+* JSHint: in Eclipse Mars, install it from the Eclipse Marketplace (in Help) or:
+ * In the `Help > Install New Software...`, `Work with` [[http://github.eclipsesource.com/jshint-eclipse/updates/]]
+ * Check and install the [JSHint](http://www.jshint.com/) [eclipse plugin](http://github.eclipsesource.com/jshint-eclipse/). Error messages are explained at [[http://jslinterrors.com/]].
 
 ### Download the code
 
