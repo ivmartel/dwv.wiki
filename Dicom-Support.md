@@ -13,8 +13,8 @@ See a quick [list](http://docs.intersystems.com/ens20102/csp/docbook/DocBook.UI.
  * `1.2.840.10008.1.2.4.5[0,1]`: JPEG -> :x: see issue [#61](https://github.com/ivmartel/dwv/issues/61).
  * `1.2.840.10008.1.2.4.[57,70]`: JPEG Lossless -> :x: see issue [#165](https://github.com/ivmartel/dwv/issues/165).
  * `1.2.840.10008.1.2.4.5[others]`: retired JPEG -> :x:
- * `1.2.840.10008.1.2.4.6\*`: retired JPEG -> :x:
- * `1.2.840.10008.1.2.4.8\*`: JPEG-LS -> :x: 
+ * `1.2.840.10008.1.2.4.6*`: retired JPEG -> :x:
+ * `1.2.840.10008.1.2.4.8*`: JPEG-LS -> :x: 
  * `1.2.840.10008.1.2.4.9*`: JPEG 2000 -> :white_check_mark: since v0.5 using files from [pdf.js](https://github.com/mozilla/pdf.js), see issue [#131](https://github.com/ivmartel/dwv/issues/131).
  * `1.2.840.10008.1.2.5`: RLE -> :x:
 
