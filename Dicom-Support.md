@@ -1,4 +1,6 @@
-This page details which parts of DICOM the DWV supports and also plans to support... This is mainly guided by the demo data that I have, so if you have data that is not supported, please provide me some and I'll try to integrate it.
+This page details which parts of DICOM the DWV supports and also plans to support... This is mainly guided by the demo data that I have, so if you have data that is not supported, please provide me some and I'll try to integrate it. 
+
+Main reference: DICOM [part06](http://medical.nema.org/medical/dicom/current/output/html/part06.html#chapter_A).
 
 ## Transfer syntax
 See a quick [list](http://docs.intersystems.com/ens20102/csp/docbook/DocBook.UI.Page.cls?KEY=EDICOM_transfer_syntax) or the [definition](http://www.dabsoft.ch/dicom/5/10/).
@@ -8,9 +10,10 @@ See a quick [list](http://docs.intersystems.com/ens20102/csp/docbook/DocBook.UI.
  * `1.2.840.10008.1.2.1.99`: Deflated Explicit VR - Little Endian -> :x:
  * `1.2.840.10008.1.2.2`: Explicit VR - Big Endian -> :white_check_mark: since v0.2
  * `1.2.840.10008.1.2.4.100`: MPEG2 Image Compression -> :x:
- * `1.2.840.10008.1.2.4.5\*`: JPEG Process 1 to 18 -> :x: see issue [#61](https://github.com/ivmartel/dwv/issues/61).
- * `1.2.840.10008.1.2.4.6\*`: JPEG Process 17 to 29 -> :x: 
- * `1.2.840.10008.1.2.4.7\*`: JPEG Process 14 -> :x: see issue [#165](https://github.com/ivmartel/dwv/issues/165).
+ * `1.2.840.10008.1.2.4.5[0,1]`: JPEG -> :x: see issue [#61](https://github.com/ivmartel/dwv/issues/61).
+ * `1.2.840.10008.1.2.4.[57,70]`: JPEG Lossless -> :x: see issue [#165](https://github.com/ivmartel/dwv/issues/165).
+ * `1.2.840.10008.1.2.4.5[others]`: retired JPEG -> :x:
+ * `1.2.840.10008.1.2.4.6\*`: retired JPEG -> :x:
  * `1.2.840.10008.1.2.4.8\*`: JPEG-LS -> :x: 
  * `1.2.840.10008.1.2.4.9*`: JPEG 2000 -> :white_check_mark: since v0.5 using files from [pdf.js](https://github.com/mozilla/pdf.js), see issue [#131](https://github.com/ivmartel/dwv/issues/131).
  * `1.2.840.10008.1.2.5`: RLE -> :x:
