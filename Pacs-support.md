@@ -7,7 +7,7 @@ Quick summary: [Conquest](#conquest) :white_check_mark:, [dcm4chee](#dcm4chee) :
 
 Tested version: [1.4.17](http://forum.image-systems.biz/viewtopic.php?f=33&t=18892). See this [thread](http://forum.image-systems.biz/viewtopic.php?f=33&t=17196) on the Conquest forum and the issue [#15](https://github.com/ivmartel/dwv/issues/15). Operational since dwv `v0.3.0`.
 
-To setup DWV, place the `resources/dwv-*.lua` script in the `webserver/viewers` folder and follow the instructions written in the [dwv-static.lua](https://github.com/ivmartel/dwv/blob/master/resources/dwv-static.lua) file.
+To setup DWV, follow the instructions written in the [dwv-static.lua](https://github.com/ivmartel/dwv/blob/master/resources/dwv-static.lua) file (or `dwv-simple` file).
 
 Conquest installation details:
   * Under Fedora 18: [install under ubuntu linux](http://blog.kyodium.net/2010/10/install-conquest-on-ubuntu-1004.html) after [installing apache](http://www.howtoforge.com/installing-apache2-with-php5-and-mysql-support-on-fedora-17-lamp)
