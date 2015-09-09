@@ -10,7 +10,7 @@ See a quick [list](http://docs.intersystems.com/ens20102/csp/docbook/DocBook.UI.
  * `1.2.840.10008.1.2.1.99`: Deflated Explicit VR - Little Endian -> :x:
  * `1.2.840.10008.1.2.2`: Explicit VR - Big Endian -> :white_check_mark: since v0.2
  * `1.2.840.10008.1.2.4.100`: MPEG2 Image Compression -> :x:
- * `1.2.840.10008.1.2.4.5[0,1]`: JPEG -> :x: see issue [#61](https://github.com/ivmartel/dwv/issues/61).
+ * `1.2.840.10008.1.2.4.5[0,1]`: JPEG -> :white_check_mark: since v0.11 (soon to be released) see issue [#61](https://github.com/ivmartel/dwv/issues/61).
  * `1.2.840.10008.1.2.4.[57,70]`: JPEG Lossless -> :white_check_mark: since v0.11 (soon to be released) see issue [#165](https://github.com/ivmartel/dwv/issues/165).
  * `1.2.840.10008.1.2.4.5[others]`: retired JPEG -> :x:
  * `1.2.840.10008.1.2.4.6*`: retired JPEG -> :x:
