@@ -1,7 +1,7 @@
 ##v0.11.0
 This release brings support for the DICOM files containing JPEG encoded data thanks to open source jpeg decoder libraries, namely jpg.js from @notmasteryet and JPEGLosslessDecoderJS from the @rii-mango project.
 
-The DICOM parser has been improved by using the DICOM dictionary only when needed. A wrapper class has been added to get the DICOM tags. It has been tested against dcmjs, a port of dcmtk via emscrypten, using the dcmbench project. At the same time the dictionary was update to the 2015 DICOM standard.
+The DICOM parser has been improved by using the DICOM dictionary only when needed. A wrapper class has been added to get the DICOM tags. It has been tested against dcmjs, a port of dcmtk via emscrypten, using the [dcmbench](https://github.com/ivmartel/dcmbench) project. At the same time the dictionary was update to the 2015 DICOM standard.
 
  * View the issues of milestone [0.11.0](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.11.0)
  * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.11.0). 
