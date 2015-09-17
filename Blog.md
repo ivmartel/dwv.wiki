@@ -1,3 +1,14 @@
+##v0.11.0
+This release brings support for the DICOM files containing JPEG encoded data thanks to open source jpeg decoder libraries, namely jpg.js from @notmasteryet and JPEGLosslessDecoderJS from the @rii-mango project.
+
+The DICOM parser has been improved by using the DICOM dictionary only when needed. A wrapper class has been added to get the DICOM tags. It has been tested against dcmjs, a port of dcmtk via emscrypten, using the dcmbench project. At the same time the dictionary was update to the 2015 DICOM standard.
+
+ * View the issues of milestone [0.11.0](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.11.0)
+ * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.11.0). 
+ * Read the [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
+
+*Posted on September 18th, 2015*
+
 ##v0.10.1
 This release is a patch to version 0.10.0 that removes (and speeds-up) an unnecessary swap in the dicomParser.
 
@@ -5,7 +16,7 @@ This release is a patch to version 0.10.0 that removes (and speeds-up) an unnece
  * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.10.1). 
  * Read the [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
 
-*Posted on June 26h, 2015*
+*Posted on June 26th, 2015*
 
 ##DICOM viewers review
 DWV is among the 5 DICOM Viewers for any practice ([link](http://technologyadvice.com/medical/blog/5-dicom-viewers/)), according to technologyadvice.com.
