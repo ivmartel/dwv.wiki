@@ -1,3 +1,12 @@
+##v0.11.1
+This release is a patch to version 0.11.1 that prevents page scroll and gives a proper error for non supported multi-frame data.
+
+ * View the issues of milestone [0.11.1](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.11.1)
+ * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.11.1). 
+ * Read the [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
+
+*Posted on September 30th, 2015*
+
 ##v0.11.0
 This release brings support for the DICOM files containing JPEG encoded data thanks to open source jpeg decoder libraries, namely jpg.js from @notmasteryet and JPEGLosslessDecoderJS from the @rii-mango project.
 
