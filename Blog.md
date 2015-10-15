@@ -1,3 +1,8 @@
+##Evaluation of DICOM viewer software
+This 'Evaluation of DICOM viewer software for workflow integration in clinical trials' [conference paper](http://proceedings.spiedigitallibrary.org/proceeding.aspx?articleid=2209781) makes an extensive comparison of DICOM viewers, including DWV!
+
+*Posted on October 15th, 2015*
+
 ##v0.11.1
 This release is a patch to version 0.11.1 that prevents page scroll and gives a proper error for non supported multi-frame data.
 
@@ -28,7 +33,7 @@ This release is a patch to version 0.10.0 that removes (and speeds-up) an unnece
 *Posted on June 26th, 2015*
 
 ##DICOM viewers review
-DWV is among the 5 DICOM Viewers for any practice ([link](http://technologyadvice.com/medical/blog/5-dicom-viewers/)), according to technologyadvice.com.
+DWV is among the 5 DICOM Viewers for any practice ([link](http://technologyadvice.com/medical/blog/5-dicom-viewers/)) that were reviewed by technologyadvice.com.
 
 *Posted on June 1st, 2015*
 
