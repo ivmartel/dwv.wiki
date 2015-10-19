@@ -1,9 +1,9 @@
 ##v0.12.0
 This release brings big changes to the web page structure. HTML element finding has been centralised and defaults to classes in a main div instead of id. The jquery core dependency has been removed.
 
- * View the issues of milestone [0.12.0](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.12.0)
- * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.12.0). 
- * Read the [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
+:checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.12.0) |
+:package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.12.0) |
+:blue_book: [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
 
 *Posted on October 20th, 2015*
 
