@@ -1,3 +1,12 @@
+##v0.12.0
+This release brings big changes to the web page structure. HTML element finding has been centralised and defaults to classes in a main div instead of id. The jquery core dependency has been removed.
+
+ * View the issues of milestone [0.12.0](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.12.0)
+ * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.12.0). 
+ * Read the [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
+
+*Posted on October 20th, 2015*
+
 ##Evaluation of DICOM viewer software
 This 'Evaluation of DICOM viewer software for workflow integration in clinical trials' [conference paper](http://proceedings.spiedigitallibrary.org/proceeding.aspx?articleid=2209781) makes an extensive comparison of DICOM viewers, including DWV!
 
