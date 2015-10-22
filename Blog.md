@@ -1,3 +1,8 @@
+##Wordpress plugin
+Just published the [DICOM Support](https://wordpress.org/plugins/dicom-support/) wordpress plugin! It allows to write a blog post and attach DICOM data and a viewer to it. See examples in the [dwvblog](http://dwvblog.co.nf/).
+
+*Posted on October 22th, 2015*
+
 ##v0.12.0
 This release brings big changes to the web page structure. HTML element finding has been centralised and defaults to classes in a main div instead of id. The jquery core dependency has been removed.
 
