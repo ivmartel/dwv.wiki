@@ -1,3 +1,8 @@
+##Evolution of dwv visualised
+DWV is so old it has history! See [Evolution of dwv](https://www.youtube.com/watch?v=sEVukiBr0EI) by Landon Wilkins on youtube.
+
+*Posted on November 10th, 2015*
+
 ##Wordpress plugin
 Just published the [DICOM Support](https://wordpress.org/plugins/dicom-support/) wordpress plugin! It allows to write a blog post and attach DICOM data and a viewer to it. See examples in the [dwvblog](http://dwvblog.co.nf/).
 
