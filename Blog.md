@@ -1,3 +1,14 @@
+##v0.13.0
+This release allow for relative manifest files links which solves an issue with the dcm4chee integration. It also brings more events to attach to from your viewer.
+
+:checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.13.0) |
+:package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.13.0) |
+:blue_book: [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
+
+Coinciding with this release, today, the repo reached its 200th :star:, thanks to all of you!
+
+*Posted on November 20th, 2015*
+
 ##Evolution of dwv visualised
 DWV is so old it has history! See [Evolution of dwv](https://www.youtube.com/watch?v=sEVukiBr0EI) by Landon Wilkins on youtube.
 
