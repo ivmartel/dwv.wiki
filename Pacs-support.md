@@ -21,29 +21,9 @@ Conquest installation details:
 ## Dcm4chee
 [dcm4che](http://www.dcm4che.org/): _"DICOM archive and image manager, forming the server side of a PACS system"_ ([entry](http://www.idoimaging.com/program/360) on idoimaging). License: GPL (see [license](http://www.dcm4che.org/confluence/display/proj/license)).
 
-Tested version: [2.17.1-mysql](http://sourceforge.net/projects/dcm4che/files/dcm4chee/2.17.1/dcm4chee-2.17.1-mysql.zip/download) with [JBOSS 4.2.3.GA](http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.2.3.GA/jboss-4.2.3.GA.zip/download), see the installation [manual](http://www.dcm4che.org/confluence/display/ee2/Installation). See this [thread](https://groups.google.com/forum/?hl=en&fromgroups=#!topic/dcm4che/I-99m7p4N4I) on the dcm4che Google group and the issue [#1](https://github.com/ivmartel/dwv/issues/1). Operational since dwv `v0.7.0`.
+Follow the steps described on the [dwv-dcm4chee-web](https://github.com/ivmartel/dwv-dcm4chee-web) page.
 
-To setup DWV: 
- * you need to put a `dwv.war` in the dcm4chee deploy folder `server\default\deploy`. You can download it from the release page (since v0.7) or create it. To create the war file from the sources type `jar -cvf dwv.war *` at the root of the dwv repository. You can then access then it from [http://localhost:8080/dwv/viewers/mobile](http://localhost:8080/dwv/viewers/mobile), [http://localhost:8080/dwv/viewers/static](http://localhost:8080/dwv/viewers/static) or [http://localhost:8080/dwv/viewers/simple](http://localhost:8080/dwv/viewers/simple).
- * copy the weasis-pacs-connector [v4.0.0](http://sourceforge.net/projects/dcm4che/files/Weasis/weasis-pacs-connector/4.0.0/weasis-pacs-connector.war/download) and dcm4chee-web-dwv [v0.1](https://github.com/ivmartel/dcm4chee-web-dwv/releases/download/v0.1/dcm4chee-web-dwv.jar) in the deploy folder
- * From the JMX console [http://localhost:8080/jmx-console](http://localhost:8080/jmx-console) :
-    * select `service=WebConfig` in the `dcm4chee.web` section,
-    * set `WebviewerNames = dwv` (dwv should be in the `InstalledWebViewer`) or `WebviewerNames = ANY`,
-    * check that `WebviewerBaseUrl = NONE`,
-    * click the `Apply Changes` button.
-
-You should now be able to directly launch dwv from the `Open Web Viewer` icon at the Patient, Series and Study level as for the [Weasis](http://www.dcm4che.org/confluence/display/WEA/Installing+Weasis+in+DCM4CHEE) web viewer (see [snapshot](http://www.dcm4che.org/confluence/download/attachments/16121882/screen1b.png)).
-
-See the [dcm4chee users](http://www.dcm4che.org/confluence/pages/viewpage.action?pageId=393) for some example and some on-line test PACS:
- * [Cardiacatlas](https://cardiacatlas.org:8443/dcm4chee-web/) (see [data access](http://www.cardiacatlas.org/web/guest/data-access))
- * [dicom.vital-it.ch](http://dicom.vital-it.ch:8089/dcm4chee-web3/) (user/user)
-
-Dcm4chee installation details:
-  * Under Windows7:
-    * Mysql provides a bundle including a server: [MySQL Community Server](http://www.mysql.com/downloads/mysql/)
-    * to launch the PACS: start the MySQL56 service and then run the `run.bat` of the `bin` folder, you can then access the web interface at [http://localhost:8080/dcm4chee-web3](http://localhost:8080/dcm4chee-web3).
-
-_Note_: to add data to the dcm4chee database, use (for example) `dcmsnd DCM4CHEE@localhost:11112 data`. The command is part of the [dcm4che2](http://sourceforge.net/projects/dcm4che/files/dcm4che2/) toolkit.
+Operational since dwv `v0.7.0` and issue [#1](https://github.com/ivmartel/dwv/issues/1).
 
 ## Orthanc
 [Orthanc](http://www.orthanc-server.com/): _"Orthanc aims at providing a simple, yet powerful standalone DICOM server. Orthanc can turn any computer running Windows or Linux into a DICOM store (in other words, a mini-PACS system). Its architecture is lightweight, meaning that no complex database administration is required, nor the installation of third-party dependencies."_ ([entry](http://www.idoimaging.com/program/409) on idoimaging). License: GPL (see Licensing on the [download](http://www.orthanc-server.com/download.php) page).
