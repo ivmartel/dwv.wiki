@@ -28,14 +28,9 @@ Operational since dwv `v0.7.0` and issue [#1](https://github.com/ivmartel/dwv/is
 ## Orthanc
 [Orthanc](http://www.orthanc-server.com/): _"Orthanc aims at providing a simple, yet powerful standalone DICOM server. Orthanc can turn any computer running Windows or Linux into a DICOM store (in other words, a mini-PACS system). Its architecture is lightweight, meaning that no complex database administration is required, nor the installation of third-party dependencies."_ ([entry](http://www.idoimaging.com/program/409) on idoimaging). License: GPL (see Licensing on the [download](http://www.orthanc-server.com/download.php) page).
 
-Tested version: 0.8.3, 0.8.4 and 0.8.5. See this google group [thread](https://groups.google.com/forum/#!topic/orthanc-users/3UpChXyKCHI) and the issue [#110](https://github.com/ivmartel/dwv/issues/110). Operational since dwv `v0.8.0beta`.
+Follow the steps described on the [dwv-orthanc-plugin](https://github.com/ivmartel/dwv-orthanc-plugin) page.
 
-The integration is done via the [dwv-orthanc-plugin](https://github.com/ivmartel/dwv-orthanc-plugin), an Orthanc plugin that adds view buttons to preview instances or series using dwv. See its [wiki](https://github.com/ivmartel/dwv-orthanc-plugin/wiki) for build and installation instructions.
-
-Some key urls used in the plugin:
- * Get the list of Orthanc instances from [http://localhost:8042/instances](http://localhost:8042/instances)
- * Get the `ID` of the instance from `http://localhost:8042/instances/{instance}`
- * Load it in DWV with the following url: `index.html?input=http://localhost:8042/instances/{OrthancID}/file`
+Operational since dwv `v0.8.0beta` and issue [#110](https://github.com/ivmartel/dwv/issues/110).
 
 ## ClearCanvas
 [ClearCanvas](http://www.clearcanvas.ca): _"...dedicated to making medical imaging and informatics accessible to all by offering both free open source solutions as well as easy-to-use, affordable clinical solutions approved by regulatory agencies worldwide."_ ([entry](http://www.idoimaging.com/program/357) on idoimaging). The code is available on [github](https://github.com/ClearCanvas/ClearCanvas). License: GPL (see [license](https://github.com/ClearCanvas/ClearCanvas/blob/master/LICENSE.TXT)).
