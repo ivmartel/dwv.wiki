@@ -3,6 +3,28 @@
 The latest code documentation can be found there: [trunk](http://ivmartel.github.io/dwv/demo/trunk/doc/)
 and [stable](http://ivmartel.github.io/dwv/demo/stable/doc/).
 
+## Events
+
+You can register listeners to the application to react to special events. Register them using the `addEventListener` method, such as:
+
+```javascript
+var myapp = new dwv.App();
+var listener = function (event) { console.log("event: "+event.type); };
+myapp.addEventListener("load-end", listener);
+```
+
+Here is the list of events:
+ * `load-end`: sent when all the files have been loaded,
+ * `load-progress`: sent during the file loading; `event.loaded` contains the percentage for the full loading,
+ * `draw-create`: sent when a drawing is created,
+ * `draw-move`: sent when a drawing is moved,
+ * `draw-change`: sent when a drawing is changed,
+ * `draw-delete`: sent when a drawing is deleted,
+ * `wl-change`: sent when the window/level is changed,
+ * `colour-change`: sent when the colour map is changed,
+ * `position-change`: sent when the position is changed,
+ * `slice-change`: sent when the slice is changed.
+
 ## Fiddle
 
 Some fiddles for you to play...
@@ -16,7 +38,7 @@ Displays:
  * [display example #1.1](http://jsfiddle.net/ivmartel/jkcmj0px/): any number of displays you want.
  * [display example #2](http://jsfiddle.net/ivmartel/kkp7ytk3/): with window/level or zoom.
  * [display example #3](http://jsfiddle.net/ivmartel/hmetaz6f/): with multiple slices.
- * [display example #3.1](http://jsfiddle.net/ivmartel/zvt0xemc/): multiple slices and slider.
+ * [display example #3.1](http://jsfiddle.net/ivmartel/zvt0xemc/): multiple slices and slider (using events).
  * The [simple viewer](https://github.com/ivmartel/dwv/tree/master/viewers/simple) (in action [here](http://ivmartel.github.io/dwv/demo/stable/viewers/simple/index.html?input=http%3A%2F%2Fx.babymri.org%2F%3F53320924%26.dcm)) is a good next level example.
 
 To be continued... 
