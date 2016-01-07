@@ -28,7 +28,7 @@ In the case of local files, the `[dicom root]` needs to contain the final `/`. A
 
 Note that the current URL size limit of modern browsers is around 2000 characters (see [ref](http://stackoverflow.com/questions/417142/what-is-the-maximum-length-of-a-url-in-different-browsers)).
 
-**DWV-URS-IO-006 Multiple data Manifest**: The user can load multiple data via an XML manifest file passed via the url. The scheme is:
+**DWV-URS-IO-006 Data Manifest**: The user can load multiple data via an XML manifest file passed via the url. The scheme is:
 
 `[dwv root]?input=urlencode('[manifest file]')&type=manifest`
 
