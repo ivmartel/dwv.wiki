@@ -35,6 +35,7 @@ Some refs:
  * [The Evolving Role of Open Source Software in Medicine and Health Services](http://timreview.ca/article/648), a bit long... (01/2013)
  * [Lawyer demands software source](http://www.zdnet.com/cyborg-lawyer-demands-software-source-1339330089/) (01/2012)
  * [Open Source Software: A Primer for Health Care Leaders](http://www.chcf.org/publications/2006/03/open-source-software-a-primer-for-health-care-leaders) (US, 2006)
+ * About licenses: [License_compatibility](https://en.wikipedia.org/wiki/License_compatibility) (on wikipedia)
 
 
 ## Funding
