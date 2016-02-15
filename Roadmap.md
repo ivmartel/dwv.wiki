@@ -19,7 +19,7 @@ Other ideas:
  * [Google Chrome](https://chrome.google.com/webstore): [web apps on mobile](https://github.com/MobileChromeApps/mobile-chrome-apps/blob/master/README.md), [drive app](https://developers.google.com/drive/v3/web/listing)
  * [Windows Apps](http://www.windowsphone.com/en-us/store/featured-apps)
  * [Amazon Apps](http://amazon.com/mobileapps)
-* cloud pickers: [https://developers.google.com/picker/docs/ google], [https://www.dropbox.com/developers/chooser#javascript dropbox]
+* cloud pickers: [google](https://developers.google.com/picker/docs/), [dropbox](https://www.dropbox.com/developers/chooser#javascript)
 
 (app info on [AppCircus](http://appcircus.com) or [AppsFuel](http://blog.appsfuel.com/))
 
