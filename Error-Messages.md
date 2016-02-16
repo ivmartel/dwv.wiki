@@ -20,3 +20,5 @@ The same happens when accessing local file(s) from the dwv url. For development 
  * Google Chrome: launch with the `--disable-web-security` argument (see the [list](http://peter.sh/experiments/chromium-command-line-switches/#disable-web-security)),
  * Apple Safari: in Safari preferences, Advanced, tick 'Show Develop menu in menu bar'. Then in the develop menu, tick: 'Disable Local File Restrictions'.
  * Mozilla Firefox: in `about:config` set `security.fileuri.strict_origin_policy` to false (see [fileuri.strict_origin_policy](http://kb.mozillazine.org/Security.fileuri.strict_origin_policy)).
+
+For a more detailed procedure, see [How-to-run-things-locally](https://github.com/mrdoob/three.js/wiki/How-to-run-things-locally) on the three.js wiki.
