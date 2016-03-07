@@ -24,8 +24,9 @@ DWV v0.14 should support the same browsers as jquery-mobile 1.4 ([list](http://j
 I mainly tested with Google Chrome and Firefox for Android. DWV seems to have troubles with the Android Browser and IE mobile. Chrome for Android is the best choice, this version being very slow on Firefox for Android (see issue [#101](https://github.com/ivmartel/dwv/issues/101)). 
 
 ## Apps
-DWV is also available from selected stores:
+DWV is also available from:
  * Google Chrome store: [dwv app](https://chrome.google.com/webstore/detail/dwv/elkmgopbfeoimigdmekflnapemieceja?hl=en-GB)
+ * Google Drive web: right click on a DICOM file > `Open with` > `Connect more apps` > search for 'dwv' and connect. See this [Google page](https://support.google.com/drive/answer/2523073?hl=en&ref_topic=4720301) about managing Google Drive apps.
  * Mozilla Marketplace: [dwv app](https://marketplace.firefox.com/app/dwv/)
 
 ## Notes
