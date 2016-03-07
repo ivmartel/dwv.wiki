@@ -26,7 +26,7 @@ I mainly tested with Google Chrome and Firefox for Android. DWV seems to have tr
 ## Apps
 DWV is also available from:
  * Google Chrome store: [dwv app](https://chrome.google.com/webstore/detail/dwv/elkmgopbfeoimigdmekflnapemieceja?hl=en-GB)
- * Google Drive web: right click on a DICOM file > `Open with` > `Connect more apps` > search for 'dwv' and connect. See this [Google page](https://support.google.com/drive/answer/2523073?hl=en&ref_topic=4720301) about managing Google Drive apps.
+ * Google Drive web: right click on a DICOM file > `Open with` > `Connect more apps` > search for 'dwv' and connect. See [managing drive apps](https://support.google.com/drive/answer/2523073?hl=en&ref_topic=4720301) for more details.
  * Mozilla Marketplace: [dwv app](https://marketplace.firefox.com/app/dwv/)
 
 ## Notes
