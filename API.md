@@ -14,6 +14,7 @@ myapp.addEventListener("load-end", listener);
 ```
 
 Here is the list of events:
+ * `load-start`: sent when starting to load files,
  * `load-end`: sent when all the files have been loaded,
  * `load-progress`: sent during the file loading; `event.loaded` contains the percentage for the full loading,
  * `draw-create`: sent when a drawing is created,
