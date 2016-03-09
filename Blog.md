@@ -1,3 +1,12 @@
+##v0.14.0
+This release introduces web workers for the DICOM data decoding. It also adds integration into cloud storage, for now Google Drive and Dropbox.
+
+:checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.14.0) |
+:package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.14.0) |
+:blue_book: [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
+
+*Posted on March 9th, 2016*
+
 ##v0.13.0
 This release allow for relative manifest files links which solves an issue with the dcm4chee integration. It also brings more events to attach to from your viewer.
 
