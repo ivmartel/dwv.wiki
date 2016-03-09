@@ -6,7 +6,7 @@ DWV (DICOM Web Viewer) is an open source zero footprint medical image viewer. It
 
 ## Where do I start?
 
-If you haven't already, try a [live demo](http://ivmartel.github.io/dwv/)!
+If you haven't already, try a [live demo](https://ivmartel.github.io/dwv/)!
 
 ## A note on the license
 It is released under GNU GPL license (see the license.txt at the root of the source code). I choose GPL because it is for me a more sustainable open source license. If people are interested in this code, I prefer that they come to me and we discuss possible exchange (and possible other license such as BSD-like) rather than just take the code. Regarding GPL and Software as a Service (Saas) be aware of its limitations: see Tim O'Reilly's [post](http://radar.oreilly.com/2007/07/the-gpl-and-software-as-a-serv.html) and a more direct [answer](http://programmers.stackexchange.com/questions/220742/using-full-gpl-libraries-in-software-as-a-service-saas-models).
