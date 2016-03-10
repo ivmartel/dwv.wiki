@@ -1,6 +1,6 @@
 ## Coding
  * Reference: [mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference), [w3school](http://www.w3schools.com/jsref/default.asp), [caniuse](http://caniuse.com), try: [jsfiddle](http://jsfiddle.net/)
- * General: Douglas Crockford videos [Generic](http://youtu.be/v2ifWcnQs6M), [DOM](http://youtu.be/Y2Y0U-2qJMs), [Advanced](http://youtu.be/DwYPG6vreJg) (2006); [mozilla](https://developer.mozilla.org/en/JavaScript/Guide)
+ * General: Douglas Crockford videos [Generic](http://youtu.be/v2ifWcnQs6M), [DOM](http://youtu.be/Y2Y0U-2qJMs), [Advanced](http://youtu.be/DwYPG6vreJg) (2006); [mozilla](https://developer.mozilla.org/en/JavaScript/Guide); [airbnb guidelines](https://github.com/airbnb/javascript)
  * Specific: [passing arguments](http://snook.ca/archives/javascript/javascript_pass), [bindings](http://www.alistapart.com/articles/getoutbindingsituations), [module](http://www.adequatelygood.com/JavaScript-Module-Pattern-In-Depth.html), [less this](http://radar.oreilly.com/2014/03/javascript-without-the-this.html?cmp=tw-web-newsletter-article-pr_javascript_without_the_this)
  * Optimise: [mozilla](https://hacks.mozilla.org/2013/05/optimizing-your-javascript-game-for-firefox-os/), [google](https://developers.google.com/speed), try: [jsperf](http://jsperf.com/)
  * Design patterns: [addyosmani](http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/), [MVC](http://javascriptmvc.com/), [GUI architecture](http://www.martinfowler.com/eaaDev/uiArchs.html)
