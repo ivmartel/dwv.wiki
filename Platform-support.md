@@ -33,7 +33,7 @@ I mainly tested with Google Chrome and Firefox for Android. DWV seems to have tr
 ## Links
  * Android: [version history](http://en.wikipedia.org/wiki/Android_version_history), [list of devices](http://en.wikipedia.org/wiki/List_of_Android_devices)
  * IOS: [general](http://en.wikipedia.org/wiki/IOS), [list of devices](http://en.wikipedia.org/wiki/List_of_iOS_devices)
- * Platform test websites: [saucelabs](https://saucelabs.com/) (free for open source), [browserstack](http://browserstack.com/)
+ * Platform test websites: [saucelabs](https://saucelabs.com/) (free for open source, see [results](https://saucelabs.com/u/ivmartel)), [browserstack](http://browserstack.com/)
 
 ## Previous
 
