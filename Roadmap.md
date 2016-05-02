@@ -31,7 +31,7 @@ Other ideas:
    * [gnumed](http://wiki.gnumed.de/bin/view/Gnumed): open patient record
    * [gnu health](http://health.gnu.org/): free health and hospital information system. Uses viewers like [Ginkgo](http://ginkgo-cadx.com) or [Aeskulap](http://aeskulap.nongnu.org/) ([ref](http://opensource.com/health/13/3/interview-luis-falcon-gnu-health))
    * [OpenMRS](http://openmrs.org/): has a [radiology module](https://wiki.openmrs.org/display/docs/Radiology+Module+with+dcm4chee) using dcm4chee + weasis/ovyiam. Looking at [Open Web Apps](https://wiki.openmrs.org/display/projects/Add+Support+for+Open+Web+Apps) integration...
- * Lists: [medfloss](http://www.medfloss.org), [wikipedia](http://en.wikipedia.org/wiki/List_of_open-source_healthcare_software), [openhub](https://www.openhub.net/)
+ * Lists: [medfloss](http://www.medfloss.org), [wikipedia](http://en.wikipedia.org/wiki/List_of_open-source_healthcare_software), [openhub](https://www.openhub.net/) ([dwv](https://www.openhub.net/p/dwv))
  * [Cenatic](http://www.cenatic.es/) (for Spain, not only medical)
 
 Some refs:
