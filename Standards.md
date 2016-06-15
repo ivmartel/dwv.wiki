@@ -25,8 +25,9 @@ Others
  * Github ([status](https://status.github.com/))
  * [Travis](https://travis-ci.org) ([status](http://status.travis-ci.com/)): continuous integration, [dwv page](https://travis-ci.org/ivmartel/dwv)
  * [Code Climate](https://codeclimate.com) ([status](http://status.codeclimate.com/)): code review + test coverage + lint, [dwv page](https://codeclimate.com/github/ivmartel/dwv)
+ * [David-dm](https://david-dm.org/): dependency up to date checker, [dwv page](https://david-dm.org/ivmartel/dwv)
+ * [Coveralls](https://coveralls.io/) ([status](http://status.coveralls.io/)): test coverage, [dwv page](https://coveralls.io/github/ivmartel/dwv)
 
 Future?
- * [Coveralls](https://coveralls.io/): test coverage (free for open source)
  * [Gemnasium](https://gemnasium.com/): dependency up to date checker
- * [David-dm](https://david-dm.org/): dependency up to date checker
+ * [Greenkeeper](https://greenkeeper.io/): dependency up to date checker
