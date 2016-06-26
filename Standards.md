@@ -27,6 +27,7 @@ Others
  * [Code Climate](https://codeclimate.com) ([status](http://status.codeclimate.com/)): code review + test coverage + lint, [dwv page](https://codeclimate.com/github/ivmartel/dwv)
  * [David-dm](https://david-dm.org/): dependency up to date checker, [dwv page](https://david-dm.org/ivmartel/dwv)
  * [Coveralls](https://coveralls.io/) ([status](http://status.coveralls.io/)): test coverage, [dwv page](https://coveralls.io/github/ivmartel/dwv)
+ * [Waffle](https://waffle.io/) ([status](http://status.waffle.io/)): planning tool, [dwv page](https://waffle.io/ivmartel/dwv)
 
 Future?
  * [Gemnasium](https://gemnasium.com/): dependency up to date checker
