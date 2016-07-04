@@ -3,7 +3,7 @@ This page details which parts of DICOM the DWV supports and also plans to suppor
 Main reference: [DICOM/2013](http://dicom.nema.org/dicom/2013/output/chtml/part01/PS3.1.html).
 
 ## Transfer syntax
-See the [definition](http://dicom.nema.org/dicom/2013/output/chtml/part05/chapter_10.html) and the UID [list](http://dicom.nema.org/dicom/2013/output/chtml/part06/chapter_A.html).
+See the [definition](http://dicom.nema.org/dicom/2013/output/chtml/part05/chapter_10.html) and the UID [list](http://dicom.nema.org/dicom/2013/output/chtml/part06/chapter_A.html#table_A-1).
 
  * `1.2.840.10008.1.2`: Implicit VR - Little Endian -> :white_check_mark: since v0.2
  * `1.2.840.10008.1.2.1`: Explicit VR - Little Endian -> :white_check_mark: since v0.2
@@ -19,7 +19,7 @@ See the [definition](http://dicom.nema.org/dicom/2013/output/chtml/part05/chapte
  * `1.2.840.10008.1.2.5`: RLE -> :x:
 
 ## Photometric Interpretation
-See the [definition](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_C.7.html#sect_C.7.6.3.1.2). The [planar configuration](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_C.7.html#sect_C.7.6.3.1.3) is used to define the memory layout of colour images.
+See the [definition](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_C.7.html#sect_C.7.6.3.1.2). The planar configuration ([definition](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_C.7.html#sect_C.7.6.3.1.3)) is used to define the memory layout of colour images.
  * `MONOCHROME1` -> :white_check_mark: since v0.2
  * `MONOCHROME2` -> :white_check_mark: since v0.3
  * `PALETTE COLOUR` -> :x:
@@ -27,7 +27,7 @@ See the [definition](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_C
  * `YBR` -> :x:
 
 ## Data elements
-All [Value Representations](http://dicom.nema.org/dicom/2013/output/chtml/part05/sect_6.2.html#table_6.2-1) (VR) should be supported.
+All Value Representations (VR) should be supported. See the official [list](http://dicom.nema.org/dicom/2013/output/chtml/part05/sect_6.2.html#table_6.2-1).
 
 ## WADO
 Web Access to Dicom persistent Objects (WADO): [Part 18](http://dicom.nema.org/dicom/2013/output/chtml/part18/PS3.18.html) of 2011. Data URL can be provided in the DWV URL using `?input=` since <font color="green">v0.3</font>.
@@ -57,8 +57,8 @@ File data storage, either one frame per file or multiple:
 The Part PS 3.3 of the DICOM Standard specifies the set of Information Object Definitions (IODs) which provide an abstract definition of real-world objects applicable to communication of digital medical information. The Attributes of an IOD describe the properties of a Real-World Object Instance. Related Attributes are grouped into [Modules](http://www.dabsoft.ch/dicom/3/C/) which represent a higher level of semantics documented in the Module Specifications found in Annex C of the DICOM Standard. Source: [leadtools](http://www.leadtools.com/sdk/medical/dicom-spec.htm).
 
 This list are the modules of interest:
- * [Radiotherapy module](http://www.dabsoft.ch/dicom/3/C.8.8/) ([sup11](ftp://medical.nema.org/medical/dicom/final/sup11_ft.pdf‎)) -> :x:
- * [Waveform module](http://www.dabsoft.ch/dicom/3/C.10.8/) ([sup30](http://medical.nema.org/Dicom/supps/sup30_lb.pdf)) -> :x:
+ * [Radiotherapy module](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_C.8.html#sect_C.8.8) -> :x:
+ * [Waveform module](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_C.10.html#sect_C.10.9) -> :x:
 
 ## Test data
 
