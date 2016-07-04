@@ -1,9 +1,9 @@
 This page details which parts of DICOM the DWV supports and also plans to support... This is mainly guided by the demo data that I have, so if you have data that is not supported, please provide me some and I'll try to integrate it. 
 
-Main reference: DICOM [part06](http://medical.nema.org/medical/dicom/current/output/html/part06.html#chapter_A).
+Main reference: [DICOM/2013](http://dicom.nema.org/dicom/2013/output/chtml/part01/PS3.1.html).
 
 ## Transfer syntax
-See a quick [list](http://docs.intersystems.com/ens20102/csp/docbook/DocBook.UI.Page.cls?KEY=EDICOM_transfer_syntax) or the [definition](http://www.dabsoft.ch/dicom/5/10/).
+See the UID [list](http://dicom.nema.org/dicom/2013/output/chtml/part05/chapter_10.html).
 
  * `1.2.840.10008.1.2`: Implicit VR - Little Endian -> :white_check_mark: since v0.2
  * `1.2.840.10008.1.2.1`: Explicit VR - Little Endian -> :white_check_mark: since v0.2
@@ -19,7 +19,7 @@ See a quick [list](http://docs.intersystems.com/ens20102/csp/docbook/DocBook.UI.
  * `1.2.840.10008.1.2.5`: RLE -> :x:
 
 ## Photometric Interpretation
-See a quick [list](http://www.medicalconnections.co.uk/kb/Photometric_Interpretations) or the [definition](http://www.dabsoft.ch/dicom/3/C.7.6.3.1.2/). The [planar configuration](https://www.dabsoft.ch/dicom/3/C.7.6.3.1.3/) is used to define the memory layout of colour images.
+See the [definition](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_C.7.html#sect_C.7.6.3.1.2). The [planar configuration](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_C.7.html#sect_C.7.6.3.1.3) is used to define the memory layout of colour images.
  * `MONOCHROME1` -> :white_check_mark: since v0.2
  * `MONOCHROME2` -> :white_check_mark: since v0.3
  * `PALETTE COLOUR` -> :x:
@@ -27,10 +27,10 @@ See a quick [list](http://www.medicalconnections.co.uk/kb/Photometric_Interpreta
  * `YBR` -> :x:
 
 ## Data elements
-All [Value Representations](http://www.dabsoft.ch/dicom/5/6.2/) (VR) should be supported.
+All [Value Representations](http://dicom.nema.org/dicom/2013/output/chtml/part05/sect_6.2.html#table_6.2-1) (VR) should be supported.
 
 ## WADO
-Web Access to Dicom persistent Objects (WADO): [Part 18](http://medical.nema.org/Dicom/2011/11_18pu.pdf) of 2011. Data URL can be provided in the DWV URL using `?input=` since <font color="green">v0.3</font>.
+Web Access to Dicom persistent Objects (WADO): [Part 18](http://dicom.nema.org/dicom/2013/output/chtml/part18/PS3.18.html) of 2011. Data URL can be provided in the DWV URL using `?input=` since <font color="green">v0.3</font>.
 
 Arguments follow regular URI standard.
  * `requestType`: WADO. **Required**
