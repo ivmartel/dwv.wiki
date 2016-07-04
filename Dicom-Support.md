@@ -30,7 +30,7 @@ See the [definition](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_C
 All Value Representations (VR) should be supported. See the official [list](http://dicom.nema.org/dicom/2013/output/chtml/part05/sect_6.2.html#table_6.2-1).
 
 ## WADO
-Web Access to Dicom persistent Objects (WADO): [Part 18](http://dicom.nema.org/dicom/2013/output/chtml/part18/PS3.18.html) of 2011. Data URL can be provided in the DWV URL using `?input=` since <font color="green">v0.3</font>.
+Web Access to Dicom persistent Objects (WADO): [Part 18](http://dicom.nema.org/dicom/2013/output/chtml/part18/PS3.18.html). Data URL can be provided in the DWV URL using `?input=` since <font color="green">v0.3</font>.
 
 Arguments follow regular URI standard.
  * `requestType`: WADO. **Required**
