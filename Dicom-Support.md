@@ -63,6 +63,7 @@ This list are the modules of interest:
 ## Test data
 
  * [NEMA WG04](ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG04): official jpeg, jpegls and jpeg2000 encoded example data,
+ * David Clunies' [images](http://www.dclunie.com/images/)
  * [datasets](http://www.osirix-viewer.com/datasets/): jpeg2000 encoded data (from [Osirix](http://www.osirix-viewer.com)),
  * [gdcmData](http://sourceforge.net/p/gdcm/gdcmdata): all kind of data (from [GDCM](http://sourceforge.net/projects/gdcm/)),
  * [nanodicom](https://github.com/nanodocumet/Nanodicom): see the 'samples' folder of this php DICOM toolkit,
