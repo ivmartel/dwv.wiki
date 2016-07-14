@@ -53,6 +53,7 @@ For Meshes or more:
  * [MedXT](https://www.medxt.com/) (San Francisco)
  * [ECS Imaging](http://imaging.evolucare.com/PACS-web-hospitalier.html) from [Evolucare](http://imaging.evolucare.com) (France)
  * [Medimsight](https://www.medimsight.com/) (Madrid, Spain): uses XTK
+ * [MedDream](http://www.softneta.com/meddream.html) from [Sofneta](http://www.softneta.com) (Lithuania, [twitter](https://twitter.com/Softneta), used by the [dicomlibrary](http://www.dicomlibrary.com/) project.
 
 For Meshes or more:
  * [Visiblepatient](http://visiblepatient.eu/) from [IRCAD](http://www.ircad.fr/), Strasbourg, France
@@ -62,7 +63,6 @@ For Meshes or more:
 ### Other language
  * [Leadtools](http://www.leadtools.com/sdk/medical/dicom.htm): imaging sdk, see the [demo](http://demo.leadtools.com/MedicalViewer/) and code on [codeproject](http://www.codeproject.com/Articles/397527/HTML5-Zero-Footprint-Viewer-for-DICOM-and-PACS) (Charlotte, US). Tech: **?**
  * [eUnity](http://www.clientoutlook.com/blog/eunity) from Client Outlook (Canada, [twitter](https://twitter.com/clientoutlook)). Tech: **FLASH**
- * [MedDream](http://www.softneta.com/meddream.html) from [Sofneta]((http://www.softneta.com) (Lithuania, [twitter](https://twitter.com/Softneta) (last in October 2011), used by the [dicomlibrary](http://www.dicomlibrary.com/) project. Tech: **FLASH**
  * Stellar from [Novealis](http://www.novealis.com) (Lyon, France) (last update 2011). Tech: 100% web (**?**)
  * [OsiriX HD](https://itunes.apple.com/us/app/osirix-hd/id419227089) by [Pixmeo](http://pixmeo.pixmeo.com/) (Swiss). [Aycan](http://www.aycan.com) (Germany) sells a modified OsiriX PRO. Tech: **Objective C**
  * [ResolutionMD](http://www.calgaryscientific.com/resolutionmd/) from [Calgary Scientific](http://www.calgaryscientific.com/) (Calgary, [twitter](https://twitter.com/calsci)). Tech: **?**
