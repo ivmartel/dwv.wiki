@@ -53,7 +53,7 @@ For Meshes or more:
  * [MedXT](https://www.medxt.com/) (San Francisco)
  * [ECS Imaging](http://imaging.evolucare.com/PACS-web-hospitalier.html) from [Evolucare](http://imaging.evolucare.com) (France)
  * [Medimsight](https://www.medimsight.com/) (Madrid, Spain): uses XTK
- * [MedDream](http://www.softneta.com/meddream.html) from [Sofneta](http://www.softneta.com) (Lithuania, [twitter](https://twitter.com/Softneta), used by the [dicomlibrary](http://www.dicomlibrary.com/) project.
+ * [MedDream](http://www.softneta.com/meddream.html) from [Sofneta](http://www.softneta.com) (Lithuania, [twitter](https://twitter.com/Softneta)), used by the [dicomlibrary](http://www.dicomlibrary.com/) project.
 
 For Meshes or more:
  * [Visiblepatient](http://visiblepatient.eu/) from [IRCAD](http://www.ircad.fr/), Strasbourg, France
