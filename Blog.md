@@ -1,3 +1,12 @@
+##v0.15.0
+This release brings internationalisation. The interface can be in English, Russian, Chinese, French or German. If you want to contribute to the translations, see [dwv on Transifex](https://www.transifex.com/ivmartel/dwv/). The DICOM parsing has been improved and now support multi-frame data (but not encoded ones) and different character sets. A new tool has been added: Floodfill. 
+
+:checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.15.0) |
+:package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.15.0) |
+:blue_book: [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
+
+*Posted on July 21th, 2016*
+
 ##v0.14.0
 This release introduces web workers for the DICOM data decoding. It also adds integration into cloud storage, for now Google Drive and Dropbox.
 
