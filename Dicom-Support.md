@@ -48,11 +48,16 @@ Example:
  * [dicom.vital-it.ch](http://dicom.vital-it.ch) (dead?): [JPEG2000 demo data](http://dicom.vital-it.ch:8089/wado?requestType=WADO&contentType=application/dicom&studyUID=2.16.840.1.113669.632.20.1211.10000744858&seriesUID=1.3.6.1.4.1.19291.2.1.2.2413568109772100001&objectUID=1.3.6.1.4.1.19291.2.1.3.2413568110716100007)
  * [dicomserver.co.uk](http://www.dicomserver.co.uk): [chest data](http://www.dicomserver.co.uk/wado/WADO.asp?requestType=WADO&studyUID=1.3.6.1.4.1.25403.115052591696401.3136.20130107071516.1&seriesUID=1.3.6.1.4.1.25403.115052591696401.3136.20130107071516.2&objectUID=1.3.6.1.4.1.25403.115052591696401.3136.20130107071516.3&contentType=application/dicom)
 
-## Other
-
+## Pixel data
 File data storage, either one frame per file or multiple:
  * `Single-frame data`: :white_check_mark: (from start!)
- * `Multi-frame data`: :x: (see [#132](https://github.com/ivmartel/dwv/issues/132))
+ * `Multi-frame data`: :white_check_mark: since v0.15.0 (see [#132](https://github.com/ivmartel/dwv/issues/132))
+
+## Character sets
+ * without code extensions: :white_check_mark: since v0.15.0 (see [#248](https://github.com/ivmartel/dwv/issues/248))
+ * with code extensions: :x:
+
+## Radiotherapy
 
 The Part PS 3.3 of the DICOM Standard specifies the set of Information Object Definitions (IODs) which provide an abstract definition of real-world objects applicable to communication of digital medical information. The Attributes of an IOD describe the properties of a Real-World Object Instance. Related Attributes are grouped into [Modules](http://dicom.nema.org/dicom/2013/output/chtml/part03/chapter_C.html) which represent a higher level of semantics documented in the Module Specifications found in Annex C of the DICOM Standard. Source: [leadtools](http://www.leadtools.com/sdk/medical/dicom-spec.htm).
 
