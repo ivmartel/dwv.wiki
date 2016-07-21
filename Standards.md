@@ -28,6 +28,7 @@ Others
  * [David-dm](https://david-dm.org/): dependency up to date checker, [dwv page](https://david-dm.org/ivmartel/dwv)
  * [Coveralls](https://coveralls.io/) ([status](http://status.coveralls.io/)): test coverage, [dwv page](https://coveralls.io/github/ivmartel/dwv)
  * [Waffle](https://waffle.io/) ([status](http://status.waffle.io/)): planning tool, [dwv page](https://waffle.io/ivmartel/dwv)
+ * [Transifex](https://www.transifex.com): translations, [dwv page](https://www.transifex.com/ivmartel/dwv/)
 
 Future?
  * [Gemnasium](https://gemnasium.com/): dependency up to date checker
