@@ -5,6 +5,8 @@ This release improved the handling of annotations: their colour and legend can b
 :package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.17.0) |
 :blue_book: [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
 
+And also, a month ago, the repo reached its 300th :star:, thanks to all of you! Merry 🎄 !
+
 *Posted on December 23th, 2016*
 
 ##v0.16.0
