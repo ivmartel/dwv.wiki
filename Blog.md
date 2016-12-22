@@ -1,3 +1,12 @@
+##v0.17.0
+This release improved the handling of annotations: their colour and legend can be edited from a summary table, new drawings were added: arrow and free hand, the line has been renamed to ruler. To support this, the version of the state file was bumped to v0.2.
+
+:checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.17.0) |
+:package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.17.0) |
+:blue_book: [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
+
+*Posted on December 23th, 2016*
+
 ##v0.16.0
 This quick release adds a small commit to ease the decoding web workers configuration. 
 
