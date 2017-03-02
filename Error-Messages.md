@@ -14,6 +14,8 @@ Message: `RequestError: An error occurred while retrieving the file: (http) 0.`
 
 The data cannot be accessed, either because it does not exist, there has been a problem while transmitting it or because you do not have access permission to it. 
 
+The debug window of your browser should give you more info of the reason why the request did not succeed.
+
 One possible reason for permission denial can be related to [Same origin policy](http://en.wikipedia.org/wiki/Same-origin_policy). It forbids pages on different domains to access each others' data. Check your browser log for: 'Cross-Origin Request Blocked' in Firefox or 'No Access-Control-Allow-Origin' in Chrome. DWV should be hosted on the same server as the data or you need to enable Cross-Origin Resource Sharing (CORS), see [enable-cors.org](http://enable-cors.org/) for details.
 
 The same happens when accessing local file(s) from the dwv url. For development purposes, browsers do have a switch to allow this:
