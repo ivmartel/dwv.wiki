@@ -18,9 +18,4 @@ The debug window of your browser should give you more info of the reason why the
 
 One possible reason for permission denial can be related to [Same origin policy](http://en.wikipedia.org/wiki/Same-origin_policy). It forbids pages on different domains to access each others' data. Check your browser log for: 'Cross-Origin Request Blocked' in Firefox or 'No Access-Control-Allow-Origin' in Chrome. DWV should be hosted on the same server as the data or you need to enable Cross-Origin Resource Sharing (CORS), see [enable-cors.org](http://enable-cors.org/) for details.
 
-The same happens when accessing local file(s) from the dwv url. For development purposes, browsers do have a switch to allow this:
- * Google Chrome: launch with the `--disable-web-security` argument (see the [list](http://peter.sh/experiments/chromium-command-line-switches/#disable-web-security)),
- * Apple Safari: in Safari preferences, Advanced, tick 'Show Develop menu in menu bar'. Then in the develop menu, tick: 'Disable Local File Restrictions'.
- * Mozilla Firefox: in `about:config` set `security.fileuri.strict_origin_policy` to false (see [fileuri.strict_origin_policy](http://kb.mozillazine.org/Security.fileuri.strict_origin_policy)).
-
-For a more detailed procedure, see [How-to-run-things-locally](https://github.com/mrdoob/three.js/wiki/How-to-run-things-locally) on the three.js wiki.
+The same happens when accessing local file(s) from the dwv url. For development purposes, check this page: [How-to-run-things-locally](https://threejs.org/docs/#Manual/Getting_Started/How_to_run_things_locally) on the three.js wiki. I recommend using a local web server.
