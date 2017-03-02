@@ -1,6 +1,12 @@
-I recommend using Eclipse to develop dwv. Eclipse has plugins for javascript development (in the WebTools) that ease the code writing. Git, the version control used for dwv, is directly integrated in the IDE either by default or via a plugin (EGit). Eclipse project settings are available from the source root folder. 
+I used to recommend using Eclipse to develop dwv but it started to get a bit slow (not sure if it is due to bad settings) and therefore I switched to using a text editor. These days I like github's [Atom](https://atom.io/). 
+
+## Atom
+
+Atom is a text editor. I use the following extra packages: [linter-jshint](https://atom.io/packages/linter-jshint) (based on [linter](https://atom.io/packages/linter)) and [minimap](https://atom.io/packages/minimap).
 
 ## Eclipse
+
+Eclipse has plugins for javascript development (in the WebTools) that ease the code writing. Git, the version control used for dwv, is directly integrated in the IDE either by default or via a plugin (EGit). Eclipse project settings are available from the source root folder. 
 
 These tips were made for Eclipse Mars (4.5, 06/2015), Luna (4.4, 06/2014) and Kepler (4.3, 06/2013).
 
