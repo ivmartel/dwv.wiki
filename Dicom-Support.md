@@ -87,5 +87,5 @@ This list are the modules of interest:
  * DICOM is easy: [[http://dicomiseasy.blogspot.com.es/]]
  * David Clunie: [[http://www.dclunie.com/medical-image-faq/html/]]
  * Leadtools: [[http://www.leadtools.com/sdk/medical/dicom-spec.htm]]
- * Lookup: [[http://dicomlookup.com]] and [[http://www.dicomtags.com]]
+ * Lookup: [[http://dicomlookup.com]] and [[http://www.dicomtags.com]] and [[http://dicom.innolitics.com]]
  * GDCM: [[http://www.creatis.insa-lyon.fr/software/public/Gdcm/ConformanceSummary.html]] and [presentation](http://2011.rmll.info/IMG/pdf/gdcm.pdf)
