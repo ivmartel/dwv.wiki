@@ -1,4 +1,4 @@
-##v0.17.0
+## v0.17.0
 This release improved the handling of annotations: their colour and legend can be edited from a summary table, new drawings were added: arrow and free hand, the line has been renamed to ruler. To support this, the version of the state file was bumped to v0.2.
 
 :checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.17.0) |
@@ -9,7 +9,7 @@ And also, a month ago, the repo reached its 300th :star:, thanks to all of you! 
 
 *Posted on December 23th, 2016*
 
-##v0.16.0
+## v0.16.0
 This quick release adds a small commit to ease the decoding web workers configuration. 
 
 :checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.16.0) |
@@ -18,7 +18,7 @@ This quick release adds a small commit to ease the decoding web workers configur
 
 *Posted on August 23th, 2016*
 
-##v0.15.0
+## v0.15.0
 This release brings internationalisation. The interface can be in English, Russian, Chinese, French or German. If you want to contribute to the translations, see [dwv on Transifex](https://www.transifex.com/ivmartel/dwv/). The DICOM parsing has been improved and now support multi-frame data (but not encoded ones) and different character sets. A new tool has been added: Floodfill. 
 
 :checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.15.0) |
@@ -27,7 +27,7 @@ This release brings internationalisation. The interface can be in English, Russi
 
 *Posted on July 21th, 2016*
 
-##v0.14.0
+## v0.14.0
 This release introduces web workers for the DICOM data decoding. It also adds integration into cloud storage, for now Google Drive and Dropbox.
 
 :checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.14.0) |
@@ -36,7 +36,7 @@ This release introduces web workers for the DICOM data decoding. It also adds in
 
 *Posted on March 9th, 2016*
 
-##v0.13.0
+## v0.13.0
 This release allow for relative manifest files links which solves an issue with the dcm4chee integration. It also brings more events to attach to from your viewer.
 
 :checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.13.0) |
@@ -47,17 +47,17 @@ Coinciding with this release, today, the repo reached its 200th :star:, thanks t
 
 *Posted on November 20th, 2015*
 
-##Evolution of dwv visualised
+## Evolution of dwv visualised
 DWV is so old it has history! See [Evolution of dwv](https://www.youtube.com/watch?v=sEVukiBr0EI) by Landon Wilkins on youtube.
 
 *Posted on November 10th, 2015*
 
-##Wordpress plugin
+## Wordpress plugin
 Just published the [DICOM Support](https://wordpress.org/plugins/dicom-support/) wordpress plugin! It allows to write a blog post and attach DICOM data and a viewer to it. See examples in the [dwvblog](http://dwvblog.co.nf/).
 
 *Posted on October 22th, 2015*
 
-##v0.12.0
+## v0.12.0
 This release brings big changes to the web page structure. HTML element finding has been centralised and defaults to classes in a main div instead of id. The jquery core dependency has been removed.
 
 :checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.12.0) |
@@ -66,12 +66,12 @@ This release brings big changes to the web page structure. HTML element finding 
 
 *Posted on October 20th, 2015*
 
-##Evaluation of DICOM viewer software
+## Evaluation of DICOM viewer software
 This 'Evaluation of DICOM viewer software for workflow integration in clinical trials' [conference paper](http://proceedings.spiedigitallibrary.org/proceeding.aspx?articleid=2209781) makes an extensive comparison of DICOM viewers, including DWV!
 
 *Posted on October 15th, 2015*
 
-##v0.11.1
+## v0.11.1
 This release is a patch to version 0.11.1 that prevents page scroll and gives a proper error for non supported multi-frame data.
 
  * View the issues of milestone [0.11.1](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.11.1)
@@ -80,7 +80,7 @@ This release is a patch to version 0.11.1 that prevents page scroll and gives a 
 
 *Posted on September 30th, 2015*
 
-##v0.11.0
+## v0.11.0
 This release brings support for the DICOM files containing JPEG encoded data thanks to open source jpeg decoder libraries, namely jpg.js from @notmasteryet and JPEGLosslessDecoderJS from the @rii-mango project.
 
 The DICOM parser has been improved by using the DICOM dictionary only when needed. A wrapper class has been added to get the DICOM tags. It has been tested against dcmjs, a port of dcmtk via emscrypten, using the [dcmbench](https://github.com/ivmartel/dcmbench) project. At the same time the dictionary was update to the 2015 DICOM standard.
@@ -91,7 +91,7 @@ The DICOM parser has been improved by using the DICOM dictionary only when neede
 
 *Posted on September 18th, 2015*
 
-##v0.10.1
+## v0.10.1
 This release is a patch to version 0.10.0 that removes (and speeds-up) an unnecessary swap in the dicomParser.
 
  * View the issues of milestone [0.10.1](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.10.1)
@@ -100,12 +100,12 @@ This release is a patch to version 0.10.0 that removes (and speeds-up) an unnece
 
 *Posted on June 26th, 2015*
 
-##DICOM viewers review
+## DICOM viewers review
 DWV is among the 5 DICOM Viewers for any practice ([link](http://technologyadvice.com/medical/blog/5-dicom-viewers/)) that were reviewed by technologyadvice.com.
 
 *Posted on June 1st, 2015*
 
-##v0.10.0
+## v0.10.0
 Speeding up things! The parser gets a boost by avoiding some non needed copy of data and using a new JPEG2000 decoder. DICOM sequences get a better support. Adding optional event subscribing and simple state save as json.
 
  * View the issues of milestone [0.10.0](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.10.0)
@@ -114,12 +114,12 @@ Speeding up things! The parser gets a boost by avoiding some non needed copy of 
 
 *Posted on May 27th, 2015*
 
-##Web Medical Image Atlas
+## Web Medical Image Atlas
 Students from the Universidad Nacional Abierta y a Distancia of Bogotá published a paper about a [Open-Access Web-based Medical Image Atlas](http://www.sci.unal.edu.co/scielo.php?script=sci_arttext&pid=S1794-24702014000200003&lng=es&nrm=iso) using DWV.
 
 *Posted on May 5th, 2015*
 
-##v0.9.0
+## v0.9.0
 At last a simple API to set up the app! Allowed me to create a new test page in [tests/pacs/data](https://github.com/ivmartel/dwv/blob/master/tests/pacs/data/index.html) to check the DICOM loading. And also to create cool js fiddles, see the links on new [[API]] wiki page. The scroll tools has been promoted and a new protractor tool has been added. The release adds support for DICOM per slice rescale slope and intercept.
 
  * View the issues of milestone [0.9.0](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.9.0)
@@ -128,12 +128,12 @@ At last a simple API to set up the app! Allowed me to create a new test page in 
 
 *Posted on March 3rd, 2015*
 
-##VeNOS
+## VeNOS
 VeNOS, a Vendor Neutral Open Source DICOM Solution for Cloud-based Medical Image Sharing based on DWV was presented at this RSNA: see the [abstract](http://archive.rsna.org/2014/14006020.html) and the AuntMinnie [interview](http://www.auntminnie.com/index.aspx?sec=road&sub=pac_2014&pag=dis&itemId=108972).
 
 *Posted on November 30, 2014*
 
-##v0.8.0
+## v0.8.0
 This release brings compatibility with the [Orthanc](http://www.orthanc-server.com) PACS via a dedicated plugin: [DwvExplorer](https://github.com/ivmartel/DwvExplorer). Beware if you are loading local files via a url, the scheme has changed, you need to use a special repeated key: `file` (see [User-Stories](https://github.com/ivmartel/dwv/wiki/User-Stories) and issue [111](https://github.com/ivmartel/dwv/issues/111)). This release also brings drag and drop support.
 
  * View the issues of milestone [0.8.0](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.8.0)
@@ -142,7 +142,7 @@ This release brings compatibility with the [Orthanc](http://www.orthanc-server.c
 
 *Posted on November 24, 2014*
 
-##v0.7.1
+## v0.7.1
 This version brings back drawing quantification (yet only measures) and allows for drawings per slice.
 
  * View the issues of milestone [0.7.1](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.7.1+is%3Aclosed)
@@ -151,13 +151,13 @@ This version brings back drawing quantification (yet only measures) and allows f
 
 *Posted on September 18, 2014*
 
-##Integration with OpenClinica
+## Integration with OpenClinica
 
 [Tomas Skripcak](https://github.com/toskrip) made a speech at the [OpenClinica](https://www.openclinica.com/) 2014 Conference last June ([OC14](https://community.openclinica.com/conference/oc14program)) about his work on integrating OpenClinica with different IT systems. One of them is the Conquest PACS using DWV as a web viewer. You can find the presentation [here](https://community.openclinica.com/sites/fileuploads/akaza/cms-community/Tomas%20Skripcak%20-%20Lessons%20learned.pdf).
 
 *Posted on July 22, 2014*
 
-##v0.7.0
+## v0.7.0
 This version brings editable/undo-redoable/more stable shapes thanks to kineticjs. Connection to dcm4chee PACS is also now possible.
 
  * View the issues of milestone [0.7.0](https://github.com/ivmartel/dwv/issues?milestone=7&page=1&state=closed)
@@ -166,12 +166,12 @@ This version brings editable/undo-redoable/more stable shapes thanks to kineticj
 
 *Posted on June 28, 2014*
 
-##I Do Imaging
+## I Do Imaging
 DWV now has its entry in [idoimaging](http://idoimaging.com)! See the program [entry](http://idoimaging.com/program/417) and the related blog [post](http://idoimaging.com/blog/?p=401). There is even a dcm4chee PACS [server](http://data.idoimaging.com:8080/dcm4chee-web3/) set up from which you can launch DWV (user: guest, pass: guest). 
 
 *Posted on May 5th, 2014*
 
-##v0.6.0
+## v0.6.0
 This version brings more flexible and configurable viewers. See for example the new simple viewer on the demo page. All feedback are welcome!
  * View the issues of milestone [0.6.0](https://github.com/ivmartel/dwv/issues?milestone=10&page=1&state=closed)
  * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.6.0). 
@@ -179,7 +179,7 @@ This version brings more flexible and configurable viewers. See for example the 
 
 *Posted on February 24, 2014*
 
-##v0.5.1
+## v0.5.1
 First patch of the v0.5, this release uses the final jquery mobile version 1.4 and fixes hanging progress for the mobile version.
  * View the issues of milestone [0.5.1](https://github.com/ivmartel/dwv/issues?milestone=9&page=1&state=closed)
  * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.5.1). 
@@ -187,7 +187,7 @@ First patch of the v0.5, this release uses the final jquery mobile version 1.4 a
 
 *Posted on January 10, 2014*
 
-##v0.5.0
+## v0.5.0
 This new release adds support for JPEG 2000 DICOM data, uses the HTML application cache for off-line usage, starts some app supports (chrome and firefox OS) and introduces user help.
  * View the issues of milestone [0.5.0](https://github.com/ivmartel/dwv/issues?milestone=6&page=1&state=closed)
  * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.5.0). 
@@ -195,14 +195,14 @@ This new release adds support for JPEG 2000 DICOM data, uses the HTML applicatio
 
 *Posted on December 18, 2013*
 
-##v0.4.1
+## v0.4.1
 This one did not take long! There was a bug that made dwv not want to run with Internet Explorer (no support for a special array its' using). So for Internet Explorer I use the same code a for v0.3 which is a bit slower...
  * See the release [page](https://github.com/ivmartel/dwv/releases/tag/v0.4.1). 
  * Read the [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)
 
 *Posted on September 26, 2013*
 
-##v0.4.0
+## v0.4.0
 And voila the fourth version! The main new functionality is the support for multi-slice data in multi-files or multi-urls. In terms of development, a lot has happen: continuous integration (see [travis](https://travis-ci.org/ivmartel/dwv)) with code linting, testing, minifying and documentation (see [doc](http://ivmartel.github.io/dwv/demo/stable/doc/)). Github now provides binaries for releases so you can download the release zip file from the release page with everything to run dwv!
  
  * View the issues of milestone [0.4](https://github.com/ivmartel/dwv/issues?milestone=4&page=1&state=closed)
