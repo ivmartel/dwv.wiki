@@ -1,3 +1,13 @@
+## v0.18.0
+This release brings a better slice sorting using the DICOM orientation matrix and allows loading data with a per slice  window/level. I would also like to welcome a new team member: the greenkeeper bot 🚀 ! He makes sure the dependencies always stay up to date. 
+
+:checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.18.0) |
+:package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.18.0) |
+:blue_book: [doc](http://ivmartel.github.io/dwv/demo/stable/doc/) |
+:star: [371](https://en.wikipedia.org/wiki/371)
+
+*Posted on March 27th, 2017*
+
 ## v0.17.0
 This release improved the handling of annotations: their colour and legend can be edited from a summary table, new drawings were added: arrow and free hand, the line has been renamed to ruler. To support this, the version of the state file was bumped to v0.2.
 
