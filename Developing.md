@@ -89,9 +89,9 @@ If you are using [[Tortoise-git|http://code.google.com/p/tortoisegit/]], you nee
  1. Check [Platform support](https://github.com/ivmartel/dwv/wiki/Platform-support) by launching dwv on different machine/browsers...
  1. Check fiddles (links on the [[API]] wiki page)
  1. Update demo website: [gh-pages](https://github.com/ivmartel/dwv/tree/gh-pages) branch
-  * enable and check html web cache
-  * update Firefox Marketplace [app](https://marketplace.firefox.com/app/dwv/) 
-  * check Chrome application
+    * enable and check html web cache
+    * update Firefox Marketplace [app](https://marketplace.firefox.com/app/dwv/) 
+    * check Chrome application
  1. Create release from [github releases](https://github.com/ivmartel/dwv/releases) (also creates a tag)
  1. Create [[Snapshots]]
  1. Add a post to the [[Blog]]
