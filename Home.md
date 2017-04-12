@@ -33,5 +33,6 @@ It is released under GNU GPL license (see the license.txt at the root of the sou
 * [[Benchmark]]: similar initiatives
 * [[Developing]]: the steps and tools recommended to develop dwv
 * [[Javascript]]: javascript links
+* [[Module]]: dwv as a module
 
 
