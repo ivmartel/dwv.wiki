@@ -35,11 +35,11 @@ Web Access to Dicom persistent Objects (WADO): [Part 18](http://dicom.nema.org/d
 Arguments follow regular URI standard.
  * `requestType`: WADO. **Required**
  * `contentType`: **Required**
-  * application/dicom (see transfer syntax above for support)
-  * image/jpeg :white_check_mark: since v0.3
-  * image/gif :white_check_mark: since v0.3
-  * image/png :white_check_mark: since v0.3
-  * image/jp2 :x:
+   * application/dicom (see transfer syntax above for support)
+   * image/jpeg :white_check_mark: since v0.3
+   * image/gif :white_check_mark: since v0.3
+   * image/png :white_check_mark: since v0.3
+   * image/jp2 :x:
  * `studyUID`, `seriesUID`, `objectUID`. **Required**
  * `anonymise`: true or false.
  * If the type is image, then `rows`, `columns`, `windowWidth`, `windowCenter` and more can be specified.
