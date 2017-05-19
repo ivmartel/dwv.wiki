@@ -5,25 +5,25 @@ Main reference: [DICOM/2013](http://dicom.nema.org/dicom/2013/output/chtml/part0
 ## Transfer syntax
 See the [definition](http://dicom.nema.org/dicom/2013/output/chtml/part05/chapter_10.html) and the UID [list](http://dicom.nema.org/dicom/2013/output/chtml/part06/chapter_A.html#table_A-1).
 
- * `1.2.840.10008.1.2`: Implicit VR - Little Endian -> :white_check_mark: since v0.2
- * `1.2.840.10008.1.2.1`: Explicit VR - Little Endian -> :white_check_mark: since v0.2
+ * `1.2.840.10008.1.2`: Implicit VR - Little Endian -> :white_check_mark: *(since v0.2)*
+ * `1.2.840.10008.1.2.1`: Explicit VR - Little Endian -> :white_check_mark: *(since v0.2)*
  * `1.2.840.10008.1.2.1.99`: Deflated Explicit VR - Little Endian -> :x:
- * `1.2.840.10008.1.2.2`: Explicit VR - Big Endian -> :white_check_mark: since v0.2
+ * `1.2.840.10008.1.2.2`: Explicit VR - Big Endian -> :white_check_mark: *(since v0.2)*
  * `1.2.840.10008.1.2.4.100`: MPEG2 Image Compression -> :x:
- * `1.2.840.10008.1.2.4.5[0,1]`: JPEG -> :white_check_mark: since v0.11 (see [#61](https://github.com/ivmartel/dwv/issues/61))
- * `1.2.840.10008.1.2.4.[57,70]`: JPEG Lossless -> :white_check_mark: since v0.11 (see [#165](https://github.com/ivmartel/dwv/issues/165))
+ * `1.2.840.10008.1.2.4.5[0,1]`: JPEG -> :white_check_mark: *(since v0.11, see [#61](https://github.com/ivmartel/dwv/issues/61))*
+ * `1.2.840.10008.1.2.4.[57,70]`: JPEG Lossless -> :white_check_mark: *(since v0.11, see [#165](https://github.com/ivmartel/dwv/issues/165))*
  * `1.2.840.10008.1.2.4.5[others]`: retired JPEG -> :x:
  * `1.2.840.10008.1.2.4.6*`: retired JPEG -> :x:
  * `1.2.840.10008.1.2.4.8*`: JPEG-LS -> :x: 
- * `1.2.840.10008.1.2.4.9*`: JPEG 2000 -> :white_check_mark: since v0.5 (see [#131](https://github.com/ivmartel/dwv/issues/131))
+ * `1.2.840.10008.1.2.4.9*`: JPEG 2000 -> :white_check_mark: *(since v0.5, see [#131](https://github.com/ivmartel/dwv/issues/131))*
  * `1.2.840.10008.1.2.5`: RLE -> :x:
 
 ## Photometric Interpretation
 See the [definition](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_C.7.html#sect_C.7.6.3.1.2). The planar configuration ([definition](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_C.7.html#sect_C.7.6.3.1.3)) is used to define the memory layout of colour images.
- * `MONOCHROME1` -> :white_check_mark: since v0.2
- * `MONOCHROME2` -> :white_check_mark: since v0.3
+ * `MONOCHROME1` -> :white_check_mark: *(since v0.2)*
+ * `MONOCHROME2` -> :white_check_mark: *(since v0.3)*
  * `PALETTE COLOUR` -> :x:
- * `RGB` -> :white_check_mark: since v0.3 (both planar configuration)
+ * `RGB` -> :white_check_mark: *(since v0.3, both planar configuration)*
  * `YBR` -> :x:
 
 ## Data elements
@@ -36,9 +36,9 @@ Arguments follow regular URI standard.
  * `requestType`: WADO. **Required**
  * `contentType`: **Required**
    * application/dicom (see transfer syntax above for support)
-   * image/jpeg :white_check_mark: since v0.3
-   * image/gif :white_check_mark: since v0.3
-   * image/png :white_check_mark: since v0.3
+   * image/jpeg :white_check_mark: *(since v0.3)*
+   * image/gif :white_check_mark: *(since v0.3)*
+   * image/png :white_check_mark: *(since v0.3)*
    * image/jp2 :x:
  * `studyUID`, `seriesUID`, `objectUID`. **Required**
  * `anonymise`: true or false.
@@ -50,11 +50,11 @@ Example:
 
 ## Pixel data
 File data storage, either one frame per file or multiple:
- * `Single-frame data`: :white_check_mark: (from start!)
- * `Multi-frame data`: :white_check_mark: since v0.15.0 (see [#132](https://github.com/ivmartel/dwv/issues/132))
+ * `Single-frame data`: :white_check_mark: *(from start!)*
+ * `Multi-frame data`: :white_check_mark: *(since v0.15.0, see [#132](https://github.com/ivmartel/dwv/issues/132))*
 
 ## Character sets
- * without code extensions: :white_check_mark: since v0.15.0 (see [#248](https://github.com/ivmartel/dwv/issues/248))
+ * without code extensions: :white_check_mark: *(since v0.15.0, see [#248](https://github.com/ivmartel/dwv/issues/248))*
  * with code extensions: :x:
 
 ## Radiotherapy
