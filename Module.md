@@ -40,6 +40,8 @@ Links:
  * [NPM](https://www.npmjs.com/)
  * `package.json` [standard](https://docs.npmjs.com/files/package.json)
 
+For development purposes, you can create your own npm package by calling `npm pack` in the root folder. You can then install it using `npm install dwv-#.tgz`.
+
 ## Bower
 
 Bower is a package manager for web components: it downloads them and puts them in a `bower_components` folder that you can then reference in your web page. To install dwv and its dependencies run:
@@ -53,6 +55,8 @@ During development, you can use local folders. Publicise a folder containing a `
 Links:
  * [Bower](https://bower.io/)
  * `bower.json` [standard](https://github.com/bower/spec/blob/master/json.md)
+
+For development purposes, you can link bower to the dwv source folder, run `bower link` in the root folder. Then call `bower link dwv` in your project folder.
 
 ## AMD
 
