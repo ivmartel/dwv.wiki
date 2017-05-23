@@ -40,7 +40,7 @@ Links:
  * [NPM](https://www.npmjs.com/)
  * `package.json` [standard](https://docs.npmjs.com/files/package.json)
 
-For development purposes, you can create your own npm package by calling `npm pack` in the root folder. You can then install it using `npm install dwv-#.tgz`.
+For development purposes, you can create your own npm package by calling `npm pack` in the root folder. You can then install it in your project folder using `npm install dwv-#.tgz`.
 
 ## Bower
 
