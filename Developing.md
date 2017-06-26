@@ -93,6 +93,7 @@ If you are using [[Tortoise-git|http://code.google.com/p/tortoisegit/]], you nee
     * enable and check html web cache
     * update Firefox Marketplace [app](https://marketplace.firefox.com/app/dwv/) 
     * check Chrome application
+ 1. Copy release into the `dist` folder
  1. Create release from [github releases](https://github.com/ivmartel/dwv/releases) (also creates a tag)
  1. Publish npm package
  1. Create [[Snapshots]]
