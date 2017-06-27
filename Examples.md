@@ -13,3 +13,8 @@ Displays:
  * [display example #3](https://jsfiddle.net/ivmartel/hmetaz6f/): with multiple slices.
  * [display example #3.1](https://jsfiddle.net/ivmartel/zvt0xemc/): multiple slices and slider (using events).
  * The [simplistic viewer](https://github.com/ivmartel/dwv/tree/master/viewers/simplistic) (in action [here](https://ivmartel.github.io/dwv/demo/stable/viewers/simplistic/index.html?input=https%3A%2F%2Fraw.githubusercontent.com%2Fivmartel%2Fdwv%2Fmaster%2Ftests%2Fdata%2Fbbmri-53323851.dcm)) is a good next level example.
+
+## Module
+
+DICOM parsing:
+ * [parser example #1](https://runkit.com/ivmartel/runkit-npm-dwv): parse DICOM data and display a tag.
