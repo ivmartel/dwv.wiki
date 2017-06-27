@@ -1,3 +1,22 @@
+## v0.20.0
+This release brings support for zipped DICOM files via a quite big re-factoring of the I/O classes. It also brings configurable overlays (via the overlay files in the locales folder), thanks @tmskmr for the initial pull request! The application is now also available in Spanish and Italian, thanks to the translation team! 
+
+:checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.20.0) |
+:package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.20.0) |
+:blue_book: [doc](http://ivmartel.github.io/dwv/demo/stable/doc/) |
+:star: [426](https://en.wikipedia.org/wiki/426)
+
+*Posted on June 28th, 2017*
+
+## v0.19.0
+This release focuses on sorting out dependencies and making dwv module compatible. Dependencies have been updated (Konva and i18next). The release files are now included in the `dist` folder.
+
+:checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.19.0) |
+:package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.19.0) |
+:blue_book: [doc](http://ivmartel.github.io/dwv/demo/stable/doc/) |
+
+*Released on April 12th, Posted on June 28th, 2017*
+
 ## v0.18.0
 This release brings a better slice sorting using the DICOM orientation matrix and allows loading data with a per slice  window/level. I would also like to welcome a new team member: the greenkeeper bot 🚀 ! He makes sure the dependencies always stay up to date. 
 
