@@ -1,7 +1,7 @@
 ## Documentation
 
 The latest code documentation can be found there: [trunk](https://ivmartel.github.io/dwv/demo/trunk/doc/)
-and [stable](https://ivmartel.github.io/dwv/demo/stable/doc/).
+and [stable](https://ivmartel.github.io/dwv/demo/stable/doc/). Checkout the [[Examples]] page for simple example usage of the library.
 
 ## Events
 
@@ -25,7 +25,3 @@ Here is the list of events:
  * `colour-change`: sent when the colour map is changed,
  * `position-change`: sent when the position is changed,
  * `slice-change`: sent when the slice is changed.
-
-## Fiddle
-
-Some fiddles for you to play... moved to the [[Examples]] page...
