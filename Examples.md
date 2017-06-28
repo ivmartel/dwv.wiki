@@ -16,5 +16,5 @@ Displays:
 
 ## Module
 
-DICOM parsing:
+DICOM parsing using node:
  * [parser example #1](https://runkit.com/ivmartel/runkit-npm-dwv): parse DICOM data and display a tag.
