@@ -1,11 +1,11 @@
 These are the standards that should be used when coding for this project.
 
  * Code:  
-  * Check with [JShint](http://www.jshint.com/) (and the Eclipse plugin, see [[Developing]])
-  * Follow [crockford](http://javascript.crockford.com/code.html), [google](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml) and this drupal [page](https://drupal.org/node/172169),
-  * No variables or functions should be defined in the global namespace, all should be in the `dwv` var,
-  * Favour function expression (`a=function()`) rather than function declaration (`function a()`), see [link](http://javascriptweblog.wordpress.com/2010/07/06/function-declarations-vs-function-expressions/). It allows to put them in the global `dwv` object,
-  * Use design patterns from [dofactory](http://www.dofactory.com/Patterns/Patterns.aspx) and [addyosmani](http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/)
+   * Check with [JShint](http://www.jshint.com/) (and the Eclipse plugin, see [[Developing]])
+   * Follow [crockford](http://javascript.crockford.com/code.html), [google](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml) and this drupal [page](https://drupal.org/node/172169),
+   * No variables or functions should be defined in the global namespace, all should be in the `dwv` var,
+   * Favour function expression (`a=function()`) rather than function declaration (`function a()`), see [link](http://javascriptweblog.wordpress.com/2010/07/06/function-declarations-vs-function-expressions/). It allows to put them in the global `dwv` object,
+   * Use design patterns from [dofactory](http://www.dofactory.com/Patterns/Patterns.aspx) and [addyosmani](http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/)
  * Test: use of [QUnit](http://docs.jquery.com/QUnit) and coverage with [blanket](http://www.blanketjs.org/),
  * Documentation: use of [yuidoc](http://yui.github.io/yuidoc/) (see the tags [reference](http://yui.github.io/yuidoc/syntax/index.html)),
  * Versioning: [Semantic Versioning](http://semver.org/)
