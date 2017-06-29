@@ -11,11 +11,11 @@ Other ideas:
 * Use [dat-gui](https://github.com/dataarts/dat.gui)?
 * Other gestures? w3c [demos](http://www.w3.org/community/ar/demos-and-projects/) (see [therapixel](http://www.therapixel.com/) or [tedcas](http://www.tedcas.com/))
 * register on stores:
- * [Firefox](https://marketplace.firefox.com/): see [quick start](https://marketplace.firefox.com/developers/docs/quick_start), [Mozilla Demo](https://developer.mozilla.org/en-US/demos/)
- * [Google Play](https://play.google.com/store): see [publish](https://developers.google.com/chrome/web-store/docs/publish)
- * [Google Chrome](https://chrome.google.com/webstore): [web apps on mobile](https://github.com/MobileChromeApps/mobile-chrome-apps/blob/master/README.md), [drive app](https://developers.google.com/drive/v3/web/listing)
- * [Windows Apps](http://www.windowsphone.com/en-us/store/featured-apps)
- * [Amazon Apps](http://amazon.com/mobileapps)
+  * [Firefox](https://marketplace.firefox.com/): see [quick start](https://marketplace.firefox.com/developers/docs/quick_start), [Mozilla Demo](https://developer.mozilla.org/en-US/demos/)
+  * [Google Play](https://play.google.com/store): see [publish](https://developers.google.com/chrome/web-store/docs/publish)
+  * [Google Chrome](https://chrome.google.com/webstore): [web apps on mobile](https://github.com/MobileChromeApps/mobile-chrome-apps/blob/master/README.md), [drive app](https://developers.google.com/drive/v3/web/listing)
+  * [Windows Apps](http://www.windowsphone.com/en-us/store/featured-apps)
+  * [Amazon Apps](http://amazon.com/mobileapps)
 * cloud pickers: [google](https://developers.google.com/picker/docs/), [dropbox](https://www.dropbox.com/developers/chooser#javascript), Microsoft [onedrive](https://dev.onedrive.com/sdk/js-v6/js-picker-open.htm)
 * cloud apps: [cozy](https://cozy.io), [owncloud](https://owncloud.org/)
 
