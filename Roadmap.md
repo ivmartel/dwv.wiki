@@ -5,10 +5,7 @@ Other ideas:
 * Follow [BIR](http://wiki.ihe.net/index.php?title=Basic_Image_Review) requirements
 * [MPR](http://en.wikipedia.org/wiki/X-ray_computed_tomography#Multiplanar_reconstruction)
 * Better quantification with object properties window
-* WebGL:
- * for example for projections as kyle, for 3D rendering...
- * Still no support on ios: [caniuse:webgl](http://caniuse.com/webgl), maybe [soon](http://blog.playcanvas.com/apple-embraces-webgl/)
- * WebGL on Chrome for Android is sometimes not activated due to hardware restrictions, go to about://flags and disable ignore-gpu-blacklist (first one), also see chrome://gpu for diagnostic
+* WebGL ([caniuse:webgl](http://caniuse.com/webgl)): for example for projections as kyle, for 3D rendering...
 * Use [OpenLayers](http://en.wikipedia.org/wiki/OpenLayers) (as 3dicom)?
 * Validate html
 * Use [dat-gui](https://github.com/dataarts/dat.gui)?
