@@ -24,3 +24,6 @@ Examples apps: [Sketchpad](http://mugtug.com/sketchpad/), [Zwibbler](http://stev
  * Example apps: [Aviary](http://www.aviary.com), [Pixlr](http://pixlr.com/), [Photoshop Express](http://www.photoshop.com/products/mobile/express)
  * iphone simulator: http://iphone4simulator.com/, also see [iOS Human Interface Guidelines](https://developer.apple.com/library/safari/#documentation/UserExperience/Conceptual/MobileHIG/Introduction/Introduction.html)
  * android simulator: using the Android SDK from http://developer.android.com (see also steps from [buildcontext android-browser-emulator](http://buildcontext.com/blog/2011/android-browser-emulator-windows-7-nexus-s-xoom-tablet)
+
+## Other
+I did not know where to put this link, so here it is: [star-history/#ivmartel/dwv](http://www.timqian.com/star-history/#ivmartel/dwv)...
