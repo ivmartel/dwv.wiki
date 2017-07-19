@@ -28,11 +28,12 @@ It is released under GNU GPL license (see the license.txt at the root of the sou
 
 ## Development Documentation
 * [[API]]: dwv's application program interface
+* [[Module]]: dwv as a module
+* [[Examples]]: running examples of dwv
 * [[Standards]]: standards I try to follow
 * [[Roadmap]]: ideas for the future
 * [[Benchmark]]: similar initiatives
 * [[Developing]]: the steps and tools recommended to develop dwv
 * [[Javascript]]: javascript links
-* [[Module]]: dwv as a module
 
 
