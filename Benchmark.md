@@ -1,64 +1,67 @@
 ## Free Software
 
+_[last updated 02/08/2017]_
+
 ### HTML5
 For Images:
 
- * [medview](https://github.com/jap1968/medview) (GPL, on github) from [jap1968](https://github.com/jap1968) (maintainer of the ex [stratos-viewer](http://sourceforge.net/projects/stratos-viewer/))
- * [webDICOM](https://github.com/mi-kas/webDICOM) (GPL, on github) from [mi-kas](https://github.com/mi-kas)
- * [jsdicom](https://github.com/infogosoft/jsdicom) (GPL, on github) from [Infogosoft](http://www.infogosoft.com/)
- * Kiles' [blog](http://kile.stravaganza.org/blog) (last DICOM post 08/2011)
- * Ajaxians' [blog](http://ajaxian.kr/2010/05/22/dicom-client-on-google-chrome-browser-using-html5/) (post of 05/2010)
- * [dicomsee](http://dicomsee.appspot.com/)
- * thread from [dcm4che](http://forums.dcm4che.org/jiveforums/thread.jspa?threadID=2509) (thread of 05/2010)
- * [Oviyam](http://oviyam.raster.in/), related to dcm4che see [OV](http://www.dcm4che.org/confluence/display/OV/Home)
- * [Study Centric](https://github.com/cbmi/studycentric) or [here](http://chopcbmi.org/2012/10/24/studycentric-developing-a-research-oriented-open-source-web-based-dicom-viewer/)
- * [desk](http://www.creatis.insa-lyon.fr/site/en/desk) from [Creatis](http://www.creatis.insa-lyon.fr) (Lyon)
- * [cornerstone](https://github.com/chafey/cornerstone) (MIT, on github) by [Chris Hafey](https://github.com/chafey)
- * [dicombinator](https://github.com/jamesrowen/dicombinator) by [James Rowen](https://github.com/jamesrowen)
- * [dcmjs](https://github.com/commontk/dcmjs) by [CTK](https://github.com/commontk)
+ * (_the origins_) "Proof of Concept - View 16 bit DICOM images in the browser without a plugin" from [dcm4che](http://forums.dcm4che.org/jiveforums/thread.jspa?threadID=2509) (05/2010)
+ * [Viewers](https://github.com/OHIF/Viewers) (MIT): by [OHIF](https://github.com/OHIF)
+ * [cornerstone](https://github.com/chafey/cornerstone) and [dicomParser](https://github.com/chafey/dicomParser) (MIT): by [chafey](https://github.com/chafey)
+ * [Papaya](https://github.com/rii-mango/Papaya) and [Daikon](https://github.com/rii-mango/Daikon) (BSD-3): by [rii-mango](https://github.com/rii-mango)
+ * [medview](https://github.com/jap1968/medview) (GPL): by [jap1968](https://github.com/jap1968) (maintainer of the ex [stratos-viewer](http://sourceforge.net/projects/stratos-viewer/), last commit 07/2013)
+ * [webDICOM](https://github.com/mi-kas/webDICOM) (GPL): by [mi-kas](https://github.com/mi-kas) (last commit 01/2014)
+ * [jsdicom](https://github.com/infogosoft/jsdicom) (GPL): by [infogosoft](https://github.com/infogosoft) (last commit 05/2013)
+ * [dicombinator](https://github.com/jamesrowen/dicombinator) (license?): "App for viewing and annotating medical images" by [jamesrowen](https://github.com/jamesrowen)
+ * [dcmjs](https://github.com/commontk/dcmjs): "javascript cross-compile of dcmtk" by [CTK](https://github.com/commontk)
+ * [studycentric](https://github.com/cbmi/studycentric) (BSD): "research DICOM viewer", by [cbmi](https://github.com/cbmi), see blog [post](https://chopdbhi.wordpress.com/2012/10/24/studycentric-developing-a-research-oriented-open-source-web-based-dicom-viewer/) (last commit 09/2016)
+ * Kiles' viewer: see demos on his [blog](http://kile.stravaganza.org/blog) (last DICOM post 08/2011)
+ * [Oviyam](http://oviyam.raster.in/): related to dcm4che, also see [OV](http://www.dcm4che.org/confluence/display/OV/Home) (GPL but not too clear where the source code it)
+ * [dicomsee](http://dicomsee.appspot.com/): viewer (origin?)
 
-See also this post on : [healthcareit.stackexchange](http://healthcareit.stackexchange.com/questions/529/developing-an-open-source-html5-dicom-viewer). Google search for [dicom+web+viewer+html5](http://www.google.com/search?hl=en&q=dicom+web+viewer+html5), Github search for [dicom+js](https://github.com/search?l=JavaScript&q=dicom&search_target=global&type=Repositories).
+Google search for [dicom+web+viewer+html5](http://www.google.com/search?hl=en&q=dicom+web+viewer+html5), Github search for [dicom+js](https://github.com/search?l=JavaScript&q=dicom&search_target=global&type=Repositories).
 
 For Meshes or more:
 
- * [ParaViewWeb](http://paraview.org/Wiki/ParaViewWeb) from [Kitware](http://www.kitware.com/), US
- * [XTK](http://www.goxtk.com/) and commercial [Slicedrop](http://slicedrop.com/) from Boston, US
- * [open-3d-viewer](http://code.google.com/p/open-3d-viewer/) (with the cow example)
- * [three](http://threejs.org/) from [Mr Doob](http://www.mrdoob.com/)
+ * [three.js](https://github.com/mrdoob/three.js) (MIT): by [mrdoob](https://github.com/mrdoob)
+ * [paraviewweb](https://kitware.github.io/paraviewweb/) (BSD-3): by [kitware](https://github.com/kitware)
+ * [ami](https://github.com/FNNDSC/ami) (MIT): by [FNNDSC](https://github.com/FNNDSC)
+ * [XTK](https://github.com/xtk/X) (MIT): commercial version [Slicedrop](http://slicedrop.com/) (last commit 08/2016)
+ * [open-3d-viewer](http://code.google.com/p/open-3d-viewer/) (apache): with the cow example
+ * [desk](https://github.com/valette/desk) (CeCILL-B, on github): "HTML5 solution for remote processing and visualization" by [valette](https://github.com/valette) @ [Creatis](http://www.creatis.insa-lyon.fr) (Lyon)
 
 ### Other language
- * [Weasis](http://www.dcm4che.org/confluence/display/WEA/Home), related to dcm4che. Tech: **Java**
- * [droid-dicom-viewer](http://code.google.com/p/droid-dicom-viewer/) or on [Google Play](https://play.google.com/store/apps/details?id=be.ac.ulb.lisa.idot.android.dicomviewer), from Pierre Malarme (copyright 2011), ex [ADIView](https://sites.google.com/site/adiview) Tech: **Java** (Android)
- * [webMango](http://ric.uthscsa.edu/mango/index.html) from the [Research Imaging Institute](http://rii.uthscsa.edu/), San Antonio, Texas. Tech: **Java**
- * [simply-dicom](https://github.com/cpboyd/simply-dicom) from [cpboyd](https://github.com/cpboyd). Tech: **Java**
+ * [Weasis](http://www.dcm4che.org/confluence/display/WEA/Home): related to dcm4che. Tech: **Java**
+ * [droid-dicom-viewer](http://code.google.com/p/droid-dicom-viewer/): from Pierre Malarme (copyright 2011, [Google Play](https://play.google.com/store/apps/details?id=be.ac.ulb.lisa.idot.android.dicomviewer)), ex [ADIView](https://sites.google.com/site/adiview) Tech: **Java** (Android)
+ * [webMango](http://ric.uthscsa.edu/mango/index.html): by the [Research Imaging Institute](http://rii.uthscsa.edu/), San Antonio, Texas (authors of Papapya, see above). Tech: **Java**
+ * [simply-dicom](https://github.com/cpboyd/simply-dicom): by [cpboyd](https://github.com/cpboyd). Tech: **Java**
 
 ## Commercial
 
 ### HTML5
- * [pacs2u](http://www.pacs2u.com/) from [Infomedica](http://www.infomedica.hr/) (Croatia) (last post 10/2012). See also [ioverglobe](http://www.ioverglobe.com/).
- * [viewer](http://www.youtube.com/watch?v=keAaRxQ782M) from [Medikka](http://www.medikka.com/) (Spain, related to kyle?).
- * [transdicom](http://www.trans-consult.org/products/transdicom-html5-webviewer/) from [trans-consult](http://www.trans-consult.org) (Romania).
- * KMIIS from [Kanteron](http://www.kanteron.com) (Valencia). See linkedin [entry](http://www.linkedin.com/company/kanteron-systems/kmiis-kanteron-medical-imaging-integrated-server-1856632/product) for HTML5 claim, medfloss [entry](http://www.medfloss.org/node/105) for open source details.
- * [Dicom Web Viewer](http://productos.3dicom.es/3Dicom_Viewer.html) from [3dicom](http://www.3dicom.es/) (Valencia). In fact implemented by [Cuatroochenta](http://www.cuatroochenta.com), see [page](http://www.cuatroochenta.com/portfolio/3dicom-viewer/) and [annonce](http://www.cuatroochenta.com/cuatroochenta-desarrolla-para-3dicom-un-visor-web-de-imagenes-radiologicas-con-la-tecnologia-de-los-mapas-on-line-para-mejorar-la-telerradiologia-en-clinicas-y-hospitales/)
- * PacsViewer from [bmd-software](http://www.bmd-software.com) (Aveiro, Protugal).
- * [ClariPACS](http://www.claripacs.com/) from [Stanford Medicine](http://med.stanford.edu/) (US). [Reference ](http://www.auntminnie.com/index.aspx?d=1&sec=sup&sub=pac&pag=dis&ItemID=102477) in auntminnie.
- * [PacsOnWeb](http://www.dobcomed.com/pacsonweb/en/home.php) from [Dobcomed](http://www.dobcomed.com/) (Belgium).
- * [NilRead](http://www.clarontech.com/nil-read.php) from [Claron](http://www.clarontech.com) (Canada)
- * [Image32](https://www.image32.com) (California)
+ * viewer by [Infomedica](http://www.infomedica.hr/) (Croatia, last post 10/2012): see also [ioverglobe](http://www.ioverglobe.com/)
+ * [viewer](http://www.youtube.com/watch?v=keAaRxQ782M) from [Medikka](http://www.medikka.com/) (Spain, related to kyle?)
+ * viewer by [Kanteron](http://www.kanteron.com) (Valencia): see medfloss [entry](http://www.medfloss.org/node/105) for open source details
+ * viewer by [Cuatroochenta](http://www.cuatroochenta.com): see [page](http://www.cuatroochenta.com/portfolio/3dicom-viewer/) and [annonce](http://www.cuatroochenta.com/cuatroochenta-desarrolla-para-3dicom-un-visor-web-de-imagenes-radiologicas-con-la-tecnologia-de-los-mapas-on-line-para-mejorar-la-telerradiologia-en-clinicas-y-hospitales/)
+ * PacsViewer from [bmd-software](http://www.bmd-software.com) (Aveiro, Protugal)
+ * [ClariPACS](http://www.claripacs.com/) from [Stanford Medicine](http://med.stanford.edu/) (US): [reference ](http://www.auntminnie.com/index.aspx?d=1&sec=sup&sub=pac&pag=dis&ItemID=102477) in auntminnie
+ * [PacsOnWeb](http://www.dobcomed.com/en/pacsonweb) from [Dobcomed](http://www.dobcomed.com/) (Belgium)
+ * [nilread](http://www.kofax.com/solutions/industry-solutions/healthcare/enterprise-imaging/nilread-enterprise-viewer) by [Kofax](http://www.kofax.com) (Canada, ex Claron)
+ * [Citrix healthcare](https://www.citrix.com/solutions/healthcare/)  (California, ex [Image32](https://www.image32.com))
  * [Cleome](http://clearcanvas.ca/Products/Cleome/tabid/528/Default.aspx) from [ClearCanvas](http://clearcanvas.ca) (Canada)
- * [ORS Visual Web](http://www.theobjects.com/en/products/web/index.php) from [ORS](http://www.theobjects.com) (Canada)
- * [Vue Motion](http://www.carestream.com/vue-motion.html) by [Carestream](http://www.carestream.com) (USA). First FDA approved in 2011, see the imedicalapps [test](http://www.imedicalapps.com/2011/12/review-vue-motion-medical-image-viewer/).
- * [VitreaView](http://www.vitalimages.com/solutions/universal-viewing) from [Vital Images](http://www.vitalimages.com) (Minnesota, part of Toshiba medical)
- * Viewer from [DicomGrid](http://www.dicomgrid.com) (Phoenix)
- * [MedXT](https://www.medxt.com/) (San Francisco)
+ * [ORS Visual Web](http://www.theobjects.com/orsvisual/web.html) from [ORS](http://www.theobjects.com) (Canada)
+ * [Vue Zero footprint](https://www.carestream.com/en/us/medical/products/vue-healthit/carestream-vue-zero-footprint-explorer) by [Carestream](http://www.carestream.com) (USA): first FDA approved in 2011, see the imedicalapps [test](http://www.imedicalapps.com/2011/12/review-vue-motion-medical-image-viewer/)
+ * [vitrea-enterprise-viewer](http://www.vitalimages.com/enterprise-visualization/vitrea-enterprise-viewer/) from [Vital Images](http://www.vitalimages.com) (Minnesota, part of Toshiba medical): collaborates with [Karoshealth](https://www.karoshealth.com)
+ * Viewer from [AmbraHealth](https://ambrahealth.com/) (Phoenix, ex DicomGrid)
+ * [BoxDicom](https://boxdicom.com/) (San Francisco, ex MedXt)
  * [ECS Imaging](http://imaging.evolucare.com/PACS-web-hospitalier.html) from [Evolucare](http://imaging.evolucare.com) (France)
  * [Medimsight](https://www.medimsight.com/) (Madrid, Spain): uses XTK
- * [MedDream](http://www.softneta.com/meddream.html) from [Sofneta](http://www.softneta.com) (Lithuania, [twitter](https://twitter.com/Softneta)), used by the [dicomlibrary](http://www.dicomlibrary.com/) project.
+ * [MedDream](http://www.softneta.com/meddream.html) from [Sofneta](http://www.softneta.com) (Lithuania, [twitter](https://twitter.com/Softneta)): used by the [dicomlibrary](http://www.dicomlibrary.com/) project
 
 For Meshes or more:
- * [Visiblepatient](http://visiblepatient.eu/) from [IRCAD](http://www.ircad.fr/), Strasbourg, France
- * [Zygotebody](http://www.zygotebody.com/) from [Zygote](http://www.zygote.com/), American Fork, Utah
- * [BioDigital Human](https://www.biodigitalhuman.com), New York
+ * [Visiblepatient](http://visiblepatient.eu/): from [IRCAD](http://www.ircad.fr/), Strasbourg, France
+ * [Zygotebody](http://www.zygotebody.com/): from [Zygote](http://www.zygote.com/), American Fork, Utah
+ * [BioDigital Human](https://www.biodigitalhuman.com) (New York)
 
 ### Other language
  * [Leadtools](http://www.leadtools.com/sdk/medical/dicom.htm): imaging sdk, see the [demo](http://demo.leadtools.com/MedicalViewer/) and code on [codeproject](http://www.codeproject.com/Articles/397527/HTML5-Zero-Footprint-Viewer-for-DICOM-and-PACS) (Charlotte, US). Tech: **?**
