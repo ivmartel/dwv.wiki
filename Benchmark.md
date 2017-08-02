@@ -1,6 +1,6 @@
-## Free Software
-
 _[last updated 02/08/2017]_
+
+## Free Software
 
 ### HTML5
 For Images:
