@@ -56,6 +56,7 @@ For Meshes or more:
  * [BoxDicom](https://boxdicom.com/) (San Francisco, ex MedXt)
  * [ECS Imaging](http://imaging.evolucare.com/PACS-web-hospitalier.html) from [Evolucare](http://imaging.evolucare.com) (France)
  * [Medimsight](https://www.medimsight.com/) (Madrid, Spain): uses XTK
+ * [Quibim](http://quibim.com/) (Valencia, Spain): store + process
  * [MedDream](http://www.softneta.com/meddream.html) from [Sofneta](http://www.softneta.com) (Lithuania, [twitter](https://twitter.com/Softneta)): used by the [dicomlibrary](http://www.dicomlibrary.com/) project
  * [NucleusHealth](http://nucleushealth.io/) (US)
 
