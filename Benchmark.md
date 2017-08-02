@@ -59,6 +59,7 @@ For Meshes or more:
  * [Quibim](http://quibim.com/) (Valencia, Spain): store + process
  * [MedDream](http://www.softneta.com/meddream.html) from [Sofneta](http://www.softneta.com) (Lithuania, [twitter](https://twitter.com/Softneta)): used by the [dicomlibrary](http://www.dicomlibrary.com/) project
  * [NucleusHealth](http://nucleushealth.io/) (US)
+ * [Osimis](http://www.osimis.io) (Belgium): the company now behind [Orthanc](http://www.orthanc-server.com/)
 
 For Meshes or more:
  * [Visiblepatient](http://visiblepatient.eu/): from [IRCAD](http://www.ircad.fr/), Strasbourg, France
