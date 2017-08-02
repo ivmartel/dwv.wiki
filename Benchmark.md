@@ -26,7 +26,7 @@ For Meshes or more:
  * [three.js](https://github.com/mrdoob/three.js) (MIT): by [mrdoob](https://github.com/mrdoob)
  * [paraviewweb](https://kitware.github.io/paraviewweb/) (BSD-3): by [kitware](https://github.com/kitware)
  * [ami](https://github.com/FNNDSC/ami) (MIT): by [FNNDSC](https://github.com/FNNDSC)
- * [XTK](https://github.com/xtk/X) (MIT): commercial version [Slicedrop](http://slicedrop.com/) (last commit 08/2016)
+ * [XTK](https://github.com/xtk/X) (MIT): demo [Slicedrop](http://slicedrop.com/) (last commit 08/2016)
  * [open-3d-viewer](http://code.google.com/p/open-3d-viewer/) (apache): with the cow example
  * [desk](https://github.com/valette/desk) (CeCILL-B, on github): "HTML5 solution for remote processing and visualization" by [valette](https://github.com/valette) @ [Creatis](http://www.creatis.insa-lyon.fr) (Lyon)
 
