@@ -29,7 +29,8 @@ Others
  * [Coveralls](https://coveralls.io/) ([status](http://status.coveralls.io/)): test coverage, [dwv page](https://coveralls.io/github/ivmartel/dwv)
  * [Waffle](https://waffle.io/) ([status](http://status.waffle.io/)): planning tool, [dwv page](https://waffle.io/ivmartel/dwv)
  * [Transifex](https://www.transifex.com): translations, [dwv page](https://www.transifex.com/ivmartel/dwv/)
+ * [Greenkeeper](https://greenkeeper.io/): dependency up to date bot checker
 
-Future?
- * [Gemnasium](https://gemnasium.com/): dependency up to date checker
- * [Greenkeeper](https://greenkeeper.io/): dependency up to date checker
+## Anonymisation
+ * Health Insurance Portability and Accountability Act (HIPAA): [official](https://www.hhs.gov/hipaa/index.html/), [wikipedia](https://en.wikipedia.org/wiki/Health_Insurance_Portability_and_Accountability_Act)
+   * [Methods for De-identification of PHI](https://www.hhs.gov/hipaa/for-professionals/privacy/special-topics/de-identification/index.html) (protected health information)
