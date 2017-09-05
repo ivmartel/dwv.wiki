@@ -32,6 +32,7 @@ Others
  * [Greenkeeper](https://greenkeeper.io/): dependency up to date bot checker
 
 ## Generic
+ * Certification: [Europe](http://ec.europa.eu/growth/sectors/medical-devices/), [US](https://www.fda.gov/MedicalDevices) (FDA) -> [IEC_62304](https://en.wikipedia.org/wiki/IEC_62304)
  * [Dicom Conformance Statement](http://dicomiseasy.blogspot.com.es/2016/01/dicom-conformance-statement.html)
  * Health Insurance Portability and Accountability Act (HIPAA): [official](https://www.hhs.gov/hipaa/index.html/), [wikipedia](https://en.wikipedia.org/wiki/Health_Insurance_Portability_and_Accountability_Act)
    * [Methods for De-identification of PHI](https://www.hhs.gov/hipaa/for-professionals/privacy/special-topics/de-identification/index.html) (protected health information)
