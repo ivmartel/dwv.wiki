@@ -24,4 +24,6 @@ Here is the list of events:
  * `wl-change`: sent when the window/level is changed,
  * `colour-change`: sent when the colour map is changed,
  * `position-change`: sent when the position is changed,
- * `slice-change`: sent when the slice is changed.
+ * `slice-change`: sent when the slice is changed,
+ * `frame-change`: sent when the frame is changed,
+ * `zoom-change`: sent when the zoo is changed.
