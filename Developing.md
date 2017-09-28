@@ -6,14 +6,14 @@ Github provides some help on [[working-with-key-passphrases|http://help.github.c
 
 Github uses the Open-ssh2 format. These keys can be generated using the `ssh-keygen` command. On windows, if you have installed Git, you should have a `Git-bash` from which you can run the command. The full command is: `ssh-keygen -t rsa -C "tekkub@gmail.com"`. You can then paste the public part in your Github account settings. The EGit extension of Eclipse also allows you to create a key.
 
-If you are using [[Tortoise-git|http://code.google.com/p/tortoisegit/]], you need to convert your Open-ssh2 key to the putty key format. You can do this using the `PuttyGen` software by opening your Open-ssh2 key and then saving it. Load the putty key in the `Pageant` application and you are ready to pull code!
+If you are using [Tortoise-git](http://code.google.com/p/tortoisegit/), you need to convert your Open-ssh2 key to the putty key format. You can do this using the `PuttyGen` software by opening your Open-ssh2 key and then saving it. Load the putty key in the `Pageant` application and you are ready to pull code!
 
 
 ## Implementation
 
 ### Atom
 
-Atom is a text editor. I use the following extra packages: [linter-jshint](https://atom.io/packages/linter-jshint) (based on [linter](https://atom.io/packages/linter)) and [minimap](https://atom.io/packages/minimap).
+[Atom](https://atom.io/) is a text editor. I use the following extra packages: [linter-jshint](https://atom.io/packages/linter-jshint) (based on [linter](https://atom.io/packages/linter)) and [minimap](https://atom.io/packages/minimap).
 
 ## Debugging
 
