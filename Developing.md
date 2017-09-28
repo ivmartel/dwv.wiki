@@ -1,54 +1,10 @@
 I used to recommend using Eclipse to develop dwv but it started to get a bit slow (not sure if it is due to bad settings) and therefore I switched to using a text editor. These days I like github's [Atom](https://atom.io/). 
 
-## Atom
+## Implementation
+
+### Atom
 
 Atom is a text editor. I use the following extra packages: [linter-jshint](https://atom.io/packages/linter-jshint) (based on [linter](https://atom.io/packages/linter)) and [minimap](https://atom.io/packages/minimap).
-
-## Eclipse
-
-Eclipse has plugins for javascript development (in the WebTools) that ease the code writing. Git, the version control used for dwv, is directly integrated in the IDE either by default or via a plugin (EGit). Eclipse project settings are available from the source root folder. 
-
-These tips were made for Eclipse Mars (4.5, 06/2015), Luna (4.4, 06/2014) and Kepler (4.3, 06/2013).
-
-### Set up
-
-* Download Eclipse IDE for Java Developers from [[http://www.eclipse.org/downloads/]],
-* In the `Help > Install New Software...`, `Work with` the first official Eclipse repository
-* From the `Web, XML, JavaEE and OSGi Entreprise Development` section, check and install the `JavaScript Development Tools` (optionally add the `Eclipse Web Developer Tools` for editing html),
-* JSHint: in Eclipse Mars, install it from the Eclipse Marketplace (in Help) or:
- * In the `Help > Install New Software...`, `Work with` [[http://github.eclipsesource.com/jshint-eclipse/updates/]]
- * Check and install the [JSHint](http://www.jshint.com/) [eclipse plugin](http://github.eclipsesource.com/jshint-eclipse/). Error messages are explained at [[http://jslinterrors.com/]].
-
-### Download the code
-
-* First set up your SSH settings by adding your signature file in the preferences (search for SSH2),
-* Modify the Git `Default Repository folder` in the preferences (search for Git) to point to the folder where you want to do the checkout,
-* Under the git view, click on the `Clone a Git Repository and add the clone to this view`,
-* Paste the url given on the github front page for the ssh protocol, select the `ssh` protocol and click `Next`,
-* Choose a branch and click `Next`,
-* Verify the settings and click `Finish`.
-
-You should now see the dwv tree in the list of repositories. Under the root source folder, you will find a `eclipse.epf` file that you can import. These settings allows to edit files all in the same way (spaces instead of tabs for example).
-
-
-### Set up the javascript project
-
-* You can now right click on the `Working directory` and choose `Import Projects`,
-* Choose the `Import Existing Projects` and click `Next`,
-* Select dwv and click `Finish`.
-
-If you go to the Javascript view, you should now see the dwv project.
-
-### Settings
-To avoid getting errors from the external projects:
-
- * In the project properties, under `JavaScript > Include Path` tab `Source`, add `ext/` as an excluded path
- * For JSHint:
-  * allow it for all `.js` files in all folders (resolves to `//*.js`)
-  * exclude all `.js` files in the `ext` folder (resolves to `ext//*.js`)
-
-### Branching
-In eclipse, switch to the git view. Right click on `Branches > Local`, choose `Switch To > New Branch` and create a new local branch selecting `Merge` as a `Pull Strategy`. You can then push the branch to the main repository. You are now set to develop on your new branch. When ready, the simplest is to merge from the github website via a pull request. 
 
 ## Debugging
 
@@ -99,3 +55,49 @@ If you are using [[Tortoise-git|http://code.google.com/p/tortoisegit/]], you nee
  1. Publish npm package
  1. Create [[Snapshots]]
  1. Add a post to the [[Blog]]
+
+## Eclipse (previous recommendation)
+
+Eclipse has plugins for javascript development (in the WebTools) that ease the code writing. Git, the version control used for dwv, is directly integrated in the IDE either by default or via a plugin (EGit). Eclipse project settings are available from the source root folder. 
+
+These tips were made for Eclipse Mars (4.5, 06/2015), Luna (4.4, 06/2014) and Kepler (4.3, 06/2013).
+
+### Set up
+
+* Download Eclipse IDE for Java Developers from [[http://www.eclipse.org/downloads/]],
+* In the `Help > Install New Software...`, `Work with` the first official Eclipse repository
+* From the `Web, XML, JavaEE and OSGi Entreprise Development` section, check and install the `JavaScript Development Tools` (optionally add the `Eclipse Web Developer Tools` for editing html),
+* JSHint: in Eclipse Mars, install it from the Eclipse Marketplace (in Help) or:
+ * In the `Help > Install New Software...`, `Work with` [[http://github.eclipsesource.com/jshint-eclipse/updates/]]
+ * Check and install the [JSHint](http://www.jshint.com/) [eclipse plugin](http://github.eclipsesource.com/jshint-eclipse/). Error messages are explained at [[http://jslinterrors.com/]].
+
+### Download the code
+
+* First set up your SSH settings by adding your signature file in the preferences (search for SSH2),
+* Modify the Git `Default Repository folder` in the preferences (search for Git) to point to the folder where you want to do the checkout,
+* Under the git view, click on the `Clone a Git Repository and add the clone to this view`,
+* Paste the url given on the github front page for the ssh protocol, select the `ssh` protocol and click `Next`,
+* Choose a branch and click `Next`,
+* Verify the settings and click `Finish`.
+
+You should now see the dwv tree in the list of repositories. Under the root source folder, you will find a `eclipse.epf` file that you can import. These settings allows to edit files all in the same way (spaces instead of tabs for example).
+
+
+### Set up the javascript project
+
+* You can now right click on the `Working directory` and choose `Import Projects`,
+* Choose the `Import Existing Projects` and click `Next`,
+* Select dwv and click `Finish`.
+
+If you go to the Javascript view, you should now see the dwv project.
+
+### Settings
+To avoid getting errors from the external projects:
+
+ * In the project properties, under `JavaScript > Include Path` tab `Source`, add `ext/` as an excluded path
+ * For JSHint:
+  * allow it for all `.js` files in all folders (resolves to `//*.js`)
+  * exclude all `.js` files in the `ext` folder (resolves to `ext//*.js`)
+
+### Branching
+In eclipse, switch to the git view. Right click on `Branches > Local`, choose `Switch To > New Branch` and create a new local branch selecting `Merge` as a `Pull Strategy`. You can then push the branch to the main repository. You are now set to develop on your new branch. When ready, the simplest is to merge from the github website via a pull request. 
