@@ -1,5 +1,14 @@
 I used to recommend using Eclipse to develop dwv but it started to get a bit slow (not sure if it is due to bad settings) and therefore I switched to using a text editor. These days I like github's [Atom](https://atom.io/). 
 
+## Git
+
+Github provides some help on [[working-with-key-passphrases|http://help.github.com/working-with-key-passphrases/]].
+
+Github uses the Open-ssh2 format. These keys can be generated using the `ssh-keygen` command. On windows, if you have installed Git, you should have a `Git-bash` from which you can run the command. The full command is: `ssh-keygen -t rsa -C "tekkub@gmail.com"`. You can then paste the public part in your Github account settings. The EGit extension of Eclipse also allows you to create a key.
+
+If you are using [[Tortoise-git|http://code.google.com/p/tortoisegit/]], you need to convert your Open-ssh2 key to the putty key format. You can do this using the `PuttyGen` software by opening your Open-ssh2 key and then saving it. Load the putty key in the `Pageant` application and you are ready to pull code!
+
+
 ## Implementation
 
 ### Atom
@@ -26,13 +35,6 @@ To overcome same origin policy for development, see [requesterror](https://githu
 Regarding application cache:
  * [manifesto](http://manifesto.ericdelabar.com/) to check that all resources of the cache are present
  * `chrome://appcache-internals` to check what has been cached
-
-## SSH
-Github provides some help on [[working-with-key-passphrases|http://help.github.com/working-with-key-passphrases/]].
-
-Github uses the Open-ssh2 format. These keys can be generated using the `ssh-keygen` command. On windows, if you have installed Git, you should have a `Git-bash` from which you can run the command. The full command is: `ssh-keygen -t rsa -C "tekkub@gmail.com"`. You can then paste the public part in your Github account settings. The EGit extension of Eclipse also allows you to create a key.
-
-If you are using [[Tortoise-git|http://code.google.com/p/tortoisegit/]], you need to convert your Open-ssh2 key to the putty key format. You can do this using the `PuttyGen` software by opening your Open-ssh2 key and then saving it. Load the putty key in the `Pageant` application and you are ready to pull code!
 
 ## Release tasks
  1. Fix all current [issues](https://github.com/ivmartel/dwv/issues)
