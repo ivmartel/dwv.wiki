@@ -1,3 +1,13 @@
+## v0.21.0
+This release gives decoders their own folder, JPEG lossless was updated and more events are sent for you to listen to. It also fixes the threshold filter behaviour.
+
+:checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.21.0) |
+:package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.21.0) |
+:blue_book: [doc](http://ivmartel.github.io/dwv/demo/stable/doc/) |
+:star: [483](https://en.wikipedia.org/wiki/483)
+
+*Posted on September 29th, 2017*
+
 ## v0.20.0
 This release brings support for zipped DICOM files via a quite big re-factoring of the I/O classes. It also brings configurable overlays (via the overlay files in the locales folder), thanks @tmskmr for the initial pull request! The application is now also available in Spanish and Italian, thanks to the translation team! 
 
