@@ -1,3 +1,13 @@
+## v0.22.0
+This release brings a more powerful DICOM writer with more tests and allowed for some fixes in the DICOM parsing. It also brings many improvements such as the possibility to load all the DICOM files of a folder.
+
+:checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.22.0) |
+:package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.22.0) |
+:blue_book: [doc](http://ivmartel.github.io/dwv/demo/stable/doc/) |
+:star: [530](https://en.wikipedia.org/wiki/530)
+
+*Posted on November 30th, 2017*
+
 ## v0.21.0
 This release gives decoders their own folder, JPEG lossless was updated and more events are sent for you to listen to. It also fixes the threshold filter behaviour.
 
