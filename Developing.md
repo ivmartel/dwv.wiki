@@ -52,7 +52,7 @@ Regarding application cache:
     * check Chrome application
  1. Copy release into the `dist` folder
  1. Create release from [github releases](https://github.com/ivmartel/dwv/releases) (also creates a tag)
- 1. Publish npm package
+ 1. Publish npm package: `npm publish` in the main directory
  1. Create [[Snapshots]]
  1. Add a post to the [[Blog]]
 
