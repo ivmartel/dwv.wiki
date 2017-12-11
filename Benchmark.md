@@ -5,7 +5,7 @@ _[last updated 02/08/2017]_
 ### HTML5
 For Images:
 
- * (_the origins_) "Proof of Concept - View 16 bit DICOM images in the browser without a plugin" from [dcm4che](http://forums.dcm4che.org/jiveforums/thread.jspa?threadID=2509) (05/2010)
+ * (_the origin_) "Proof of Concept - View 16 bit DICOM images in the browser without a plugin" from [dcm4che](http://forums.dcm4che.org/jiveforums/thread.jspa?threadID=2509) (05/2010)
  * [Viewers](https://github.com/OHIF/Viewers) (MIT): by [OHIF](https://github.com/OHIF)
  * [cornerstone](https://github.com/chafey/cornerstone) and [dicomParser](https://github.com/chafey/dicomParser) (MIT): by [chafey](https://github.com/chafey)
  * [Papaya](https://github.com/rii-mango/Papaya) and [Daikon](https://github.com/rii-mango/Daikon) (BSD-3): by [rii-mango](https://github.com/rii-mango)
