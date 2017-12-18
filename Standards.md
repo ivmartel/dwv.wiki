@@ -2,7 +2,7 @@ These are the standards that should be used when coding for this project.
 
  * Code:  
    * Check with [JShint](http://www.jshint.com/) (and the Eclipse plugin, see [[Developing]])
-   * Follow [crockford](http://javascript.crockford.com/code.html), [google](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml) and this drupal [page](https://drupal.org/node/172169),
+   * Follow [google](https://google.github.io/styleguide/jsguide.html) guide,
    * No variables or functions should be defined in the global namespace, all should be in the `dwv` var,
    * Favour function expression (`a=function()`) rather than function declaration (`function a()`), see [link](http://javascriptweblog.wordpress.com/2010/07/06/function-declarations-vs-function-expressions/). It allows to put them in the global `dwv` object,
    * Use design patterns from [dofactory](http://www.dofactory.com/Patterns/Patterns.aspx) and [addyosmani](http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/)
