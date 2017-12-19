@@ -1,3 +1,13 @@
+## v0.22.1
+This patch 🎅 release fixes a few issues such as the MONOCHROME1 representation display and some annotations glitches. Happy holidays!
+
+:checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.22.1) |
+:package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.22.1) |
+:blue_book: [doc](http://ivmartel.github.io/dwv/demo/stable/doc/) |
+:star: [540](https://en.wikipedia.org/wiki/540)
+
+*Posted on December 19th, 2017*
+
 ## v0.22.0
 This release brings a more powerful DICOM writer with more tests and allowed for some fixes in the DICOM parsing. It also brings many improvements such as the possibility to load all the DICOM files of a folder.
 
