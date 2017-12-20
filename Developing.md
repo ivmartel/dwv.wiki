@@ -55,6 +55,7 @@ Regarding application cache:
  1. Publish npm package: `npm publish` in the main directory
  1. Create [[Snapshots]]
  1. Add a post to the [[Blog]]
+ 1. Update dependent plugins: wordpress [dicom-support](https://wordpress.org/plugins/dicom-support/), [dwv-orthanc-plugin](https://github.com/ivmartel/dwv-orthanc-plugin), [dwv-dcm4chee-web](https://github.com/ivmartel/dwv-dcm4chee-web)
 
 ***
 
