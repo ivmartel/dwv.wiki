@@ -36,7 +36,7 @@ Regarding application cache:
 
 ## Release tasks
  1. Fix all current [issues](https://github.com/ivmartel/dwv/issues)
- 1. Update the version number: [application.js](https://github.com/ivmartel/dwv/blob/master/src/application.js), [package.json](https://github.com/ivmartel/dwv/blob/master/package.json), [manifest.json](https://github.com/ivmartel/dwv/blob/master/manifest.json), [manifest.webapp](https://github.com/ivmartel/dwv/blob/master/manifest.webapp), [cache.manifest](https://github.com/ivmartel/dwv/blob/master/cache.manifest), [cache.m.manifest](https://github.com/ivmartel/dwv/blob/master/cache.m.manifest)
+ 1. Update the version number: [application.js](https://github.com/ivmartel/dwv/blob/master/src/application.js), [package.json](https://github.com/ivmartel/dwv/blob/master/package.json), manifests...
  1. Check that help information is in sync
  1. Check the [build status](https://travis-ci.org/ivmartel/dwv)
  1. Check [User stories](https://github.com/ivmartel/dwv/wiki/User-stories) visually on one test data (babymri for example)
