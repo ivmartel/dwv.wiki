@@ -30,6 +30,14 @@ Console error message (Google Chrome): `XMLHttpRequest cannot load file:///G:/de
 
 Console error message (Mozilla Firefox): `Failed to execute ‘postMessage’ on ‘DOMWindow’: The target origin provided (‘null’) does not match the recipient window’s origin (‘null’).`
 
-Context: Loading one of dwvs' default viewer `index.html` file directly in a browser.
+Context: Loading a viewer `index.html` file directly in a browser.
 
 The default viewers use external files to translate strings and for the configuration of the overlay information. It is recommended to run dwv from a local web server. The other solution is to deactivate translation and configurable overlays.
+
+## Cannot append a slice
+
+Message: `Cannot append a slice with different ...` (number of columns, number of rows, photometric interpretation...).
+
+Context: Loading multiple DICOM files.
+
+Before appending a slice to a volume, dwv checks their compatibility by comparing some of their tags. If not equal, dwv will send this error. It is most often because more than one study were mixed in one folder. The tags that are checked are: number of columns, number of rows, photometric interpretation, modality, study instance UID, series instance UID, bits stored and pixel representation.
