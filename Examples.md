@@ -21,7 +21,7 @@ DICOM parsing using node:
 ## Viewers and integrations
 
  * [dwv-simplistic](https://github.com/ivmartel/dwv-simplistic): raw HTML viewer with no dependencies (in action [here](https://ivmartel.github.io/dwv-simplistic/demo/trunk/index.html?input=https%3A%2F%2Fraw.githubusercontent.com%2Fivmartel%2Fdwv%2Fmaster%2Ftests%2Fdata%2Fbbmri-53323851.dcm))
- * [dwv-jqui](https://github.com/ivmartel/dwv-jqui): integration with JQuery UI
+ * [dwv-jqui](https://github.com/ivmartel/dwv-jqui): integration with jQuery UI
  * [dwv-jqmobile](https://github.com/ivmartel/dwv-jqmobile): integration with jQuery Mobile.
  * [dwv-angular](https://github.com/ivmartel/dwv-angular): integration with Angular.
  * [dwv-react](https://github.com/ivmartel/dwv-react): integration with React.
