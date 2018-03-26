@@ -1,3 +1,15 @@
+## v0.23.0
+The release improves performance: instead of creating one canvas per slice/frame for the drawing, it just creates one. This was spotted by @rafasoyyo who also helped developing the solution, thanks!
+
+This release also brings a big file/folder reorganisation to allow to use service workers. Since they need to be at the root of the folder they serve, viewers needed to adapt their structure. They now have independent repositories: dwv-simplistic, dwv-jqui and dwv-jqmobile. While I was at it, I now better use npm and have moved most of the external dependencies out to get them via a npm install or yarn. This simplifies dependency handling and makes more sense with the bot monitoring them (greenkeeper).
+
+:checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.23.0) |
+:package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.23.0) |
+:blue_book: [doc](http://ivmartel.github.io/dwv/demo/stable/doc/) |
+:star: [570](https://en.wikipedia.org/wiki/570)
+
+*Posted on March 11th, 2018*
+
 ## v0.22.1
 This patch 🎅 release fixes a few issues such as the MONOCHROME1 representation display and some annotations glitches. Happy holidays!
 
