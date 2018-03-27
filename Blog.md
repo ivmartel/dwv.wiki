@@ -1,3 +1,33 @@
+## v0.23.3
+Third patch to fix node integration.
+
+:checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.23.3) |
+:package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.23.3) |
+:blue_book: [doc](http://ivmartel.github.io/dwv/demo/stable/doc/) |
+:star: [600](https://en.wikipedia.org/wiki/600)
+
+*Posted on March 25th, 2018*
+
+## v0.23.2
+Second patch to fix event handlers in frameworks.
+
+:checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.23.2) |
+:package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.23.2) |
+:blue_book: [doc](http://ivmartel.github.io/dwv/demo/stable/doc/) |
+:star: [595](https://en.wikipedia.org/wiki/595)
+
+*Posted on March 19th, 2018*
+
+## v0.23.1
+First patch to fix AMD modules.
+
+:checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.23.1) |
+:package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.23.1) |
+:blue_book: [doc](http://ivmartel.github.io/dwv/demo/stable/doc/) |
+:star: [590](https://en.wikipedia.org/wiki/590)
+
+*Posted on March 18th, 2018*
+
 ## v0.23.0
 The release improves performance: instead of creating one canvas per slice/frame for the drawing, it just creates one. This was spotted by @rafasoyyo who also helped developing the solution, thanks!
 
@@ -6,7 +36,7 @@ This release also brings a big file/folder reorganisation to allow to use servic
 :checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.23.0) |
 :package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.23.0) |
 :blue_book: [doc](http://ivmartel.github.io/dwv/demo/stable/doc/) |
-:star: [570](https://en.wikipedia.org/wiki/570)
+:star: [585](https://en.wikipedia.org/wiki/585)
 
 *Posted on March 11th, 2018*
 
