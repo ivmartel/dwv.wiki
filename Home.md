@@ -6,7 +6,7 @@ DWV (DICOM Web Viewer) is an open source zero footprint medical image viewer. It
 
 ## Where do I start?
 
-If you haven't already, try a [live demo](https://ivmartel.github.io/dwv/)! Or if you have data, try a [live instance](https://ivmartel.github.io/dwv/demo/stable/viewers/mobile/index.html), the open button allows you to open local/Google drive/Dropbox files or urls.
+If you haven't already, try a [live demo](https://ivmartel.github.io/dwv/)! Or if you have data, try a [live instance](https://ivmartel.github.io/dwv-jqmobile/demo/stable/index.html), the open button allows you to open local/Google drive/Dropbox files or urls.
 
 DWV is also available from:
  * Google [Drive web](http://drive.google.com/): right click on a DICOM file and choose `Open with`. DWV should appear in the `Suggested apps`, if not, choose `Connect more apps`, search for 'dwv' and connect it (see [managing drive apps](https://support.google.com/drive/answer/2523073) for details)
