@@ -46,7 +46,7 @@ For Meshes or more:
  * PacsViewer from [bmd-software](http://www.bmd-software.com) (Aveiro, Protugal)
  * [ClariPACS](http://www.claripacs.com/) from [Stanford Medicine](http://med.stanford.edu/) (US): [reference ](http://www.auntminnie.com/index.aspx?d=1&sec=sup&sub=pac&pag=dis&ItemID=102477) in auntminnie
  * [PacsOnWeb](http://www.dobcomed.com/en/pacsonweb) from [Dobcomed](http://www.dobcomed.com/) (Belgium)
- * [nilread](http://www.kofax.com/solutions/industry-solutions/healthcare/enterprise-imaging/nilread-enterprise-viewer) by [Kofax](http://www.kofax.com) (Canada, ex Claron)
+ * [nilread](https://www.lexmark.com/en_gb/solutions/healthcare/enterprise-imaging/enterprise-viewing/nil-diagnostic-viewer.html) by [Lexmark](https://www.lexmark.com) (Canada, ex Claron)
  * [Citrix healthcare](https://www.citrix.com/solutions/healthcare/)  (California, ex [Image32](https://www.image32.com))
  * [Cleome](http://clearcanvas.ca/Products/Cleome/tabid/528/Default.aspx) from [ClearCanvas](http://clearcanvas.ca) (Canada)
  * [ORS Visual Web](http://www.theobjects.com/orsvisual/web.html) from [ORS](http://www.theobjects.com) (Canada)
