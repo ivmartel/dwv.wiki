@@ -1,3 +1,13 @@
+## OpenEMR integration
+
+DWV has been integrated in [OpenEMR](https://en.wikipedia.org/wiki/OpenEMR), an open source Electronic Medical Records (EMR) management software. 
+
+See the 📰 release: [OpenEMR Releases Medical Image Viewing Support](http://www.openhealthnews.com/content/openemr-releases-medical-image-viewing-support). 
+
+This is an initial basic integration of dwv 0.21, more to come! Here it is in their repo: [assets/dwv-0-21-0](https://github.com/openemr/openemr/tree/master/public/assets/dwv-0-21-0) and [library/js/dwv](https://github.com/openemr/openemr/tree/master/library/js/dwv).
+
+*Posted on March 29th, 2018*
+
 ## v0.23.3
 Third patch to fix node integration.
 
