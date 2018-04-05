@@ -1,3 +1,9 @@
+## DICOM viewer survey publication
+
+I just came by this 2015 free publication where DWV is mentioned: [A Survey of DICOM Viewer Software to Integrate Clinical Research and Medical Imaging](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4788610/). 
+
+*Posted on April 5th, 2018*
+
 ## OpenEMR integration
 
 DWV has been integrated in [OpenEMR](https://en.wikipedia.org/wiki/OpenEMR), an open source Electronic Medical Records (EMR) management software. 
