@@ -1,7 +1,6 @@
 ## Documentation
 
-The latest code documentation can be found there: [trunk](https://ivmartel.github.io/dwv/demo/trunk/doc/)
-and [stable](https://ivmartel.github.io/dwv/demo/stable/doc/). Checkout the [[Examples]] page for simple example usage of the library.
+The latest code documentation can be found there: [stable](https://ivmartel.github.io/dwv/demo/stable/doc/). Checkout the [[Examples]] page for simple example usage of the library.
 
 ## Events
 
