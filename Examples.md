@@ -7,7 +7,7 @@ DICOM parsing:
  * [parser example #2](https://jsfiddle.net/ivmartel/fvy7L60j/): parse DICOM data and create an image.
 
 Displays:
- * [display example #1](https://jsfiddle.net/ivmartel/LteeL0gf/): the simplest DICOM display example!
+ * [display example #1](https://jsfiddle.net/ivmartel/LteeL0gf/) ([gist](https://gist.github.com/ivmartel/7415ca9b21209e83b5e713d838529795)): the simplest DICOM display example!
  * [display example #1.1](https://jsfiddle.net/ivmartel/jkcmj0px/): any number of displays you want.
  * [display example #2](https://jsfiddle.net/ivmartel/kkp7ytk3/): with window/level or zoom.
  * [display example #3](https://jsfiddle.net/ivmartel/hmetaz6f/): with multiple slices.
