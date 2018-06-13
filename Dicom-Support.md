@@ -1,11 +1,11 @@
 This page details which parts of DICOM the DWV supports and also plans to support... This is mainly guided by the demo data that I have, so if you have data that is not supported, please provide me some and I'll try to integrate it. 
 
-Main reference: [DICOM/2013](http://dicom.nema.org/dicom/2013/output/chtml/part01/PS3.1.html). The dictionnary was generated using [part06/chapter_6](http://dicom.nema.org/dicom/2013/output/chtml/part06/chapter_6.html).
+Main reference: [DICOM/2013](http://dicom.nema.org/dicom/2013/output/chtml/part01/PS3.1.html). The dictionnary was generated using [part06/chapter_6](http://dicom.nema.org/dicom/2013/output/chtml/part06/chapter_6.html). 
 
 ## Transfer syntax
 See the [definition](http://dicom.nema.org/dicom/2013/output/chtml/part05/chapter_10.html) and the UID [list](http://dicom.nema.org/dicom/2013/output/chtml/part06/chapter_A.html#table_A-1).
 
- * `1.2.840.10008.1.2`: Implicit VR - Little Endian -> :white_check_mark: *(since v0.2)*
+ * `1.2.840.10008.1.2`: Implicit VR - Little Endian -> ✅ *(since v0.2)*
  * `1.2.840.10008.1.2.1`: Explicit VR - Little Endian -> :white_check_mark: *(since v0.2)*
  * `1.2.840.10008.1.2.1.99`: Deflated Explicit VR - Little Endian -> :x:
  * `1.2.840.10008.1.2.2`: Explicit VR - Big Endian -> :white_check_mark: *(since v0.2)*
