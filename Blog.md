@@ -1,5 +1,5 @@
 ## v0.23.6
-Sixth patch fix some drawing related issues.
+Sixth patch to fix some drawing related issues.
 
 :checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.23.6) |
 :package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.23.6) |
