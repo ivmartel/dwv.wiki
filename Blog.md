@@ -1,3 +1,33 @@
+## v0.23.6
+Sixth patch fix some drawing related issues.
+
+:checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.23.6) |
+:package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.23.6) |
+:blue_book: [doc](http://ivmartel.github.io/dwv/demo/stable/doc/) |
+:star: [640](https://en.wikipedia.org/wiki/640)
+
+*Posted on June 13th, 2018*
+
+## v0.23.5
+Fifth patch to add access to the DICOM tags from the app (needed for some examples).
+
+:checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.23.5) |
+:package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.23.5) |
+:blue_book: [doc](http://ivmartel.github.io/dwv/demo/stable/doc/) |
+:star: [635](https://en.wikipedia.org/wiki/635)
+
+*Posted on June 7th, 2018*
+
+## v0.23.4
+Fourth patch to fix module exports for Konva.
+
+:checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.23.4) |
+:package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.23.4) |
+:blue_book: [doc](http://ivmartel.github.io/dwv/demo/stable/doc/) |
+:star: [610](https://en.wikipedia.org/wiki/610)
+
+*Posted on April 18th, 2018*
+
 ## DICOM viewer survey publication
 
 I just came by this 2015 free publication where DWV is mentioned: [A Survey of DICOM Viewer Software to Integrate Clinical Research and Medical Imaging](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4788610/). 
