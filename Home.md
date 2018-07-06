@@ -13,7 +13,6 @@ DWV is the core library for DICOM files parsing and manipulation. Example framew
 DWV is also available from:
  * Google [Drive web](http://drive.google.com/): right click on a DICOM file and choose `Open with`. DWV should appear in the `Suggested apps`, if not, choose `Connect more apps`, search for 'dwv' and connect it (see [managing drive apps](https://support.google.com/drive/answer/2523073) for details)
  * Google Chrome store: [dwv app](https://chrome.google.com/webstore/detail/dwv/elkmgopbfeoimigdmekflnapemieceja) (see the [chrome apps help](https://support.google.com/chrome/answer/3060053) for details)
- * Mozilla Marketplace: [dwv app](https://marketplace.firefox.com/app/dwv/)
  * WordPress: [dicom-support](https://wordpress.org/plugins/dicom-support/) plugin (see [demo](http://dwvblog.co.nf/))
 
 ## A note on the license
