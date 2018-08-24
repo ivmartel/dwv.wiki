@@ -47,7 +47,7 @@ Regarding application cache:
  1. Update translations
  1. Create release (follows git flow [release-branches](https://nvie.com/posts/a-successful-git-branching-model/#release-branches))
     1. Create the release branch: `git checkout -b v1.2 develop`
-    1. Update version numbers: [application.js](https://github.com/ivmartel/dwv/blob/master/src/application.js),
+    1. Update version numbers: [dicomParser.js](https://github.com/ivmartel/dwv/blob/master/src/dicom/dicomParser.js),
     [package.json](https://github.com/ivmartel/dwv/blob/master/package.json), manifests...
     1. Create release: `yarn run build`
     1. Copy release into the `dist` folder
