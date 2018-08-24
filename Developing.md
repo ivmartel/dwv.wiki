@@ -36,7 +36,6 @@ Regarding application cache:
 
 ## Release tasks
  1. Fix all current [issues](https://github.com/ivmartel/dwv/issues)
- 1. Update the version number: [application.js](https://github.com/ivmartel/dwv/blob/master/src/application.js), [package.json](https://github.com/ivmartel/dwv/blob/master/package.json), manifests...
  1. Check that help information is in sync
  1. Check the [build status](https://travis-ci.org/ivmartel/dwv)
  1. Check [User stories](https://github.com/ivmartel/dwv/wiki/User-stories) visually on one test data (babymri for example)
@@ -46,12 +45,20 @@ Regarding application cache:
  1. Check module integration
  1. Check fiddles (links on the [[API]] wiki page)
  1. Update translations
- 1. Update demo website: [gh-pages](https://github.com/ivmartel/dwv/tree/gh-pages) branch
-    * enable and check html web cache
-    * update Firefox Marketplace [app](https://marketplace.firefox.com/app/dwv/) 
-    * check Chrome application
- 1. Copy release into the `dist` folder
- 1. Create release from [github releases](https://github.com/ivmartel/dwv/releases) (also creates a tag)
+ 1. Create release (follows git flow [release-branches](https://nvie.com/posts/a-successful-git-branching-model/#release-branches))
+    1. Create the release branch: `git checkout -b v1.2 develop`
+    1. Update version numbers: [application.js](https://github.com/ivmartel/dwv/blob/master/src/application.js),
+    [package.json](https://github.com/ivmartel/dwv/blob/master/package.json), manifests...
+    1. Create release: `yarn run build`
+    1. Copy release into the `dist` folder
+    1. Commit: `git commit -a -m "Bumped version number to v1.2"`
+    1. Checkout master: `git checkout master`
+    1. Merge release into master: `git merge --no-ff v1.2`
+    1. And push: `git push origin master`
+    1. Integrate changes in develop: `git checkout develop` and `git merge --no-ff v1.2`
+    1. Push: `git push origin develop`
+    1. Delete release branch: `git branch -d v1.2`
+ 1. Create release from [github releases](https://github.com/ivmartel/dwv/releases) (creates the tag)
  1. Publish npm package: `npm publish` in the main directory
  1. Create [[Snapshots]]
  1. Add a post to the [[Blog]]
