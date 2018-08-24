@@ -54,8 +54,10 @@ Regarding application cache:
     1. Commit: `git commit -a -m "Bumped version number to v1.2"`
     1. Checkout master: `git checkout master`
     1. Merge release into master: `git merge --no-ff v1.2`
-    1. And push: `git push origin master`
+    1. Push master: `git push origin master`
     1. Integrate changes in develop: `git checkout develop` and `git merge --no-ff v1.2`
+    1. Update version numbers to beta
+    1. Commit: `git commit -a -m "Bumped version number to v1.3-beta"`
     1. Push: `git push origin develop`
     1. Delete release branch: `git branch -d v1.2`
  1. Create release from [github releases](https://github.com/ivmartel/dwv/releases) (creates the tag)
