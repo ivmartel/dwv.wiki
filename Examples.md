@@ -13,6 +13,8 @@ Displays:
  * [display example #3](https://jsfiddle.net/ivmartel/hmetaz6f/): with multiple slices.
  * [display example #3.1](https://jsfiddle.net/ivmartel/zvt0xemc/): multiple slices and slider (using events).
 
+All of them: [ivmartel/fiddles](https://jsfiddle.net/user/ivmartel/fiddles/).
+
 ## Module
 
 DICOM parsing using node:
