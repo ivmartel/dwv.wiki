@@ -4,7 +4,7 @@ The dwv is a DICOM Web Viewer. Here is an intent at listing User Stories or Requ
 Definitions:
 * _DICOM data_: a single or multiple DICOM files.
 * _Image data_: a single or multiple image files in JPG or PNG format.
-* _File_: represents file data typically obtained from the underlying file system. It is provided via an input field with the 'file' type or via drag and drop. See the HTML5 [FileAPI](https://www.w3.org/TR/FileAPI/) for more details.
+* _File_: represents file data typically obtained from the underlying file system. It is provided via an HTML input field with the 'file' type or via drag and drop. See the HTML5 [FileAPI](https://www.w3.org/TR/FileAPI/) for more details.
 * _Url_: the data is accessed via a url which resolves to data published on the same server as the application or on one that allows Cross-Origin Resource Sharing (CORS). 
 
 #### DWV-URS-IO-001: Load DICOM file(s)
