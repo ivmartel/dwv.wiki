@@ -1,3 +1,13 @@
+## v0.24.1
+This patch brings more robust window width and a small twist to DICOMDIR.
+
+:checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.24.1) |
+:package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.24.1) |
+:blue_book: [doc](http://ivmartel.github.io/dwv/demo/stable/doc/) |
+:star: [699](https://en.wikipedia.org/wiki/699)
+
+*Posted on September 25th, 2018*
+
 ## v0.24.0
 This release brings a first implementation of DICOMDIR support (not fully standard), some improvements and some bug fixes. Thanks to contributors!
 
