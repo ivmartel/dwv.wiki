@@ -7,15 +7,20 @@ Definitions:
 * _Local_: the data is present on the machine running the application. It is accessed via its file path.
 * _Remote_: the data is available on an allowed private network (the user has permission) or on a server that publishes the data so that same origin policy does not apply. 
 
-**DWV-URS-IO-001 Local DICOM**: The user can load local DICOM data.
+#### DWV-URS-IO-001: Local DICOM
+The user can load local DICOM data.
 
-**DWV-URS-IO-002 Local Image**: The user can load local image data.
+#### DWV-URS-IO-002: Local Image
+The user can load local image data.
 
-**DWV-URS-IO-003 Remote DICOM**: The user can load remote DICOM data.
+#### DWV-URS-IO-003 Remote DICOM
+The user can load remote DICOM data.
 
-**DWV-URS-IO-004 Remote Image**: The user can load remote image data.
+#### DWV-URS-IO-004 Remote Image
+The user can load remote image data.
 
-**DWV-URS-IO-005 Multiple data URL**: The user can load multiple data via a key/value pair mechanism on the url. The scheme is:
+#### DWV-URS-IO-005 Multiple data URL
+The user can load multiple data via a key/value pair mechanism on the url. The scheme is:
 
 `[dwv root]?input=encodeURIComponent('[dicom root]?key0=value00&key0=value01&key1=value10')`
 
@@ -28,7 +33,8 @@ In the case of local files, the `[dicom root]` needs to contain the final `/`. A
 
 Note that the current URL size limit of modern browsers is around 2000 characters (see [ref](http://stackoverflow.com/questions/417142/what-is-the-maximum-length-of-a-url-in-different-browsers)).
 
-**DWV-URS-IO-006 Data Manifest**: The user can load multiple data via an XML manifest file passed via the url. The scheme is:
+#### DWV-URS-IO-006 Data Manifest
+The user can load multiple data via an XML manifest file passed via the url. The scheme is:
 
 `[dwv root]?input=encodeURIComponent('[manifest file]')&type=manifest`
 
@@ -50,39 +56,53 @@ The manifest structure is the one used by the Weasis PACS connector of dcm4chee 
 Only the first series of the first study of the first patient will be loaded.
 
 # UI
-**DWV-URS-UI-001 Web Application**: the application is a web application, a browser without any extensions must be sufficient to run the application. Supported browsers are listed in the [Platform-support](https://github.com/ivmartel/dwv/wiki/Platform-support) wiki page.
+#### DWV-URS-UI-001 Web Application
+The application is a web application, a browser without any extensions must be sufficient to run the application. Supported browsers are listed in the [Platform-support](https://github.com/ivmartel/dwv/wiki/Platform-support) wiki page.
 
-**DWV-URS-UI-002 Display**: the user can view the image data in an optimised way according to the browser window properties. 
+#### DWV-URS-UI-002 Display
+The user can view the image data in an optimised way according to the browser window properties. 
 
-**DWV-URS-UI-003 Interaction**: the user can control the application with a computer mouse or with a finger on touch enabled devices. 
+#### DWV-URS-UI-003 Interaction
+The user can control the application with a computer mouse or with a finger on touch enabled devices. 
 
-**DWV-URS-UI-004 Overlay information**: the user can view the current window and level, the zoom level, the X and Y coordinates and the pixel intensity overlayed on the image.
+#### DWV-URS-UI-004 Overlay information
+The user can view the current window and level, the zoom level, the X and Y coordinates and the pixel intensity overlayed on the image.
 
-**DWV-URS-UI-005 Histogram**: the user can view the histogram of the image data.
+#### DWV-URS-UI-005 Histogram
+The user can view the histogram of the image data.
 
-**DWV-URS-UI-006 DICOM information**: the user can choose to view a table of the full DICOM information except the pixel data.
+#### DWV-URS-UI-006 DICOM information
+The user can choose to view a table of the full DICOM information except the pixel data.
 
-**DWV-URS-UI-007 Window/Level**: the user can change the window/level of the displayed data.  The window/level values must be displayed to the user. The default interaction are:
+#### DWV-URS-UI-007 Window/Level
+The user can change the window/level of the displayed data.  The window/level values must be displayed to the user. The default interaction are:
  * `left click drag up/down` or `one touch drag up/down` changes the window,
  * `left click drag left/right` or `one touch drag up/down` changes the level,
  * `double left click` or `double touch` centre's the window/level on the clicked intensity,
  * `left click` or `touch` shows the position and intensity.
 
-**DWV-URS-UI-008 Window/Level presets**: specific window/level data pre-sets must be made available. They are modality specific. For examples see: [radiantviewer](http://www.radiantviewer.com/dicom-viewer-manual/change_brightness_contrast.htm) or this [thread](http://forum.dicom-cd.de/viewtopic.php?p=9998&sid=28bfed23e680aae327c66d5ab7d28396).
+#### DWV-URS-UI-008 Window/Level presets
+Specific window/level data pre-sets must be made available. They are modality specific. For examples see: [radiantviewer](http://www.radiantviewer.com/dicom-viewer-manual/change_brightness_contrast.htm) or this [thread](http://forum.dicom-cd.de/viewtopic.php?p=9998&sid=28bfed23e680aae327c66d5ab7d28396).
 
-**DWV-URS-UI-009 Slice scroll**: the user can scroll the different slices of a multi-slice data using `left click drag` or `one touch drag`. 
+#### DWV-URS-UI-009 Slice scroll
+The user can scroll the different slices of a multi-slice data using `left click drag` or `one touch drag`. 
 
-**DWV-URS-UI-010 Zoom/Pan**: the user can zoom/pan the displayed data. The zoom value must be displayed to the user. The user must be able to reset the zoom/pan value to their original values. The default interaction are:
+#### DWV-URS-UI-010 Zoom/Pan
+The user can zoom/pan the displayed data. The zoom value must be displayed to the user. The user must be able to reset the zoom/pan value to their original values. The default interaction are:
  * `left click drag` or `one touch drag` for panning,
  * `mouse scroll` or `pinch` for zooming.
 
-**DWV-URS-UI-011 Drawing**: the user can draw shapes on the displayed data. Possible shapes are: rectangle, circle, free hand region of interest and line. The user must be able to change the colour of the drawing.
+#### DWV-URS-UI-011 Drawing
+The user can draw shapes on the displayed data. Possible shapes are: rectangle, circle, free hand region of interest and line. The user must be able to change the colour of the drawing.
 
-**DWV-URS-UI-012 Livewire**: the user can draw a region of interest while guided with a [livewire segmentation technique](http://en.wikipedia.org/wiki/Livewire_Segmentation_Technique).
+#### DWV-URS-UI-012 Livewire
+The user can draw a region of interest while guided with a [livewire segmentation technique](http://en.wikipedia.org/wiki/Livewire_Segmentation_Technique).
 
-**DWV-URS-UI-013 Image filtering**: the user can filter the input image using thresholding, contrast enhancement and contour extraction filters.
+#### DWV-URS-UI-013 Image filtering
+The user can filter the input image using thresholding, contrast enhancement and contour extraction filters.
 
-**DWV-URS-UI-014 Undo/Redo**: the user can undo/redo all effects of tools using `CRTL-Z` and `CRTL-Y` or special buttons on touch enabled devices.
+#### DWV-URS-UI-014 Undo/Redo
+The user can undo/redo all effects of tools using `CRTL-Z` and `CRTL-Y` or special buttons on touch enabled devices.
 
 ## Reference
  * [numbering](http://scietec.blogspot.com.es/2011/11/automatic-requirements-numbering.html), [numbering traps](http://www.smartmatix.com/Resources/RQMTipsTraps/NumberingTraps.aspx)
