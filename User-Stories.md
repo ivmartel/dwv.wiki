@@ -4,20 +4,20 @@ The dwv is a DICOM Web Viewer. Here is an intent at listing User Stories or Requ
 Definitions:
 * _DICOM data_: a single or multiple DICOM files.
 * _Image data_: a single or multiple image files in JPG or PNG format.
-* _Local_: the data is present on the machine running the application. It is accessed via its file path.
-* _Remote_: the data is available on an allowed private network (the user has permission) or on a server that publishes the data so that same origin policy does not apply. 
+* _File_: represents file data typically obtained from the underlying file system. It is provided via an input field with the 'file' type or via drag and drop. See the HTML5 [FileAPI](https://www.w3.org/TR/FileAPI/) for more details.
+* _Url_: the data is accessed via a url which resolves to data published on the same server as the application or on one that allows Cross-Origin Resource Sharing (CORS). 
 
-#### DWV-URS-IO-001: Local DICOM
-The user can load local DICOM data.
+#### DWV-URS-IO-001: Load DICOM file(s)
+The user can load DICOM data provided as one or multiple HTML File(s).
 
-#### DWV-URS-IO-002: Local Image
-The user can load local image data.
+#### DWV-URS-IO-002: Load Image file(s)
+The user can load image data provided as one or multiple HTML File(s).
 
-#### DWV-URS-IO-003 Remote DICOM
-The user can load remote DICOM data.
+#### DWV-URS-IO-003 Load DICOM url(s)
+The user can load DICOM data provided as one or multiple url(s).
 
-#### DWV-URS-IO-004 Remote Image
-The user can load remote image data.
+#### DWV-URS-IO-004 Load Image url(s)
+The user can load image data provided as one or multiple url(s).
 
 #### DWV-URS-IO-005 Multiple data URL
 The user can load multiple data via a key/value pair mechanism on the url. The scheme is:
