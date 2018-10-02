@@ -1,3 +1,12 @@
+## v0.25.0
+This a quick and small release that changes the sizing behaviour, no more `fitToWindow` option, the viewer will fit its size to the container div (issue [#579](https://github.com/ivmartel/dwv/issues/579)).
+
+:checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.25.0) |
+:package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.25.0) |
+:star: [704](https://en.wikipedia.org/wiki/704)
+
+*Posted on October 2nd, 2018*
+
 ## v0.24.1
 This patch brings more robust window width and a small twist to DICOMDIR.
 
