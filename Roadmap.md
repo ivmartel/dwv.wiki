@@ -1,23 +1,15 @@
-See the [issues](https://github.com/ivmartel/dwv/issues) for short term road map.
-Other ideas:
+This is a list of long term ideas (in addition to short term [issues](https://github.com/ivmartel/dwv/issues)):
 
-* Improve [[Dicom Support]]
-* Follow [BIR](http://wiki.ihe.net/index.php?title=Basic_Image_Review) requirements
-* [MPR](http://en.wikipedia.org/wiki/X-ray_computed_tomography#Multiplanar_reconstruction)
-* Better quantification with object properties window
-* WebGL ([caniuse:webgl](http://caniuse.com/webgl)): for example for projections as kyle, for 3D rendering...
-* Use [OpenLayers](http://en.wikipedia.org/wiki/OpenLayers) (as 3dicom)?
-* Validate html
-* Use [dat-gui](https://github.com/dataarts/dat.gui)?
+* Improve [[Dicom Support]]: RT STRUCT [#306](https://github.com/ivmartel/dwv/issues/306), overlays [#585](https://github.com/ivmartel/dwv/issues/585)
+* MPR: see [#4](https://github.com/ivmartel/dwv/issues/4)
+* Improve parsing and display speed...
+* Better quantification tools
+* Create DICOM browser
+* 3D rendering: WebGL ([caniuse:webgl](http://caniuse.com/webgl))?
+* Support high resolution data: [OpenLayers](http://en.wikipedia.org/wiki/OpenLayers) (as 3dicom)?
 * Other gestures? w3c [demos](http://www.w3.org/community/ar/demos-and-projects/) (see [therapixel](http://www.therapixel.com/) or [tedcas](http://www.tedcas.com/))
-* register on stores:
-  * [Firefox](https://marketplace.firefox.com/): see [quick start](https://marketplace.firefox.com/developers/docs/quick_start), [Mozilla Demo](https://developer.mozilla.org/en-US/demos/)
-  * [Google Play](https://play.google.com/store): see [publish](https://developers.google.com/chrome/web-store/docs/publish)
-  * [Google Chrome](https://chrome.google.com/webstore): [web apps on mobile](https://github.com/MobileChromeApps/mobile-chrome-apps/blob/master/README.md), [drive app](https://developers.google.com/drive/v3/web/listing)
-  * [Windows Apps](http://www.windowsphone.com/en-us/store/featured-apps)
-  * [Amazon Apps](http://amazon.com/mobileapps)
-* cloud pickers: [google](https://developers.google.com/picker/docs/), [dropbox](https://www.dropbox.com/developers/chooser#javascript), Microsoft [onedrive](https://dev.onedrive.com/sdk/js-v6/js-picker-open.htm)
-* cloud apps: [cozy](https://cozy.io), [owncloud](https://owncloud.org/)
+* more cloud integration: [cozy](https://cozy.io), [owncloud](https://owncloud.org/), Microsoft [onedrive](https://onedrive.com) ([picker](https://dev.onedrive.com/sdk/js-v6/js-picker-open.htm))
+* Follow [BIR](http://wiki.ihe.net/index.php?title=Basic_Image_Review) requirements
 
 (app info on [AppCircus](http://appcircus.com) or [AppsFuel](http://blog.appsfuel.com/))
 
