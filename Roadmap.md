@@ -1,14 +1,14 @@
 This is a list of long term ideas (in addition to short term [issues](https://github.com/ivmartel/dwv/issues)):
 
-* Improve [[Dicom Support]]: RT STRUCT [#306](https://github.com/ivmartel/dwv/issues/306), overlays [#585](https://github.com/ivmartel/dwv/issues/585)
+* Improve [[Dicom Support]]: RT STRUCT [#306](https://github.com/ivmartel/dwv/issues/306), overlays [#585](https://github.com/ivmartel/dwv/issues/585), waveforms?
 * MPR: see [#4](https://github.com/ivmartel/dwv/issues/4)
 * Improve parsing and display speed...
-* Better quantification tools
+* Better quantification / labeling tools
 * Create DICOM browser
 * 3D rendering: WebGL ([caniuse:webgl](http://caniuse.com/webgl))?
 * Support high resolution data: [OpenLayers](http://en.wikipedia.org/wiki/OpenLayers) (as 3dicom)?
 * Other gestures? w3c [demos](http://www.w3.org/community/ar/demos-and-projects/) (see [therapixel](http://www.therapixel.com/) or [tedcas](http://www.tedcas.com/))
-* more cloud integration: [cozy](https://cozy.io), [owncloud](https://owncloud.org/), Microsoft [onedrive](https://onedrive.com) ([picker](https://dev.onedrive.com/sdk/js-v6/js-picker-open.htm))
+* more cloud integrations: [cozy](https://cozy.io), [owncloud](https://owncloud.org/), Microsoft [onedrive](https://onedrive.com) ([picker](https://dev.onedrive.com/sdk/js-v6/js-picker-open.htm))
 * Follow [BIR](http://wiki.ihe.net/index.php?title=Basic_Image_Review) requirements
 
 (app info on [AppCircus](http://appcircus.com) or [AppsFuel](http://blog.appsfuel.com/))
