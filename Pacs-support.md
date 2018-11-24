@@ -2,12 +2,6 @@ This page details some PACS in which DWV was integrated, this via the Web Access
 
 Quick summary: [Conquest](#conquest) :white_check_mark:, [dcm4chee](#dcm4chee) :white_check_mark:, [Orthanc](#orthanc) :white_check_mark:, [ClearCanvas](#clearcanvas) :x:.
 
-Hi, I am providing integration of dwv in the latest version of conquest (using newweb). The new mechanism allows series and study level viewing in one source file (dwvviewer_starter.lua). With minimal changes, the dwv-simplistic script works for series if renamed to dwvviewer_starter.lua, changing the urlRoot line as follows:
-
-local urlRoot = 'http://'..server_name..script_name
-
-But I wondered if this a simple app with dwv that allows viewing at study level. Marcel
-
 ## Conquest 
 [Conquest](http://ingenium.home.xs4all.nl/dicom.html): _"a full featured DICOM server based on the public domain UCDMC DICOM code"_ ([entry](http://www.idoimaging.com/program/183) on idoimaging). License: Public Domain (see [medfloss](http://www.medfloss.org/node/93)).
 
@@ -23,6 +17,12 @@ Conquest installation details:
   * Under Windows7: 
     * using [wamp5](http://www.wampserver.com/) (install as admin, see [forum](http://forum.wampserver.com/read.php?1,88043)), the cgi bin folder is in `wamp/bin/apache/apache##/cgi-bin`
     * to launch the PACS: start the wamp service and run the `ConquestDICOMServer.exe`, you can then access the web interface at http://127.0.0.1/cgi-bin/dgate.exe?mode=top.
+
+Note: I am providing integration of dwv in the latest version of conquest (using newweb). The new mechanism allows series and study level viewing in one source file (dwvviewer_starter.lua). With minimal changes, the dwv-simplistic script works for series if renamed to dwvviewer_starter.lua, changing the urlRoot line as follows:
+
+local urlRoot = 'http://'..server_name..script_name
+
+But I wondered if this a simple app with dwv that allows viewing at study level. Marcel
 
 ## Dcm4chee
 [dcm4che](http://www.dcm4che.org/): _"DICOM archive and image manager, forming the server side of a PACS system"_ ([entry](http://www.idoimaging.com/program/360) on idoimaging). License: GPL (see [license](http://www.dcm4che.org/confluence/display/proj/license)).
