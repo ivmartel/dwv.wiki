@@ -18,7 +18,7 @@ Conquest installation details:
     * using [wamp5](http://www.wampserver.com/) (install as admin, see [forum](http://forum.wampserver.com/read.php?1,88043)), the cgi bin folder is in `wamp/bin/apache/apache##/cgi-bin`
     * to launch the PACS: start the wamp service and run the `ConquestDICOMServer.exe`, you can then access the web interface at http://127.0.0.1/cgi-bin/dgate.exe?mode=top.
 
-Note: I am providing integration of dwv in the latest version of conquest (using newweb). The new mechanism allows series and study level viewing in one source file (dwvviewer_starter.lua). With minimal changes, the dwv-simplistic script works for series if renamed to dwvviewer_starter.lua, changing the urlRoot line as follows:
+Note: I am providing integration of dwv in the latest version of conquest (1.4.19c supported in newweb and web installer). The new mechanism allows series and study level viewing in one source file (dwvviewer_starter.lua). With minimal changes, the dwv-simplistic script works for series if renamed to dwvviewer_starter.lua, changing the urlRoot line as follows:
 
 local urlRoot = 'http://'..server_name..script_name
 
