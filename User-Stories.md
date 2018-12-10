@@ -19,7 +19,11 @@ The user can load DICOM data provided as one or multiple url(s).
 #### DWV-URS-IO-004 Load Image url(s)
 The user can load image data provided as one or multiple url(s).
 
-#### DWV-URS-IO-005 Multiple data URL scheme
+#### DWV-URS-IO-005 Data URL scheme
+The single data url scheme is:
+
+`[dwv root]?input=[data url]`
+
 The user can load multiple data via a key/value pair mechanism on the url. The scheme is:
 
 `[dwv root]?input=encodeURIComponent('[dicom root]?key0=value00&key0=value01&key1=value10')`
