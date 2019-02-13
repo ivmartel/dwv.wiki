@@ -57,7 +57,7 @@ For Meshes or more:
  * [ECS Imaging](http://imaging.evolucare.com/PACS-web-hospitalier.html) from [Evolucare](http://imaging.evolucare.com) (France)
  * [Medimsight](https://www.medimsight.com/) (Madrid, Spain): uses XTK
  * [Quibim](http://quibim.com/) (Valencia, Spain): store + process
- * [MedDream](http://www.softneta.com/meddream.html) from [Sofneta](http://www.softneta.com) (Lithuania, [twitter](https://twitter.com/Softneta)): used by the [dicomlibrary](http://www.dicomlibrary.com/) project
+ * [MedDream WEB DICOM Viewer](http://www.softneta.com/meddream.html) by [Sofneta](http://www.softneta.com) (Lithuania, [twitter](https://twitter.com/Softneta)): used by the [dicomlibrary](http://www.dicomlibrary.com/) project
  * [NucleusHealth](http://nucleushealth.io/) (US)
  * [Osimis](http://www.osimis.io) (Belgium): the company now behind [Orthanc](http://www.orthanc-server.com/)
  * [viewer](http://www.onepacsforums.com/phpbb/viewtopic.php?f=3&t=647) by [OnePacs](http://www.onepacs.com/)
