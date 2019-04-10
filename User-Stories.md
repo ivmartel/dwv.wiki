@@ -111,7 +111,7 @@ The user can undo/redo all effects of tools using `CRTL-Z` and `CRTL-Y` or speci
 ## Epics
 
 ### Context
-The DICOM data comes from an acquisition machine. It can then be uploaded to a private cloud storage with the patient owning it. The storage could be a generic one (for example Google Drive) or a specific medical one (hospital HIS with external access). The patient decides with whom to share it, meaning giving access to a third party with specific limitations: view, edit, download. The storage provides view capabilities. Edition means the ability to add annotations. View and edit could be done live between multiple users. To avoid a data breach, download can only be done anonymously.
+The DICOM data comes from an acquisition machine. It can then be uploaded to a private cloud storage with the patient owning it. The storage could be a generic one (for example Google Drive) or a specific medical one (for example a hospital HIS with external access). 
 
 ### Patient access/share DICOM
 > As a patient, I want to have access to my DICOM files and share them.
@@ -124,10 +124,17 @@ Examples:
 > As a doctor, I want to have access to a patient DICOM files (with his agreement) and optionally share them.
 
 Examples:
- * doctor views and annotates DICOM to give opinion
+ * doctor views and edit DICOM to give opinion
  * doctor shares DICOM with other doctor for (second) opinion
  * doctor shares DICOM anonymously with hospital/group/company for image analysis
  * doctor shares DICOM anonymously with public for educational purposes (web, blog, special app...)
+
+### Solution
+A storage system that wants to meet the previous epics would need to implement the following:
+ * a DICOM Web Viewer to allow viewing data
+ * a DICOM Web Editor to add annotations to data
+ * a DICOM Web Anonymiser to view/download anonymous data 
+Each functionality being accessible via access rights such as view, edit and download. View and edit could be done live between multiple users. Download can only be done anonymously to avoid a data breach.
 
 ## Reference
  * [numbering](http://scietec.blogspot.com.es/2011/11/automatic-requirements-numbering.html), [numbering traps](http://www.smartmatix.com/Resources/RQMTipsTraps/NumberingTraps.aspx)
