@@ -111,7 +111,7 @@ The user can undo/redo all effects of tools using `CRTL-Z` and `CRTL-Y` or speci
 ## Epics
 
 ### Context
-The DICOM data comes from an acquisition machine. It can then be uploaded to a private cloud storage with the patient owning it. The storage could be a generic one (for example Google Drive) or a specific medical one (hospital HIS with external access). The patient decides with whom to share it, meaning giving access to a third party with specific limitations: view, edit, download. The storage provides view capabilities. Edition means the ability to add annotations. To avoid a data breach, download can only be done anonymously.
+The DICOM data comes from an acquisition machine. It can then be uploaded to a private cloud storage with the patient owning it. The storage could be a generic one (for example Google Drive) or a specific medical one (hospital HIS with external access). The patient decides with whom to share it, meaning giving access to a third party with specific limitations: view, edit, download. The storage provides view capabilities. Edition means the ability to add annotations. View and edit could be done live between multiple users. To avoid a data breach, download can only be done anonymously.
 
 ### Patient access/share DICOM
 > As a patient, I want to have access to my DICOM files and share them.
