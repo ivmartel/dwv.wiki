@@ -109,14 +109,12 @@ The user can filter the input image using thresholding, contrast enhancement and
 The user can undo/redo all effects of tools using `CRTL-Z` and `CRTL-Y` or special buttons on touch enabled devices.
 
 ## Epics
-In the following, 'share DICOM' can mean:
- * the data is stored in the cloud and sharing is giving access to a third party
- * the data is local and uploaded via a website to a third party
- * the sharing could be a live sharing with multiple users interacting at the same time
-The data can be shared with view only rights or more. Edit rights would mean the user can add annotations.
+
+### Context
+The DICOM data comes from an acquisition machine. It can then be uploaded to a private cloud storage with the patient owning it. The storage could be a generic one (for example Google Drive) or a specific medical one (hospital HIS with external access). The patient decides with whom to share it, meaning giving access to a third party with specific limitations: view, edit, download. The storage provides view capabilities. Edition means the ability to add annotations. To avoid a data breach, download can only be done anonymously.
 
 ### Patient access/share DICOM
-> As a patient, I want to have access to my DICOM files and share them (anonymously or not).
+> As a patient, I want to have access to my DICOM files and share them.
 
 Examples:
  * patient shares DICOM with doctor for (second) opinion
@@ -126,7 +124,7 @@ Examples:
 > As a doctor, I want to have access to a patient DICOM files (with his agreement) and optionally share them.
 
 Examples:
- * doctor views DICOM to give opinion
+ * doctor views and annotates DICOM to give opinion
  * doctor shares DICOM with other doctor for (second) opinion
  * doctor shares DICOM anonymously with hospital/group/company for image analysis
  * doctor shares DICOM anonymously with public for educational purposes (web, blog, special app...)
