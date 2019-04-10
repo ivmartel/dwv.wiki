@@ -108,5 +108,28 @@ The user can filter the input image using thresholding, contrast enhancement and
 #### DWV-URS-UI-014 Undo/Redo
 The user can undo/redo all effects of tools using `CRTL-Z` and `CRTL-Y` or special buttons on touch enabled devices.
 
+## Epics
+In the following, 'share DICOM' can mean:
+ * the data is stored in the cloud and sharing is giving access to a third party
+ * the data is local and uploaded via a website to a third party
+ * the sharing could be a live sharing with multiple users interacting at the same time
+The data can be shared with view only rights or more. Edit rights would mean the user can add annotations.
+
+### Patient access/share DICOM
+> As a patient, I want to have access to my DICOM files and share them (anonymously or not).
+
+Examples:
+ * patient shares DICOM with doctor for (second) opinion
+ * patient shares DICOM anonymously with hospital/group/company for clinical trial
+
+### Doctor access/share DICOM
+> As a doctor, I want to have access to a patient DICOM files (with his agreement) and optionally share them.
+
+Examples:
+ * doctor views DICOM to give opinion
+ * doctor shares DICOM with other doctor for (second) opinion
+ * doctor shares DICOM anonymously with hospital/group/company for image analysis
+ * doctor shares DICOM anonymously with public for educational purposes (web, blog, special app...)
+
 ## Reference
  * [numbering](http://scietec.blogspot.com.es/2011/11/automatic-requirements-numbering.html), [numbering traps](http://www.smartmatix.com/Resources/RQMTipsTraps/NumberingTraps.aspx)
