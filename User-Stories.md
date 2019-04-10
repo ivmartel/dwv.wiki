@@ -110,8 +110,7 @@ The user can undo/redo all effects of tools using `CRTL-Z` and `CRTL-Y` or speci
 
 ## Epics
 
-### Context
-The DICOM data comes from an acquisition machine. It can then be uploaded to a private cloud storage with the patient owning it. The storage could be a generic one (for example Google Drive) or a specific medical one (for example a hospital HIS with external access). 
+Following are requirements relevant to the usage of DICOM data produced by an image acquisition machine.
 
 ### Patient access/share DICOM
 > As a patient, I want to have access to my DICOM files and share them.
@@ -130,7 +129,7 @@ Examples:
  * doctor shares DICOM anonymously with public for educational purposes (web, blog, special app...)
 
 ### Solution
-A storage system that wants to meet the previous epics would need to implement the following:
+The DICOM data could be uploaded to a private cloud storage with the patient owning it. The storage could be a generic one (for example Google Drive) or a specific medical one (for example a hospital HIS with external access). A storage system that wants to meet the previous requirements would need to implement the following:
  * a DICOM Web Viewer to allow viewing data
  * a DICOM Web Editor to add annotations to data
  * a DICOM Web Anonymiser to view/download anonymous data 
