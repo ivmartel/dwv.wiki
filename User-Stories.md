@@ -134,6 +134,7 @@ A storage system that wants to meet the previous epics would need to implement t
  * a DICOM Web Viewer to allow viewing data
  * a DICOM Web Editor to add annotations to data
  * a DICOM Web Anonymiser to view/download anonymous data 
+
 Each functionality being accessible via access rights such as view, edit and download. View and edit could be done live between multiple users. Download can only be done anonymously to avoid a data breach.
 
 ## Reference
