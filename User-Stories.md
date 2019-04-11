@@ -131,7 +131,7 @@ Examples:
 
 ### Solution
 The DICOM data could be uploaded to a private cloud storage with the patient owning it. The storage could be a generic one (for example Google Drive) or a specific medical one (for example a hospital HIS with external access). A storage system that wants to meet the previous requirements would need to implement the following:
- * a DICOM Web Viewer to allow viewing data
+ * a DICOM Web Viewer to view data
  * a DICOM Web Annotator to add annotations to data
  * a DICOM Web Anonymiser to view/download anonymous data 
 
