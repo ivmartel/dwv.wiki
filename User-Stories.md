@@ -120,7 +120,7 @@ Examples:
  * patient shares DICOM anonymously with hospital/group/company for clinical trial, AI training...
 
 ### Doctor access/share DICOM
-> As a doctor, I want to have access to a patient DICOM files (with his agreement) and optionally share them.
+> As a doctor, I want to have access to a patient DICOM files (with his agreement), have the possibility to annotate them and optionally share them.
 
 Examples:
  * doctor views and annotates DICOM to give opinion
