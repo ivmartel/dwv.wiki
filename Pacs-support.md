@@ -1,6 +1,6 @@
 This page details some PACS in which DWV was integrated, this via the Web Access to Dicom Object (WADO) protocol (see [[Dicom Support]]). By integrated, I mean that the PACS would handle the searching and once the data is found would allow the user to launch the viewer. 
 
-Quick summary: [Conquest](#conquest) :white_check_mark:, [dcm4chee](#dcm4chee) :white_check_mark:, [Orthanc](#orthanc) :white_check_mark:, [ClearCanvas](#clearcanvas) :x:.
+Quick summary: [Conquest](#conquest) :heavy_check_mark:, [dcm4chee](#dcm4chee) :heavy_check_mark:, [Orthanc](#orthanc) :heavy_check_mark:, [ClearCanvas](#clearcanvas) :x:.
 
 ## Conquest 
 [Conquest](http://ingenium.home.xs4all.nl/dicom.html): _"a full featured DICOM server based on the public domain UCDMC DICOM code"_ ([entry](http://www.idoimaging.com/program/183) on idoimaging). License: Public Domain (see [medfloss](http://www.medfloss.org/node/93)).
