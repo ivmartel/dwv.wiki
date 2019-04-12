@@ -5,26 +5,26 @@ Main reference: [DICOM/2013](http://dicom.nema.org/dicom/2013/output/chtml/part0
 ## Transfer syntax
 See the [definition](http://dicom.nema.org/dicom/2013/output/chtml/part05/chapter_10.html) and the UID [list](http://dicom.nema.org/dicom/2013/output/chtml/part06/chapter_A.html#table_A-1).
 
- * `1.2.840.10008.1.2`: Implicit VR - Little Endian -> ✅ *(since v0.2)*
- * `1.2.840.10008.1.2.1`: Explicit VR - Little Endian -> ✅ *(since v0.2)*
- * `1.2.840.10008.1.2.1.99`: Deflated Explicit VR - Little Endian -> ❌
- * `1.2.840.10008.1.2.2`: Explicit VR - Big Endian -> ✅ *(since v0.2)*
- * `1.2.840.10008.1.2.4.100`: MPEG2 Image Compression -> ❌
- * `1.2.840.10008.1.2.4.5[0,1]`: JPEG -> ✅ *(since v0.11, see [#61](https://github.com/ivmartel/dwv/issues/61))*
- * `1.2.840.10008.1.2.4.[57,70]`: JPEG Lossless -> ✅ *(since v0.11, see [#165](https://github.com/ivmartel/dwv/issues/165))*
- * `1.2.840.10008.1.2.4.5[others]`: retired JPEG -> ❌
- * `1.2.840.10008.1.2.4.6*`: retired JPEG -> ❌
- * `1.2.840.10008.1.2.4.8*`: JPEG-LS -> ❌ 
- * `1.2.840.10008.1.2.4.9*`: JPEG 2000 -> ✅ *(since v0.5, see [#131](https://github.com/ivmartel/dwv/issues/131))*
- * `1.2.840.10008.1.2.5`: RLE -> ❌
+ * `1.2.840.10008.1.2`: Implicit VR - Little Endian -> :heavy_check_mark: *(since v0.2)*
+ * `1.2.840.10008.1.2.1`: Explicit VR - Little Endian -> :heavy_check_mark: *(since v0.2)*
+ * `1.2.840.10008.1.2.1.99`: Deflated Explicit VR - Little Endian -> :x:
+ * `1.2.840.10008.1.2.2`: Explicit VR - Big Endian -> :heavy_check_mark: *(since v0.2)*
+ * `1.2.840.10008.1.2.4.100`: MPEG2 Image Compression -> :x:
+ * `1.2.840.10008.1.2.4.5[0,1]`: JPEG -> :heavy_check_mark: *(since v0.11, see [#61](https://github.com/ivmartel/dwv/issues/61))*
+ * `1.2.840.10008.1.2.4.[57,70]`: JPEG Lossless -> :heavy_check_mark: *(since v0.11, see [#165](https://github.com/ivmartel/dwv/issues/165))*
+ * `1.2.840.10008.1.2.4.5[others]`: retired JPEG -> :x:
+ * `1.2.840.10008.1.2.4.6*`: retired JPEG -> :x:
+ * `1.2.840.10008.1.2.4.8*`: JPEG-LS -> :x: 
+ * `1.2.840.10008.1.2.4.9*`: JPEG 2000 -> :heavy_check_mark: *(since v0.5, see [#131](https://github.com/ivmartel/dwv/issues/131))*
+ * `1.2.840.10008.1.2.5`: RLE -> :x:
 
 ## Photometric Interpretation
 See the [definition](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_C.7.html#sect_C.7.6.3.1.2). The planar configuration ([definition](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_C.7.html#sect_C.7.6.3.1.3)) is used to define the memory layout of colour images.
- * `MONOCHROME1` -> ✅ *(since v0.2)*
- * `MONOCHROME2` -> ✅ *(since v0.3)*
- * `PALETTE COLOUR` -> ❌
- * `RGB` -> ✅ *(since v0.3, both planar configuration)*
- * `YBR` -> ❌
+ * `MONOCHROME1` -> :heavy_check_mark: *(since v0.2)*
+ * `MONOCHROME2` -> :heavy_check_mark: *(since v0.3)*
+ * `PALETTE COLOUR` -> :x:
+ * `RGB` -> :heavy_check_mark: *(since v0.3, both planar configuration)*
+ * `YBR` -> :x:
 
 ## Data elements
 All Value Representations (VR) should be supported. See the official [list](http://dicom.nema.org/dicom/2013/output/chtml/part05/sect_6.2.html#table_6.2-1).
@@ -36,10 +36,10 @@ Arguments follow regular URI standard.
  * `requestType`: WADO. **Required**
  * `contentType`: **Required**
    * application/dicom (see transfer syntax above for support)
-   * image/jpeg ✅ *(since v0.3)*
-   * image/gif ✅ *(since v0.3)*
-   * image/png ✅ *(since v0.3)*
-   * image/jp2 ❌
+   * image/jpeg :heavy_check_mark: *(since v0.3)*
+   * image/gif :heavy_check_mark: *(since v0.3)*
+   * image/png :heavy_check_mark: *(since v0.3)*
+   * image/jp2 :x:
  * `studyUID`, `seriesUID`, `objectUID`. **Required**
  * `anonymise`: true or false.
  * If the type is image, then `rows`, `columns`, `windowWidth`, `windowCenter` and more can be specified.
@@ -58,20 +58,20 @@ http://dicom.vital-it.ch:8089/wado?
 
 ## Pixel data
 File data storage, either one frame per file or multiple:
- * `Single-frame data`: ✅ *(from start!)*
- * `Multi-frame data`: ✅ *(since v0.15.0, see [#132](https://github.com/ivmartel/dwv/issues/132))*
+ * `Single-frame data`: :heavy_check_mark: *(from start!)*
+ * `Multi-frame data`: :heavy_check_mark: *(since v0.15.0, see [#132](https://github.com/ivmartel/dwv/issues/132))*
 
 ## Character sets
- * without code extensions: ✅ *(since v0.15.0, see [#248](https://github.com/ivmartel/dwv/issues/248))*
- * with code extensions: ❌
+ * without code extensions: :heavy_check_mark: *(since v0.15.0, see [#248](https://github.com/ivmartel/dwv/issues/248))*
+ * with code extensions: :x:
 
 ## Radiotherapy
 
 The Part PS 3.3 of the DICOM Standard specifies the set of Information Object Definitions (IODs) which provide an abstract definition of real-world objects applicable to communication of digital medical information. The Attributes of an IOD describe the properties of a Real-World Object Instance. Related Attributes are grouped into [Modules](http://dicom.nema.org/dicom/2013/output/chtml/part03/chapter_C.html) which represent a higher level of semantics documented in the Module Specifications found in Annex C of the DICOM Standard. Source: [leadtools](http://www.leadtools.com/sdk/medical/dicom-spec.htm).
 
 This list are the modules of interest:
- * [Radiotherapy module](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_C.8.html#sect_C.8.8) -> ❌
- * [Waveform module](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_C.10.html#sect_C.10.9) -> ❌
+ * [Radiotherapy module](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_C.8.html#sect_C.8.8) -> :x:
+ * [Waveform module](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_C.10.html#sect_C.10.9) -> :x:
 
 ## Test data
 
