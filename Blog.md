@@ -1,3 +1,30 @@
+## v0.26.0
+This release brings RLE decoding, support for files with no DCIM preamble and some minor fixes.
+
+:checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.26.0) |
+:package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.26.0) |
+:star: [819](https://en.wikipedia.org/wiki/819)
+
+*Posted on May 12th, 2019*
+
+## v0.25.2
+First patch for v0.25 for a more generic layer container size calculation.
+
+:checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.25.2) |
+:package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.25.2) |
+:star: [710](https://en.wikipedia.org/wiki/710)
+
+*Posted on October 8nd, 2018*
+
+## v0.25.1
+First patch for v0.25 for a better layer container size calculation.
+
+:checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.25.1) |
+:package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.25.1) |
+:star: [706](https://en.wikipedia.org/wiki/706)
+
+*Posted on October 4nd, 2018*
+
 ## v0.25.0
 This a quick and small release that changes the sizing behaviour, no more `fitToWindow` option, the viewer will fit its size to the container div (issue [#579](https://github.com/ivmartel/dwv/issues/579)).
 
