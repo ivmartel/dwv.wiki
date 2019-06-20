@@ -16,7 +16,7 @@ See the [definition](http://dicom.nema.org/dicom/2013/output/chtml/part05/chapte
  * `1.2.840.10008.1.2.4.6*`: retired JPEG -> :x:
  * `1.2.840.10008.1.2.4.8*`: JPEG-LS -> :x: 
  * `1.2.840.10008.1.2.4.9*`: JPEG 2000 -> :heavy_check_mark: *(since v0.5, see [#131](https://github.com/ivmartel/dwv/issues/131))*
- * `1.2.840.10008.1.2.5`: RLE -> :x:
+ * `1.2.840.10008.1.2.5`: RLE -> :heavy_check_mark: *(since v0.26, see [#636](https://github.com/ivmartel/dwv/issues/636))*
 
 ## Photometric Interpretation
 See the [definition](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_C.7.html#sect_C.7.6.3.1.2). The planar configuration ([definition](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_C.7.html#sect_C.7.6.3.1.3)) is used to define the memory layout of colour images.
@@ -24,7 +24,12 @@ See the [definition](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_C
  * `MONOCHROME2` -> :heavy_check_mark: *(since v0.3)*
  * `PALETTE COLOUR` -> :x:
  * `RGB` -> :heavy_check_mark: *(since v0.3, both planar configuration)*
- * `YBR` -> :x:
+ * `YBR_FULL` -> :x:
+ * `YBR_FULL_422` -> :heavy_check_mark: *(since v0.15)*
+ * `YBR_PARTIAL_422` -> :x:
+ * `YBR_PARTIAL_420` -> :x:
+ * `YBR_ICT` -> :x:
+ * `YBR_RCT`
 
 ## Data elements
 All Value Representations (VR) should be supported. See the official [list](http://dicom.nema.org/dicom/2013/output/chtml/part05/sect_6.2.html#table_6.2-1).
