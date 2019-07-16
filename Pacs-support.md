@@ -35,4 +35,4 @@ Operational since dwv `v0.8.0beta` and issue [#110](https://github.com/ivmartel/
 ## ClearCanvas
 [ClearCanvas](http://www.clearcanvas.ca): _"...dedicated to making medical imaging and informatics accessible to all by offering both free open source solutions as well as easy-to-use, affordable clinical solutions approved by regulatory agencies worldwide."_ ([entry](http://www.idoimaging.com/program/357) on idoimaging). The code is available on [github](https://github.com/ClearCanvas/ClearCanvas). License: GPL (see [license](https://github.com/ClearCanvas/ClearCanvas/blob/master/LICENSE.TXT)).
 
-In progress: see issue [#22](https://github.com/ivmartel/dwv/issues/22).
+In very slow progress: see issue [#22](https://github.com/ivmartel/dwv/issues/22).
