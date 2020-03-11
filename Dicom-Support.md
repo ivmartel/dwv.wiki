@@ -22,7 +22,7 @@ See the [definition](http://dicom.nema.org/dicom/2013/output/chtml/part05/chapte
 See the [definition](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_C.7.html#sect_C.7.6.3.1.2). The planar configuration ([definition](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_C.7.html#sect_C.7.6.3.1.3)) is used to define the memory layout of colour images.
  * `MONOCHROME1` -> :heavy_check_mark: *(since v0.2)*
  * `MONOCHROME2` -> :heavy_check_mark: *(since v0.3)*
- * `PALETTE COLOUR` -> :x:
+ * `PALETTE COLOUR` -> :heavy_check_mark: *(since v0.27, see [#664](https://github.com/ivmartel/dwv/issues/664))*
  * `RGB` -> :heavy_check_mark: *(since v0.3, both planar configuration)*
  * `YBR_FULL` -> :x:
  * `YBR_FULL_422` -> :heavy_check_mark: *(since v0.15)*
