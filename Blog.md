@@ -1,3 +1,14 @@
+## v0.27.0
+This release brings big changes for the patient ones who waited all this time. Most of the GUI related code is gone (the one of the gui folder), you will now find it in the jquery demo clients. This meant for a more consistent load event handling, see the doc for more and also the new `urlsLoader` test. 
+
+:warning: Careful when updating, the API of the app class has changed quite a bit! It provides less handlers and more setters, also see the doc for more. The doc template changed too, I hope it makes it clearer.
+
+:checkered_flag: [milestone](https://github.com/ivmartel/dwv/issues?q=milestone%3A0.27.0) |
+:package: [release](https://github.com/ivmartel/dwv/releases/tag/v0.27.0) |
+:star: [958](https://en.wikipedia.org/wiki/958)
+
+*Posted on March 11th, 2020*
+
 ## v0.26.0
 This release brings RLE decoding, support for files with no DCIM preamble and some minor fixes.
 
