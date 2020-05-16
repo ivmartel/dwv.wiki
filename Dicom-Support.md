@@ -29,7 +29,7 @@ See the [definition](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_C
  * `YBR_PARTIAL_422` -> :x:
  * `YBR_PARTIAL_420` -> :x:
  * `YBR_ICT` -> :x:
- * `YBR_RCT`
+ * `YBR_RCT` -> :x:
 
 ## Data elements
 All Value Representations (VR) should be supported. See the official [list](http://dicom.nema.org/dicom/2013/output/chtml/part05/sect_6.2.html#table_6.2-1).
