@@ -41,7 +41,6 @@ Regarding application cache:
  1. Check [User stories](https://github.com/ivmartel/dwv/wiki/User-stories) visually on one test data (babymri for example)
  1. Check [DICOM support](https://github.com/ivmartel/dwv/wiki/DICOM-support) by loading the test [data](https://github.com/ivmartel/dwv/tree/master/data)
  1. Check [PACS support](https://github.com/ivmartel/dwv/wiki/PACS-support) by launching dwv in PACS software
- 1. Check [Platform support](https://github.com/ivmartel/dwv/wiki/Platform-support) by launching dwv on different machine/browsers...
  1. Check module integration
  1. Check fiddles (links on the [[API]] wiki page)
  1. Update translations
