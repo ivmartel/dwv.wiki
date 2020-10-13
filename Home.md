@@ -23,7 +23,6 @@ It is released under GNU GPL license (see the license.txt at the root of the sou
 * [[Snapshots]]: snapshots of the application
 * [[Dicom Support]]: DICOM checklist
 * [[Pacs Support]]: PACS checklist
-* [[Platform Support]]: Platform checklist
 * [[User Stories]]: requirements of the application
 * [[Error Messages]]: possible errors of the application and how to overcome them
 
