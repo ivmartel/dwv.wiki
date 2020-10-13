@@ -61,7 +61,7 @@ Only the first series of the first study of the first patient will be loaded.
 
 # UI
 #### DWV-URS-UI-001 Web Application
-The application is a web application, a browser without any extensions must be sufficient to run the application. Supported browsers are listed in the [Platform-support](https://github.com/ivmartel/dwv/wiki/Platform-support) wiki page.
+The application is a web application, a browser without any extensions must be sufficient to run the application.
 
 #### DWV-URS-UI-002 Display
 The user can view the image data in an optimised way according to the browser window properties. 
