@@ -1,3 +1,6 @@
+***
+:warning: **This page will soon be removed, it is now part of the documentation 'tutorials' under `user-stories`.** :warning:
+***
 The dwv is a DICOM Web Viewer. Here is an intent at listing User Stories or Requirements Specification.
 
 # I/O
