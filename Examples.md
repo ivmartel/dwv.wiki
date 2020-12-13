@@ -1,3 +1,6 @@
+***
+:warning: **This page will soon be removed, it is now part of the documentation 'tutorials' under `examples`.** :warning:
+***
 ## Fiddle
 
 Some fiddles for you to play...
