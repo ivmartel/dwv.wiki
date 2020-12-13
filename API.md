@@ -1,5 +1,5 @@
 Here are your main pointers to know more about the dwv API:
-* 📚 Latest stable [Documentation](https://ivmartel.github.io/dwv/demo/stable/doc/)
+* 📚 Latest stable [Documentation](https://ivmartel.github.io/dwv/doc/stable/)
 * 📋 Code [[Examples]]
 
 ## Events
