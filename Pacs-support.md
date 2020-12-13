@@ -1,3 +1,7 @@
+***
+:warning: **This page will soon be removed, it is now part of the documentation 'tutorials' under `integrations`.** :warning:
+***
+
 This page details some PACS in which DWV was integrated, this via the Web Access to Dicom Object (WADO) protocol (see [[Dicom Support]]). By integrated, I mean that the PACS would handle the searching and once the data is found would allow the user to launch the viewer. 
 
 Quick summary: [Conquest](#conquest) :heavy_check_mark:, [dcm4chee](#dcm4chee) :heavy_check_mark:, [Orthanc](#orthanc) :heavy_check_mark:, [ClearCanvas](#clearcanvas) :x:.
