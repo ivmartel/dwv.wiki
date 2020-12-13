@@ -1,3 +1,6 @@
+***
+:warning: **This page will soon be removed, it is now part of the documentation 'tutorials' under `standards`.** :warning:
+***
 These are the standards that should be used when coding for this project.
 
  * Code:  
