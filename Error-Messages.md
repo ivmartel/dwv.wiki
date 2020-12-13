@@ -1,3 +1,6 @@
+***
+:warning: **This page will soon be removed, it is now part of the documentation 'tutorials' under `errors`.** :warning:
+***
 This page lists the possible error thrown by the application with some explanation and a possible quick fix.
 
 ## Not a valid DICOM file 
