@@ -1,3 +1,4 @@
+_If you are looking for release info, check out the [changelog](https://github.com/ivmartel/dwv/blob/develop/changelog.md)_
 
 ## DICOM viewer survey publication
 
