@@ -21,19 +21,20 @@ It is released under GNU GPL license (see the license.txt at the root of the sou
 ## User Documentation
 * [[Blog]]: some sparse news
 * [[Snapshots]]: snapshots of the application
-* [[Dicom Support]]: DICOM checklist
-* [[Pacs Support]]: PACS checklist
-* [[User Stories]]: requirements of the application
-* [[Error Messages]]: possible errors of the application and how to overcome them
 
 ## Development Documentation
-* [[API]]: dwv's application program interface
-* [[Module]]: dwv as a module
-* [[Examples]]: running examples of dwv
-* [[Standards]]: standards I try to follow
 * [[Roadmap]]: ideas for the future
 * [[Benchmark]]: similar initiatives
-* [[Developing]]: the steps and tools recommended to develop dwv
 * [[Javascript]]: javascript links
+
+## Release Documentation
+* [Dicom Support](https://ivmartel.github.io/dwv/doc/stable/tutorial-conformance.html): DICOM checklist
+* [Pacs Support](https://ivmartel.github.io/dwv/doc/stable/tutorial-integrations.html): PACS checklist
+* [User Stories](https://ivmartel.github.io/dwv/doc/stable/tutorial-user-stories.html): requirements of the application
+* [Error Messages](https://ivmartel.github.io/dwv/doc/stable/tutorial-errors.html): possible errors of the application and how to overcome them
+* [Module](https://ivmartel.github.io/dwv/doc/stable/tutorial-module.html): dwv as a module
+* [Examples](https://ivmartel.github.io/dwv/doc/stable/tutorial-examples.html): running examples of dwv
+* [Standards](https://ivmartel.github.io/dwv/doc/stable/tutorial-standards.html): standards I try to follow
+* [Developing](https://ivmartel.github.io/dwv/doc/stable/tutorial-developing.html): the steps and tools recommended to develop dwv
 
 
