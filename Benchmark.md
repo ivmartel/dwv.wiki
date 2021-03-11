@@ -47,6 +47,8 @@ For Meshes or more:
  * [NucleusHealth](http://nucleushealth.io/) (US)
  * [Osimis](http://www.osimis.io) (Belgium): the company now behind [Orthanc](http://www.orthanc-server.com/), related to [lify](https://www.lify.io/)
  * [md.ai](https://md.ai/) by Harvard/Duke/Columbia doctors ([demo](https://google.md.ai/))
+ * [Postdicom](https://www.postdicom.com) (The Netherland)
+ * [web viewer](https://www.synedra.com/en/hcm/web/) by [Synedra](https://www.synedra.com/)
 
 For Meshes or more:
  * [Visiblepatient](http://visiblepatient.eu/): from [IRCAD](http://www.ircad.fr/), Strasbourg, France
