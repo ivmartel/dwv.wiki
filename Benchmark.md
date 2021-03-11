@@ -49,6 +49,8 @@ For Meshes or more:
  * [md.ai](https://md.ai/) by Harvard/Duke/Columbia doctors ([demo](https://google.md.ai/))
  * [Postdicom](https://www.postdicom.com) (The Netherland)
  * [web viewer](https://www.synedra.com/en/hcm/web/) by [Synedra](https://www.synedra.com/)
+ * [medseg](https://www.medseg.ai/): by radiologists...
+ * dicom [annotation](https://www.v7labs.com/medical-imaging-annotation) by [v7labs](https://www.v7labs.com)
 
 For Meshes or more:
  * [Visiblepatient](http://visiblepatient.eu/): from [IRCAD](http://www.ircad.fr/), Strasbourg, France
