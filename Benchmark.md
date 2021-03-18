@@ -43,7 +43,7 @@ For Meshes or more:
  * [ECS Imaging](https://www.evolucare.com/en/advanced-medical-imaging-software) from [Evolucare](https://www.evolucare.com) (France)
  * [Medimsight](https://www.medimsight.com/) (Madrid, Spain): uses XTK
  * [Quibim](http://quibim.com/) (Valencia, Spain): store + process
- * [MedDream WEB DICOM Viewer](http://www.softneta.com/meddream.html) FDA cleared for diagnostic use and CE certified as a Class 2 medical device. [Sofneta Company](http://www.softneta.com) (Lithuania, [twitter](https://twitter.com/Softneta)): used by the FREE online [dicomlibrary](http://www.dicomlibrary.com/) project
+ * [MedDream WEB DICOM Viewer](http://www.softneta.com/meddream.html) FDA cleared for diagnostic use and CE certified as a Class 2 medical device BY [Sofneta](http://www.softneta.com) (Lithuania, [twitter](https://twitter.com/Softneta)): used by the FREE online [dicomlibrary](http://www.dicomlibrary.com/) project.
  * [NucleusHealth](http://nucleushealth.io/) (US)
  * [Osimis](http://www.osimis.io) (Belgium): the company now behind [Orthanc](http://www.orthanc-server.com/), related to [lify](https://www.lify.io/)
  * [md.ai](https://md.ai/) by Harvard/Duke/Columbia doctors ([demo](https://google.md.ai/))
