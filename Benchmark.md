@@ -51,6 +51,7 @@ For Meshes or more:
  * [web viewer](https://www.synedra.com/en/hcm/web/) by [Synedra](https://www.synedra.com/)
  * [medseg](https://www.medseg.ai/): by radiologists...
  * dicom [annotation](https://www.v7labs.com/medical-imaging-annotation) by [v7labs](https://www.v7labs.com)
+ * [Imaios Dicom Viewer](https://www.imaios.com/en/Imaios-Dicom-Viewer) by [Imaios](https://www.imaios.com) (France)
 
 For Meshes or more:
  * [Visiblepatient](http://visiblepatient.eu/): from [IRCAD](http://www.ircad.fr/), Strasbourg, France
