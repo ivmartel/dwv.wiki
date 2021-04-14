@@ -1,4 +1,16 @@
-_If you are looking for release info, check out the [changelog](https://github.com/ivmartel/dwv/blob/develop/changelog.md)_
+_If you are looking for release info, check out the [changelog](https://github.com/ivmartel/dwv/blob/develop/changelog.md)._
+
+## :octocat: Github blog post!!
+
+[Open innovation will be the winning strategy for digital sovereignty and human progress in the new decade ](https://github.blog/2021-03-22-open-innovation-winning-strategy-digital-sovereignty-human-progress/) makes a reference to dwv and its integration in eSanjeevani (Indian National Telemedicine Service, see previous post).
+
+*Posted on April 14th, 2021*
+
+## :page_facing_up: DICOM viewer evaluation for the Indian National Telemedicine Service (eSanjeevani)
+
+Nice evaluation of DICOM viewers (they chose dwv!): [Evaluation of Free, Open-source, Web-based DICOM Viewers for the Indian National Telemedicine Service (eSanjeevani)](https://www.researchgate.net/publication/342911895_Evaluation_of_Free_Open-source_Web-based_DICOM_Viewers_for_the_Indian_National_Telemedicine_Service_eSanjeevani) (July 2020). It is also a good list of missing feature!
+
+*Posted on April 14th, 2021*
 
 ## :page_facing_up: DICOM viewer survey publication
 
