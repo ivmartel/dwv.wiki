@@ -18,7 +18,7 @@ This is a list of long term ideas (in addition to short term [issues](https://gi
 
  * Distribution related: [debian-med](http://www.debian.org/devel/debian-med/) ([imaging](https://wiki.debian.org/DebianMedImaging) and [imaging packages](http://debian-med.alioth.debian.org/tasks/imaging)), [fedora-med](http://fedoraproject.org/wiki/SIGs/FedoraMedical) ([imaging](http://fedoraproject.org/wiki/Medical_Imaging)), [ubuntu-med](http://ubuntuguide.org/wiki/Ubuntu-Med_FAQ), [opensuse-med](http://en.opensuse.org/Portal:Medical) (last update 2010)
  * Hospital Information systems / Patient record:
-   * [gnumed](http://wiki.gnumed.de/bin/view/Gnumed): open patient record
+   * [gnumed](https://www.gnumed.de/documentation/): open patient record
    * [gnu health](http://health.gnu.org/): free health and hospital information system. Uses viewers like [Ginkgo](http://ginkgo-cadx.com) or [Aeskulap](http://aeskulap.nongnu.org/) ([ref](http://opensource.com/health/13/3/interview-luis-falcon-gnu-health))
    * [OpenMRS](http://openmrs.org/): has a [radiology module](https://wiki.openmrs.org/display/docs/Radiology+Module+with+dcm4chee) using dcm4chee + weasis/ovyiam. Looking at [Open Web Apps](https://wiki.openmrs.org/display/projects/Add+Support+for+Open+Web+Apps) integration...
    * [librehealth](http://librehealth.io/): code on [gitlab](https://gitlab.com/librehealth)
@@ -36,13 +36,10 @@ Some refs:
 ## Funding
 
 * [Challenges](http://www.health2con.com/devchallenge/) from health2con (US) (as done in this [presentation](http://www.slideshare.net/cthan/ocular-imaging-challenge))
-* [MozillaIgnite](https://mozillaignite.org/) (US) (see [terms](https://mozillaignite.org/terms_development/))
-* [Firefox OS](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS): ~~[phones-for-apps](https://hacks.mozilla.org/2013/05/phones-for-apps-for-firefox-os/)~~
-* [Heritage Challenge](https://heritagechallenge.openmhealth.org/heritage/) with [Open mHealth](http://openmhealth.org)
-* [Wayra](http://www.wayra.org) (Spain)
+* [Wayra](https://www.wayra.com/) (Spain)
 * NGO
- * Society for Imaging Informatics in Medicine: [SIIM](http://www.siimweb.org/)
- * International Medical Informatics Association: [IMIA](http://www.imia-medinfo.org)
- * European Federation for Medical Informatics: [EFMI](http://www.efmi.org/)
- * Association française d'informatique médicale: [AIM](http://france-aim.org/)
+ * Society for Imaging Informatics in Medicine: [SIIM](https://siim.org/)
+ * International Medical Informatics Association: [IMIA](https://imia-medinfo.org)
+ * European Federation for Medical Informatics: [EFMI](https://efmi.org/)
+ * Association française d'informatique médicale: [AIM](https://www.france-aim.org)
 * Raising platforms: [Kickstarter](http://www.kickstarter.com/), [Indiegogo](http://www.indiegogo.com/), [Fundly](http://fundly.com/), [Crowdfunder](http://www.crowdfunder.com/)
