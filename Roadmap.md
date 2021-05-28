@@ -6,6 +6,7 @@ This is a list of long term ideas (in addition to short term [issues](https://gi
 * Better quantification / labeling tools
 * Create DICOM browser [#646](https://github.com/ivmartel/dwv/issues/646)
 * Switch to es6 [#399](https://github.com/ivmartel/dwv/issues/399)
+* 3D segmentation tools
 * 3D rendering: WebGL ([caniuse:webgl](http://caniuse.com/webgl))?
 * Support high resolution data: [OpenLayers](http://en.wikipedia.org/wiki/OpenLayers) (as 3dicom)?
 * Other gestures? w3c [demos](http://www.w3.org/community/ar/demos-and-projects/) (see [therapixel](http://www.therapixel.com/) or [tedcas](http://www.tedcas.com/))
