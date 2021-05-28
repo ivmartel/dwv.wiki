@@ -27,7 +27,7 @@ This is a list of long term ideas (in addition to short term [issues](https://gi
  * [Cenatic](http://www.cenatic.es/) (for Spain, not only medical)
 
 Some refs:
- * [Open innovation will be the winning strategy for digital sovereignty and human progress in the new decade ](https://github.blog/2021-03-22-open-innovation-winning-strategy-digital-sovereignty-human-progress/), with a ref to dwv!!
+ * [Open innovation will be the winning strategy for digital sovereignty and human progress in the new decade ](https://github.blog/2021-03-22-open-innovation-winning-strategy-digital-sovereignty-human-progress/), with a ref to dwv!! (04/2021)
  * [The Evolving Role of Open Source Software in Medicine and Health Services](http://timreview.ca/article/648), a bit long... (01/2013)
  * [Lawyer demands software source](http://www.zdnet.com/cyborg-lawyer-demands-software-source-1339330089/) (01/2012)
  * [Open Source Software: A Primer for Health Care Leaders](http://www.chcf.org/publications/2006/03/open-source-software-a-primer-for-health-care-leaders) (US, 2006)
