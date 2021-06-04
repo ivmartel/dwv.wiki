@@ -15,6 +15,8 @@ DWV is also available from:
  * Google Chrome store: [dwv app](https://chrome.google.com/webstore/detail/dwv/elkmgopbfeoimigdmekflnapemieceja) (see the [chrome apps help](https://support.google.com/chrome/answer/3060053) for details)
  * WordPress: [dicom-support](https://wordpress.org/plugins/dicom-support/) plugin (see [demo](http://dwvblog.co.nf/))
 
+:blue_book: And finally, the release documentation is available at [dwv/doc/stable](https://ivmartel.github.io/dwv/doc/stable) or for specific versions at `dwv/doc/x.y.z` (for example [dwv/doc/0.29.0](https://ivmartel.github.io/dwv/doc/0.29.0)).
+
 ## A note on the license
 It is released under GNU GPL license (see the license.txt at the root of the source code). I choose GPL because it is for me a more sustainable open source license. If people are interested in this code, I prefer that they come to me and we discuss possible exchange (and possible other license such as BSD-like) rather than just take the code. Regarding GPL and Software as a Service (Saas) be aware of its limitations: see Tim O'Reilly's [post](http://radar.oreilly.com/2007/07/the-gpl-and-software-as-a-serv.html) and a more direct [answer](http://programmers.stackexchange.com/questions/220742/using-full-gpl-libraries-in-software-as-a-service-saas-models).
 
@@ -25,14 +27,5 @@ It is released under GNU GPL license (see the license.txt at the root of the sou
 * [[Benchmark]]: similar initiatives
 * [[Javascript]]: javascript links
 
-## Release Documentation
-* [Dicom Support](https://ivmartel.github.io/dwv/doc/stable/tutorial-conformance.html): DICOM checklist
-* [Pacs Support](https://ivmartel.github.io/dwv/doc/stable/tutorial-integrations.html): PACS checklist
-* [User Stories](https://ivmartel.github.io/dwv/doc/stable/tutorial-user-stories.html): requirements of the application
-* [Error Messages](https://ivmartel.github.io/dwv/doc/stable/tutorial-errors.html): possible errors of the application and how to overcome them
-* [Module](https://ivmartel.github.io/dwv/doc/stable/tutorial-module.html): dwv as a module
-* [Examples](https://ivmartel.github.io/dwv/doc/stable/tutorial-examples.html): running examples of dwv
-* [Standards](https://ivmartel.github.io/dwv/doc/stable/tutorial-standards.html): standards I try to follow
-* [Developing](https://ivmartel.github.io/dwv/doc/stable/tutorial-developing.html): the steps and tools recommended to develop dwv
 
 
