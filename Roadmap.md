@@ -1,7 +1,7 @@
 This is a list of long term ideas (in addition to short term [issues](https://github.com/ivmartel/dwv/issues)):
 
 * MPR: see [#4](https://github.com/ivmartel/dwv/issues/4)
-* Improve [[Dicom Support]]: RT STRUCT [#306](https://github.com/ivmartel/dwv/issues/306), DICOM Seg [#932](https://github.com/ivmartel/dwv/issues/932), overlays [#585](https://github.com/ivmartel/dwv/issues/585), waveforms?
+* Improve [Dicom Support](https://ivmartel.github.io/dwv/doc/stable/tutorial-conformance.html): RT STRUCT [#306](https://github.com/ivmartel/dwv/issues/306), DICOM Seg [#932](https://github.com/ivmartel/dwv/issues/932), overlays [#585](https://github.com/ivmartel/dwv/issues/585), waveforms?
 * Create DICOM filter [#646](https://github.com/ivmartel/dwv/issues/646)
 * Switch to es6 [#399](https://github.com/ivmartel/dwv/issues/399)
 * Improve parsing and display speed...
