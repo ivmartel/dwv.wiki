@@ -1,3 +1,7 @@
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.29.0-mobile.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.29.0-mobile.png" height="25%" width="25%"/></a>
+
+_Snapshot of dwv-jqmobile with dwv v0.29.0 in Chrome 91 under Ubuntu 20.04._
+
 <a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.15.0-mobile.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.15.0-mobile.png" height="25%" width="25%"/></a>
 
 _Snapshot of dwv 'mobile' (v0.15.0) in Chrome 52 under Windows 7._
