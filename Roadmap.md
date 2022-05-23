@@ -1,16 +1,14 @@
 This is a list of long term ideas (in addition to short term [issues](https://github.com/ivmartel/dwv/issues)):
 
-* MPR: see [#4](https://github.com/ivmartel/dwv/issues/4)
 * Improve [Dicom Support](https://ivmartel.github.io/dwv/doc/stable/tutorial-conformance.html): RT STRUCT [#306](https://github.com/ivmartel/dwv/issues/306), DICOM Seg [#932](https://github.com/ivmartel/dwv/issues/932), overlays [#585](https://github.com/ivmartel/dwv/issues/585), waveforms?
-* Add DICOM series ilter [#646](https://github.com/ivmartel/dwv/issues/646)
+* Add DICOM series filter [#646](https://github.com/ivmartel/dwv/issues/646)
 * Switch to es6 [#399](https://github.com/ivmartel/dwv/issues/399)
+* more cloud integrations: Microsoft Azure ([dicom-services-overview](https://docs.microsoft.com/en-us/azure/healthcare-apis/dicom/dicom-services-overview)), Google cloud ([dicom](https://cloud.google.com/healthcare-api/docs/concepts/dicom)), [cozy](https://cozy.io), [owncloud](https://owncloud.org/), Microsoft [onedrive](https://onedrive.com) ([picker](https://dev.onedrive.com/sdk/js-v6/js-picker-open.htm)), 
 * Improve parsing and display speed...
-* Better quantification / labeling tools
+* Better quantification / labelling tools
 * 3D segmentation tools
-* 3D rendering: WebGL ([caniuse:webgl](http://caniuse.com/webgl))?
 * Support high resolution data: [OpenLayers](http://en.wikipedia.org/wiki/OpenLayers) (as 3dicom)?
-* Other gestures? w3c [demos](http://www.w3.org/community/ar/demos-and-projects/) (see [therapixel](http://www.therapixel.com/) or [tedcas](http://www.tedcas.com/))
-* more cloud integrations: [cozy](https://cozy.io), [owncloud](https://owncloud.org/), Microsoft [onedrive](https://onedrive.com) ([picker](https://dev.onedrive.com/sdk/js-v6/js-picker-open.htm))
+* 3D rendering: WebGL ([caniuse:webgl](http://caniuse.com/webgl))?
 * Follow [BIR](http://wiki.ihe.net/index.php?title=Basic_Image_Review) requirements
 
 (app info on [AppCircus](http://appcircus.com) or [AppsFuel](http://blog.appsfuel.com/))
