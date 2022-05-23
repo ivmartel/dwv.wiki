@@ -24,7 +24,7 @@ DWV has been integrated in [OpenEMR](https://en.wikipedia.org/wiki/OpenEMR), an 
 
 See the 📰 release: [OpenEMR Releases Medical Image Viewing Support](http://www.openhealthnews.com/content/openemr-releases-medical-image-viewing-support) or this post on the OpenEMR blog: [OpenEMR Medical Image Viewer](https://www.open-emr.org/blog/post/medical-image-viewer/).
 
-This is an initial basic integration of dwv 0.21, more to come! Here it is in their repo: [assets/dwv-0-21-0](https://github.com/openemr/openemr/tree/master/public/assets/dwv-0-21-0) and [library/js/dwv](https://github.com/openemr/openemr/tree/master/library/js/dwv).
+This is an initial basic integration of dwv 0.21, more to come! Here it is in their repo: [library/js/dwv](https://github.com/openemr/openemr/tree/master/library/js/dwv).
 
 *Posted on March 29th, 2018*
 
