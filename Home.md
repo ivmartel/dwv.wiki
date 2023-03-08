@@ -1,6 +1,6 @@
-<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.29.0-mobile.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.29.0-mobile_small.png"/></a>
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.31.0-pet_ct.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.29.0-mobile_small.png"/></a>
 
-_Snapshot of dwv-jqmobile with dwv v0.29.0:  in Chrome 91 under Ubuntu 20.04._
+_Snapshot of dwv v0.31.0 showing an MPR of a PET/CT case._
 
 DWV (DICOM Web Viewer) is an open source zero footprint medical image viewer. It uses only javascript and HTML5 technologies, meaning that it can be run on any platform that provides a modern browser (laptop, tablet, phone and even modern TVs). It can load local or remote data in DICOM format (the standard for medical imaging data such as MR, CT, Echo, Mammo, NM...) and provides standard tools for its manipulation such as contrast, zoom, drag, possibility to draw regions on top of the image and imaging filters such as threshold and sharpening. 
 
