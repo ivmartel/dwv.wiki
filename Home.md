@@ -6,7 +6,7 @@ DWV (DICOM Web Viewer) is an open source zero footprint medical image viewer. It
 
 ## Where do I start?
 
-If you haven't already, try a [live demo](https://ivmartel.github.io/dwv/)! Or if you have data, try a [live instance](https://ivmartel.github.io/dwv/demo/stable/viewer.html), the open button allows you to open local/Google drive/Dropbox files or urls.
+If you haven't already, try a [live demo](https://ivmartel.github.io/dwv/)! Or if you have data, try a [live instance](https://ivmartel.github.io/dwv/demo/stable/viewer.html), the browse button allows you to open local files.
 
 DWV is the core library for DICOM files parsing and manipulation. Example framework integration are available in separate repositories: [dwv-jqmobile](https://github.com/ivmartel/dwv-jqmobile), [dwv-jqui](https://github.com/ivmartel/dwv-jqui) and [dwv-simplistic](https://github.com/ivmartel/dwv-simplistic). Others such as [dwv-angular](https://github.com/ivmartel/dwv-angular), [dwv-react](https://github.com/ivmartel/dwv-react) and [dwv-vue](https://github.com/ivmartel/dwv-vue) are in development.
 
