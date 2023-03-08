@@ -1,4 +1,4 @@
-<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.31.0-pet_ct.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.29.0-mobile_small.png"/></a>
+<a href="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.31.0-pet_ct.png"><img src="https://github.com/ivmartel/dwv/wiki/images/dwv-v0.31.0-pet_ct_small.png"/></a>
 
 _Snapshot of dwv v0.31.0 showing an MPR of a PET/CT case._
 
