@@ -1,5 +1,11 @@
 _If you are looking for release info, check out the [changelog](https://github.com/ivmartel/dwv/blob/develop/changelog.md)._
 
+## :zany_face: Using TypeScript without TypeScript
+
+A short text to explain last year's move for [v0.32](https://github.com/ivmartel/dwv/releases/tag/v0.32.0). The aim was to provide typings to help integrating dwv in typescript environments while benefiting from type checking. The first answer that comes to mind was to move all to typescript but I prefer following ECMAscript and browser available code rather than the one of a library. Another solution that I found online was: [using-typescript-without-typescript](https://puruvj.dev/blog/get-to-know-typescript--using-typescript-without-typescript). This is the path I took, while not completely implementing it since I wanted to maintain the jsdoc generation (for example not using the `typedefs` imports). As a reference of this strategy, I need to dig more into the [svelte](https://github.com/sveltejs/svelte) repo.
+
+*Posted on January 31st, 2024*
+
 ## :octocat: Github blog post!!
 
 [Open innovation will be the winning strategy for digital sovereignty and human progress in the new decade ](https://github.blog/2021-03-22-open-innovation-winning-strategy-digital-sovereignty-human-progress/) makes a reference to dwv and its integration in eSanjeevani (Indian National Telemedicine Service, see previous post).
