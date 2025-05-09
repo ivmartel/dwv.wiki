@@ -18,7 +18,7 @@ DWV is also available from:
 :blue_book: And finally, the release documentation is available at [dwv/doc/stable](https://ivmartel.github.io/dwv/doc/stable) or for specific versions at `dwv/doc/x.y` (for example [dwv/doc/0.31](https://ivmartel.github.io/dwv/doc/0.31)).
 
 ## A note on the license
-It is released under GNU GPL license (see the license.txt at the root of the source code). I choose GPL because it is for me a more sustainable open source license. If people are interested in this code, I prefer that they come to me and we discuss possible exchange (and possible other license such as BSD-like) rather than just take the code.
+DWV is released under GNU GPL license (see the license.txt at the root of the source code). I choose GPL because it is for me a more sustainable open source license. If people are interested in this code, I prefer that they come to me and we discuss possible exchange (and possible other license such as BSD-like) rather than just take the code.
 
 ## Wiki Documentation
 * [[Blog]]: some sparse news
